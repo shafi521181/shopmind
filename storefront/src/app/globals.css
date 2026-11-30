@@ -1,0 +1,297 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+@theme inline {
+  --color-background: var(--color-warm-ivory);
+  --color-foreground: var(--color-charcoal);
+  /* Explicit hex — avoid circular var(--color-*) theme aliases that break utilities like text-white */
+  --color-warm-ivory: #faf9f6;
+  --color-white: #ffffff;
+  --color-soft-cream: #f3f0e9;
+  --color-charcoal: #171717;
+  --color-gray: #666666;
+  --color-border: #e8e6e1;
+  --color-ai-violet: #3e05c3;
+  --color-soft-violet: #f2efff;
+  --color-promo-orange: #fd761a;
+  --color-promo-ink: #9d4300;
+  --color-success: #16835d;
+  --color-error: #ba1a1a;
+  --color-surface: #faf9f6;
+  --color-surface-low: #f4f3f1;
+  --color-surface-container: #efeeeb;
+  --color-surface-high: #e9e8e5;
+  --color-surface-highest: #e3e2e0;
+  /* Design/Catalogy Stitch aliases (surface ladder + on-* roles) */
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f4f3f1;
+  --color-surface-container-high: #e9e8e5;
+  --color-surface-container-highest: #e3e2e0;
+  --color-on-surface: #1a1c1a;
+  --color-on-background: #1a1c1a;
+  --color-on-surface-variant: #484555;
+  --color-inverse: #2f312f;
+  --color-inverse-surface: #2f312f;
+  --color-inverse-on-surface: #f2f1ee;
+  --color-muted: #484555;
+  /* WCAG 2.2 AA on warm-ivory/white — outline-variant also usable for secondary text. */
+  --color-outline: #5c5868;
+  --color-outline-variant: #5f5b6b;
+  --color-primary: #3e05c3;
+  --color-primary-fg: #ffffff;
+  --color-on-primary: #ffffff;
+  --color-primary-soft: #f2efff;
+  --color-primary-fixed: #e5deff;
+  --color-on-primary-fixed: #1b0063;
+  --color-on-primary-fixed-variant: #451ac9;
+  --color-primary-container: #5634d9;
+  --color-on-primary-container: #cfc6ff;
+  --color-primary-fixed-dim: #c9bfff;
+  --color-surface-bright: #faf9f6;
+  --color-secondary: #9d4300;
+  --color-secondary-fg: #ffffff;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fd761a;
+  --color-on-secondary-container: #5c2400;
+  --color-secondary-fixed: #ffdbca;
+  --color-secondary-fixed-dim: #ffb690;
+  --color-on-secondary-fixed: #341100;
+  --color-on-secondary-fixed-variant: #7a3b00;
+  --color-tertiary: #3f3f3f;
+  --color-tertiary-container: #575656;
+  --color-tertiary-fixed: #e5e2e1;
+  --color-tertiary-fixed-dim: #c9c6c5;
+  --color-surface-variant: #e5e1ec;
+  --color-on-tertiary: #ffffff;
+
+  /*
+   * GLOBAL-TYPOGRAPHY-2 — Switzer is the only approved Latin design font.
+   * Generic system stacks are glyph fallbacks only (not additional design faces).
+   * Bangla / ৳ unicode-range Noto fallback requires explicit approval (see report).
+   */
+  --font-switzer-stack: var(--font-switzer), ui-sans-serif, system-ui, sans-serif;
+  --font-primary: var(--font-switzer-stack);
+  --font-sans: var(--font-switzer-stack);
+  --font-heading: var(--font-switzer-stack);
+  --font-display: var(--font-switzer-stack);
+  --font-body: var(--font-switzer-stack);
+  --font-label: var(--font-switzer-stack);
+  --font-price: var(--font-switzer-stack);
+  --font-mono: var(--font-switzer-stack);
+  --font-serif: var(--font-switzer-stack);
+  /* Design font-* utilities (family only; size via text-*) — preserve names */
+  --font-headline-2xl: var(--font-switzer-stack);
+  --font-headline-xl: var(--font-switzer-stack);
+  --font-headline-lg: var(--font-switzer-stack);
+  --font-headline-md: var(--font-switzer-stack);
+  --font-headline-sm: var(--font-switzer-stack);
+  --font-body-xl: var(--font-switzer-stack);
+  --font-body-lg: var(--font-switzer-stack);
+  --font-body-md: var(--font-switzer-stack);
+  --font-label-lg: var(--font-switzer-stack);
+  --font-label-md: var(--font-switzer-stack);
+  --font-label-sm: var(--font-switzer-stack);
+  --font-price-display: var(--font-switzer-stack);
+
+  /* Stripe-inspired scale (Switzer) — clamp targets; card layouts stay compact */
+  --text-hero: clamp(2.5rem, 5vw, 4.5rem); /* 40→72 */
+  --text-hero--line-height: 1.05;
+  --text-hero--letter-spacing: -0.035em;
+  --text-hero--font-weight: 500;
+  --text-headline-2xl: clamp(2.25rem, 4vw, 3.5rem); /* 36→56 */
+  --text-headline-2xl--line-height: 1.1;
+  --text-headline-2xl--letter-spacing: -0.03em;
+  --text-headline-2xl--font-weight: 500;
+  --text-headline-2xl-mobile: 2.25rem;
+  --text-headline-2xl-mobile--line-height: 1.1;
+  --text-headline-2xl-mobile--letter-spacing: -0.03em;
+  --text-headline-2xl-mobile--font-weight: 500;
+  --text-headline-xl: clamp(1.75rem, 3vw, 2.75rem); /* ~28→44 */
+  --text-headline-xl--line-height: 1.15;
+  --text-headline-xl--letter-spacing: -0.025em;
+  --text-headline-xl--font-weight: 500;
+  --text-headline-lg: clamp(1.5rem, 2.4vw, 2rem); /* 24→32 */
+  --text-headline-lg--line-height: 1.2;
+  --text-headline-lg--letter-spacing: -0.02em;
+  --text-headline-lg--font-weight: 500;
+  --text-headline-lg-mobile: 1.5rem;
+  --text-headline-lg-mobile--line-height: 1.2;
+  --text-headline-lg-mobile--letter-spacing: -0.02em;
+  --text-headline-lg-mobile--font-weight: 500;
+  --text-headline-md: clamp(1.25rem, 2vw, 1.5rem); /* 20→24 */
+  --text-headline-md--line-height: 1.3;
+  --text-headline-md--letter-spacing: -0.015em;
+  --text-headline-md--font-weight: 500;
+  --text-headline-sm: clamp(1rem, 1.5vw, 1.25rem); /* 16→20 product title */
+  --text-headline-sm--line-height: 1.35;
+  --text-headline-sm--letter-spacing: -0.015em;
+  --text-headline-sm--font-weight: 500;
+  --text-body-xl: 1.125rem;
+  --text-body-xl--line-height: 1.6;
+  --text-body-xl--letter-spacing: -0.01em;
+  --text-body-xl--font-weight: 400;
+  --text-body-lg: 1rem;
+  --text-body-lg--line-height: 1.5;
+  --text-body-lg--letter-spacing: -0.011em;
+  --text-body-lg--font-weight: 400;
+  --text-body-md: 0.9375rem;
+  --text-body-md--line-height: 1.5;
+  --text-body-md--letter-spacing: -0.011em;
+  --text-body-md--font-weight: 400;
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-lg--letter-spacing: 0.01em;
+  --text-label-lg--font-weight: 500;
+  --text-label-md: 0.8125rem;
+  --text-label-md--line-height: 1.125rem;
+  --text-label-md--letter-spacing: 0.02em;
+  --text-label-md--font-weight: 500;
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 1rem;
+  --text-label-sm--letter-spacing: 0.02em;
+  --text-label-sm--font-weight: 500;
+  --text-price-display: clamp(1.25rem, 2vw, 1.5rem);
+  --text-price-display--line-height: 1.2;
+  --text-price-display--letter-spacing: -0.02em;
+  --text-price-display--font-weight: 600;
+
+  /* Do NOT map --spacing-{xs,sm,md,lg,xl} — that collapses max-w-xl / p-xl sitewide */
+  --spacing-gutter: 1.5rem;
+  --spacing-gutter-sm: 1rem;
+  --spacing-margin: 3rem;
+  --spacing-margin-sm: 1.25rem;
+  /* Design space-* utilities (prefixed to avoid Tailwind scale collision) */
+  --spacing-space-xs: 0.25rem;
+  --spacing-space-sm: 0.5rem;
+  --spacing-space-md: 1rem;
+  --spacing-space-lg: 1.5rem;
+  --spacing-space-xl: 2.5rem;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--color-warm-ivory);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    font-size: var(--text-body-md);
+    line-height: var(--leading-body-md);
+    letter-spacing: -0.011em;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .typo-editorial {
+    font-family: var(--font-heading);
+    letter-spacing: -0.025em;
+    font-weight: 500;
+  }
+
+  :focus-visible {
+    outline: none;
+    box-shadow: var(--focus-ring);
+  }
+
+  /* Skip link: reveal when focused (pairs with sr-only) */
+  a[href="#main-content"]:focus {
+    position: absolute;
+    width: auto;
+    height: auto;
+    padding: 0.5rem 1rem;
+    margin: 0;
+    overflow: visible;
+    clip: auto;
+    white-space: normal;
+  }
+}
+
+@utility container-shop {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--margin-sm);
+}
+
+@media (width >= 768px) {
+  .container-shop {
+    padding-inline: var(--margin);
+  }
+}
+
+@layer utilities {
+  .typo-editorial {
+    font-family: var(--font-heading);
+    font-weight: 500;
+    letter-spacing: -0.025em;
+  }
+
+  .typo-price {
+    font-family: var(--font-price);
+    font-size: var(--text-price);
+    line-height: var(--leading-price);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1;
+  }
+
+  /* Design Material Symbols (Category / Catalogy / Checkout parity) */
+  .material-symbols-outlined,
+  .material-symbols-filled {
+    font-family: "Material Symbols Outlined", sans-serif;
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    font-feature-settings: "liga";
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  }
+
+  .material-symbols-filled {
+    font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+  }
+
+  /* Ligature via attr — avoids text nodes that fail axe label-content-name-mismatch */
+  .material-symbols-outlined[data-ms]::before,
+  .material-symbols-filled[data-ms]::before {
+    content: attr(data-ms);
+  }
+
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}

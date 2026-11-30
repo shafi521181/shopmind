@@ -1,0 +1,23 @@
+# COM-1.1 production blockers
+
+A COD-only launch can be considered only if the business explicitly accepts COD and the controls below that are marked launch-critical are cleared. Online gateways are not required for that limited mode. This register does not mark every missing optional feature as launch-critical.
+
+| Blocker | Severity | Launch | Business impact | Technical impact | Required action | Verification |
+| --- | --- | --- | --- | --- | --- | --- |
+| SSLCommerz unconfigured | High for card/wallet, not for COD-only | Post-launch unless card launch is required | Customers cannot pay online | Gateway routes exist and are inactive | Configure credentials and sandbox, then a real test capture | A sandbox payment reaches `paid` only from the gateway callback |
+| bKash unconfigured | High for wallet, not for COD-only | Post-launch unless wallet launch is required | No bKash checkout | Same as above | Configure and test | Sandbox capture only |
+| No live courier | Medium | Post-launch for COD with manual tracking | Tracking numbers are typed by staff. Register/Sync do not create a carrier shipment | `carrier_code=manual`, `tracking_url` null, shipment `is_sandbox=1` | Choose a courier and implement dispatch | A dispatched shipment has a carrier id and a real tracking URL |
+| Redis missing | Medium | Post-launch | Database cache, session, and queue add MySQL load | No PHP redis extension and no running redis-server | Install only when operations approve | `CACHE_STORE` can move without dropping the `disablePutenv` fix |
+| Database queue, cache, and session | Medium | Post-launch while volume is low | Jobs and sessions share the commerce database | Workers must be running for queued mail and jobs | Run a queue worker; move drivers later | A queued job is processed without a web request |
+| Social channel providers unavailable | Low | Post-launch | WhatsApp, Messenger, and Instagram cannot take orders | `ChannelProviderManager` returns an unavailable provider | Implement a provider | A test message is delivered by a real provider |
+| Merchant remittance operations | High before treating COD as settled cash | Launch-critical for finance close, not for taking a COD order | Collected courier cash can be mistaken for money in the bank | Remittance is a separate locked record. Duplicate remittance is now rejected | Define who creates and reconciles remittances | A collected row stays unsettled until reconciliation, and a second remittance returns `duplicate_remittance` |
+| Partial fulfillment unsupported | Medium | Post-launch | Staff cannot ship part of an order | API returns `partial_fulfillment_unsupported` | Design a partial flow before enabling it | A partial allocate is still rejected until that design exists |
+| Package dimensions missing | Low | Post-launch | Carrier rate shopping cannot be accurate | Pack records weight only | Add dimensions when a carrier requires them | A pack payload stores dimensions |
+| Warehouse bins not assigned | Low | Post-launch | Pickers see “bin not assigned” | Pick tasks allow a null bin | Assign bins in warehouse setup | A pick line shows a bin |
+| One shared staff/customer session cookie | Medium | Launch-critical for support staff who also shop | A staff login replaces the customer session | Documented SF-2.1 limitation. Not redesigned here | Use separate browsers until a deliberate auth change | Staff and customer cookies no longer replace each other |
+| Historical COD paid without collection | High | Launch-critical to correct before finance reporting | `ORD-20261120-KMWR1EMU` looks paid and was not collected | Old admin override, no remittance | Finance approves a reversal to pending | Payment is pending and the audit note records the correction |
+| Next.js hydration badge in the IDE browser | Low | Post-launch | Developers see a false issues badge | `data-cursor-ref` is injected by the IDE | Confirm in a normal browser | A browser without those attributes hydrates cleanly |
+| Simulated COM-1.1 remittances in MySQL | Medium | Launch-critical to exclude from live reports | Four race remittances and several `TEST-COURIER-COM11` collections exist | They are test rows, not bank deposits | Exclude `TEST-COURIER-*` from finance exports | Reports omit those refs |
+| `APP_DEBUG=true` and APP_URL on port 8000 | High for a public deploy | Launch-critical before any public host | Debug output and the wrong URL | Local-only | Set production env without removing `disablePutenv` or moving the app back to `php artisan serve` | Health is served by Apache on the production origin with debug off |
+
+No remaining PHPUnit failure is a blocker. The suite is green.

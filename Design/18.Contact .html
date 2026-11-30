@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="web_standard" name="shell-type" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <style>
+    @layer base {
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        overscroll-behavior: none;
+      }
+
+      main>:first-child {
+        margin-top: 0 !important;
+      }
+
+      main>:last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script
+    id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "tertiary-container": "#575656", "on-surface-variant": "#484555", "on-tertiary-fixed-variant": "#474746", "on-surface": "#1a1c1a", "inverse-surface": "#2f312f", "on-primary-fixed-variant": "#451ac9", "surface-tint": "#5e3ee1", "outline": "#797587", "on-tertiary": "#ffffff", "on-primary": "#ffffff", "on-error": "#ffffff", "error-container": "#ffdad6", "surface-container-low": "#f4f3f1", "tertiary-fixed": "#e5e2e1", "on-secondary-container": "#5c2400", "secondary-fixed-dim": "#ffb690", "tertiary": "#3f3f3f", "on-background": "#1a1c1a", "on-secondary": "#ffffff", "background": "#faf9f6", "primary": "#3e05c3", "on-primary-fixed": "#1b0063", "surface-bright": "#faf9f6", "primary-fixed": "#e5deff", "primary-fixed-dim": "#c9bfff", "on-secondary-fixed-variant": "#783200", "on-primary-container": "#cfc6ff", "surface-container": "#efeeeb", "inverse-primary": "#c9bfff", "on-secondary-fixed": "#341100", "tertiary-fixed-dim": "#c8c6c5", "primary-container": "#5634d9", "on-error-container": "#93000a", "surface-dim": "#dbdad7", "surface-container-high": "#e9e8e5", "on-tertiary-fixed": "#1c1b1b", "surface-container-highest": "#e3e2e0", "surface-variant": "#e3e2e0", "outline-variant": "#c9c4d8", "secondary-container": "#fd761a", "secondary-fixed": "#ffdbca", "on-tertiary-container": "#cecbcb", "secondary": "#9d4300", "error": "#ba1a1a", "surface-container-lowest": "#ffffff", "surface": "#faf9f6", "inverse-on-surface": "#f2f1ee" }, borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" }, spacing: { "margin-sm": "1.25rem", "space-md": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "gutter-sm": "1rem", "space-lg": "1.5rem", margin: "3rem", gutter: "1.5rem", "space-xl": "2.5rem" }, fontFamily: { "body-xl": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Playfair Display"], "headline-md": ["Playfair Display"], "headline-xl": ["Playfair Display"], "label-lg": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Playfair Display"], "price-display": ["Plus Jakarta Sans"], "headline-2xl": ["Playfair Display"], "label-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-lg": ["Playfair Display"], "headline-2xl-mobile": ["Playfair Display"], "body-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-sm": ["Playfair Display"] }, fontSize: { "body-xl": ["18px", { lineHeight: "28px", letterSpacing: "-0.005em", fontWeight: "400" }], "headline-xl-mobile": ["28px", { lineHeight: "36px", letterSpacing: "-0.01em", fontWeight: "600" }], "headline-md": ["24px", { lineHeight: "32px", letterSpacing: "0em", fontWeight: "500" }], "headline-xl": ["40px", { lineHeight: "48px", letterSpacing: "-0.015em", fontWeight: "600" }], "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }], "headline-lg-mobile": ["24px", { lineHeight: "32px", letterSpacing: "0em", fontWeight: "500" }], "price-display": ["20px", { lineHeight: "24px", letterSpacing: "-0.01em", fontWeight: "700" }], "headline-2xl": ["56px", { lineHeight: "64px", letterSpacing: "-0.02em", fontWeight: "600" }], "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.04em", fontWeight: "600" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "500" }], "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.01em", fontWeight: "500" }], "headline-2xl-mobile": ["36px", { lineHeight: "44px", letterSpacing: "-0.01em", fontWeight: "600" }], "body-md": ["14px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "400" }], "body-lg": ["16px", { lineHeight: "24px", letterSpacing: "0em", fontWeight: "400" }], "headline-sm": ["20px", { lineHeight: "28px", letterSpacing: "0em", fontWeight: "600" }] } } } };</script>
+</head>
+
+<body class="bg-surface font-body-md text-body-md text-on-surface antialiased">
+  <header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+    <div class="h-28 max-w-[1440px] mx-auto px-margin flex flex-col justify-between pt-3 pb-2">
+      <div class="h-14 flex items-center justify-between gap-space-lg">
+        <div class="flex items-center gap-space-md">
+          <div class="w-9 h-9 rounded-full bg-surface-container-highest flex items-center justify-center text-primary">
+            <span class="material-symbols-outlined text-[20px]">auto_awesome</span></div>
+          <div class="flex flex-col">
+            <div class="flex items-center gap-space-xs"><span
+                class="font-headline-sm text-headline-sm tracking-tight text-on-surface font-semibold">ShopMind</span><span
+                class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container px-1.5 py-0.5 rounded bg-primary-fixed">AI</span>
+            </div><span class="font-label-sm text-[10px] tracking-widest uppercase text-outline">Lumière Bengal
+              Atelier</span>
+          </div>
+        </div>
+        <nav class="hidden xl:flex items-center gap-space-md"
+          data-active-classes="bg-primary-container text-on-primary font-medium rounded-full"><a
+            class="px-3 py-1.5 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all"
+            data-path="storefront" href="#">Storefront</a><a
+            class="px-3 py-1.5 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all"
+            data-path="collections" href="#">Collections</a><a
+            class="px-3 py-1.5 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all"
+            data-path="catalog" href="#">Catalog</a><a
+            class="px-3 py-1.5 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all flex items-center gap-1.5"
+            data-path="ai-shopping-studio" href="#">AI Shopping Studio</a><a
+            class="px-3 py-1.5 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all"
+            data-path="deals" href="#">Deals</a><a
+            class="px-3 py-1.5 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all"
+            data-path="brands" href="#">Brands</a></nav>
+        <div class="flex items-center gap-space-md">
+          <div class="flex items-center rounded-full bg-surface-container-low px-2 py-1"><button
+              class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container-lowest text-on-surface shadow-[0_1px_4px_rgba(0,0,0,0.04)] font-medium"
+              type="button">EN</button><span class="text-outline-variant text-[11px] px-1">|</span><button
+              class="font-label-sm text-label-sm px-2 py-0.5 text-on-surface-variant hover:text-on-surface transition-colors"
+              type="button">বাংলা</button></div><button aria-label="Wishlist"
+            class="relative w-9 h-9 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors"
+            type="button"><span class="material-symbols-outlined text-[20px]">favorite</span></button><button
+            aria-label="Shopping Bag"
+            class="relative w-9 h-9 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors"
+            type="button"><span class="material-symbols-outlined text-[20px]">shopping_bag</span><span
+              class="absolute top-1 right-1 w-4 h-4 bg-secondary-container text-on-primary rounded-full text-[10px] font-bold flex items-center justify-center">3</span></button>
+          <div class="flex items-center gap-space-sm pl-2">
+            <div class="flex items-center gap-2 pl-3 pr-1.5 py-1 rounded-full bg-surface-container-low">
+              <div class="flex flex-col text-right"><span
+                  class="font-label-sm text-label-sm text-on-surface font-semibold leading-tight">Ayesha
+                  Rahman</span><span class="font-label-sm text-[10px] text-primary tracking-wide leading-tight">Patron
+                  Member</span></div>
+              <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span
+                  class="material-symbols-outlined text-on-primary text-[18px]">person</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="h-10 flex items-center justify-between">
+        <div class="flex items-center gap-space-md"><span
+            class="font-label-sm text-label-sm uppercase tracking-widest text-outline">Directives:</span>
+          <nav class="flex items-center gap-space-xs"
+            data-active-classes="bg-surface-container-highest text-on-surface font-semibold rounded-full"><a
+              aria-current="page"
+              class="px-3 py-1 transition-all bg-surface-container-highest text-on-surface font-semibold rounded-full"
+              data-path="contact-home" href="#">Contact Home</a><a
+              class="px-3 py-1 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all"
+              data-path="corporate-and-b2b" href="#">Corporate &amp; B2B</a><a
+              class="px-3 py-1 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all"
+              data-path="brand-partnerships" href="#">Brand Partnerships</a><a
+              class="px-3 py-1 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all"
+              data-path="press-and-media" href="#">Press &amp; Media</a><a
+              class="px-3 py-1 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all"
+              data-path="office-atelier" href="#">Office Atelier</a><a
+              class="px-3 py-1 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all"
+              data-path="support-handoff" href="#">Support Handoff</a></nav>
+        </div>
+        <div class="hidden lg:flex items-center gap-space-xs text-outline font-label-sm text-label-sm"><span
+            class="material-symbols-outlined text-[16px] text-primary">verified</span><span>Dhaka Diplomatic Enclave
+            Delivery Active</span></div>
+      </div>
+    </div>
+  </header>
+  <main class="w-full pt-28 bg-surface min-h-[calc(100vh-28rem)]">
+    <div class="flex flex-col w-full">
+      <!-- Top Anchor & Context Strip -->
+      <section class="w-full bg-surface-container-low border-b-0 py-space-sm">
+        <div
+          class="max-w-[1440px] mx-auto px-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-space-sm text-on-surface-variant font-label-md text-label-md">
+          <!-- Breadcrumb -->
+          <nav aria-label="Breadcrumb" class="flex items-center gap-2">
+            <a class="hover:text-primary transition-colors" href="#">Home</a>
+            <span class="text-outline-variant">/</span>
+            <a class="hover:text-primary transition-colors" href="#">Contact Us</a>
+            <span class="text-outline-variant">/</span>
+            <span class="text-on-surface font-semibold">Business Inquiries &amp; Communication</span>
+          </nav>
+          <!-- Anchor Navigation Links -->
+          <div
+            class="hidden lg:flex items-center gap-space-md text-on-surface-variant text-[11px] font-semibold tracking-wider uppercase">
+            <a class="hover:text-primary transition-colors flex items-center gap-1" href="#pathways"><span
+                class="text-primary-container font-mono">01</span> Pathways</a>
+            <span class="text-outline-variant">·</span>
+            <a class="hover:text-primary transition-colors flex items-center gap-1" href="#smart-form"><span
+                class="text-primary-container font-mono">02</span> Smart Inquiry Form</a>
+            <span class="text-outline-variant">·</span>
+            <a class="hover:text-primary transition-colors flex items-center gap-1" href="#corporate-b2b"><span
+                class="text-primary-container font-mono">03</span> B2B Procurement</a>
+            <span class="text-outline-variant">·</span>
+            <a class="hover:text-primary transition-colors flex items-center gap-1" href="#supplier-alliance"><span
+                class="text-primary-container font-mono">04</span> Supplier Alliance</a>
+            <span class="text-outline-variant">·</span>
+            <a class="hover:text-primary transition-colors flex items-center gap-1" href="#atelier-location"><span
+                class="text-primary-container font-mono">05</span> Gulshan Atelier</a>
+            <span class="text-outline-variant">·</span>
+            <a class="hover:text-primary transition-colors flex items-center gap-1" href="#contact-faq"><span
+                class="text-primary-container font-mono">06</span> Direct FAQ</a>
+          </div>
+        </div>
+      </section>
+      <!-- Section 2: Cinematic Hero Section -->
+      <section class="w-full bg-surface pt-space-xl pb-space-xl relative overflow-hidden">
+        <div class="max-w-[1440px] mx-auto px-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+            <!-- Hero Text Column -->
+            <div class="lg:col-span-7 flex flex-col gap-space-md pr-0 lg:pr-space-lg">
+              <div class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">Get
+                  In Touch · ShopMind AI Atelier</span>
+              </div>
+              <h1 class="font-headline-2xl text-headline-2xl text-on-surface leading-[1.08] tracking-tight">
+                Let's Start a<br /><span class="italic font-serif font-normal text-tertiary">Conversation.</span>
+              </h1>
+              <p class="font-body-xl text-body-xl text-on-surface-variant max-w-xl leading-relaxed">
+                Whether you have a product question, an executive corporate procurement requirement, or an artisanal
+                partnership proposition, our dedicated liaisons ensure every inquiry reaches the precise desk in
+                Gulshan.
+              </p>
+              <div class="flex flex-wrap items-center gap-space-md pt-space-sm">
+                <a class="inline-flex items-center justify-center px-8 py-3.5 rounded-full bg-on-surface text-on-primary font-label-lg text-label-lg shadow-sm hover:bg-tertiary transition-all duration-200"
+                  href="#smart-form">
+                  Submit an Inquiry
+                </a>
+                <a class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-surface-container-high text-on-surface font-label-lg text-label-lg hover:bg-surface-container-highest transition-all duration-200"
+                  href="#pathways">
+                  <span>Explore Contact Directives</span>
+                  <span class="material-symbols-outlined text-[18px]">south</span>
+                </a>
+              </div>
+              <!-- Micro Atelier Status Badge -->
+              <div class="flex items-center gap-space-md pt-space-md">
+                <div
+                  class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">
+                  <span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+                  <span>Liaison Desks Active · Dhaka Enclave BST 10:00–21:00</span>
+                </div>
+                <span class="text-outline text-label-sm">Average Protocol Response: ~4 Business Hours</span>
+              </div>
+            </div>
+            <!-- Hero Photographic Column -->
+            <div class="lg:col-span-5 relative">
+              <div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden shadow-xl bg-surface-container">
+                <img class="w-full h-full object-cover"
+                  data-alt="Sunlit architectural atelier workspace in Gulshan-2 Dhaka featuring an oiled Chittagong teak executive desk, an open calfskin leather notebook, a warm ceramic espresso cup with saucers, brass architect ruler, and matte-black Sony WH-1000XM5 headphones resting beside warm parchment swatches. Soft morning daylight streaming through slatted teak blinds with atmospheric ivory shadows and high editorial depth."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxYEmM9W3ZeXq_pz7Qq4JK_ZhbCoHuG-9DHIL_dhomtOW5KG1-Z7yLiCVqCC4hHkXZyt-y5f4nQY3WIw3Z18KakKrFdKP4Nn0NnjctTfJNt0FX1-vuRSkjf4Gf4zNNoCbGLnOMgUwoM0IrnH_WXTT9D8hdo4uJIxPhtM46VRpTmiD-7CDY735FM6_4u5IDlAxlgwY1skxpXJoRANPkxd8vEGDFqzYMmZB2sGQkdbk" />
+                <div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+                <!-- Live Desk Overlay Metadata -->
+                <div class="absolute bottom-0 left-0 right-0 p-space-lg text-on-primary flex flex-col gap-1">
+                  <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-primary-fixed text-[18px]">desk</span>
+                    <span
+                      class="font-label-sm text-label-sm uppercase tracking-wider text-primary-fixed font-semibold">Verified
+                      Location</span>
+                  </div>
+                  <p class="font-headline-sm text-headline-sm text-on-primary">Lumière Atelier Executive Liaison Desk
+                  </p>
+                  <p class="font-label-md text-label-md text-surface-container-high">Road 79, Block D, Diplomatic
+                    Enclave, Gulshan-2, Dhaka</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Section 3: 4 Contact Path Selector ("How Can We Direct You?") -->
+      <section class="w-full bg-surface-container-low py-space-xl" id="pathways">
+        <div class="max-w-[1440px] mx-auto px-margin flex flex-col gap-space-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+            <div>
+              <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">01 ·
+                Structured Routing</span>
+              <h2 class="font-headline-xl text-headline-xl text-on-surface mt-1">How Can We Direct You?</h2>
+            </div>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+              To honor your time and guarantee authoritative answers, our concierge routes each brief directly to
+              specialized division leads.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+            <!-- Pathway 1: Customer Assistance -->
+            <div
+              class="flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow duration-300">
+              <div class="flex flex-col gap-space-md">
+                <div class="w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center text-primary">
+                  <span class="material-symbols-outlined text-[24px]">local_shipping</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-headline-sm text-headline-sm text-on-surface">Customer Assistance &amp; Orders</h3>
+                  <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                    Tracking an active dispatch, delivery queries within Dhaka &amp; Chittagong, returns, exchange
+                    requests, or warranty claims.
+                  </p>
+                </div>
+              </div>
+              <div class="pt-space-lg">
+                <a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-primary hover:text-primary-container font-semibold transition-colors"
+                  href="#">
+                  <span>Visit Help Center &amp; Orders</span>
+                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <!-- Pathway 2: Corporate & Bulk -->
+            <div
+              class="flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow duration-300">
+              <div class="flex flex-col gap-space-md">
+                <div class="w-12 h-12 rounded-xl bg-secondary-fixed flex items-center justify-center text-secondary">
+                  <span class="material-symbols-outlined text-[24px]">domain_verification</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-headline-sm text-headline-sm text-on-surface">Corporate &amp; Bulk Procurement</h3>
+                  <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                    B2B institutional purchases, luxury executive gifting suites, annual gala allocations, and formal
+                    NBR Mushak-6.3 VAT quotations.
+                  </p>
+                </div>
+              </div>
+              <div class="pt-space-lg">
+                <a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:text-on-secondary-container font-semibold transition-colors"
+                  href="#corporate-b2b">
+                  <span>B2B Quotation Desk</span>
+                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <!-- Pathway 3: Supplier & Brand Alliance -->
+            <div
+              class="flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow duration-300">
+              <div class="flex flex-col gap-space-md">
+                <div
+                  class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center text-on-surface">
+                  <span class="material-symbols-outlined text-[24px]">handshake</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-headline-sm text-headline-sm text-on-surface">Supplier &amp; Brand Alliance</h3>
+                  <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                    Single-vendor artisanal partnership, authorized distributor integration, bespoke craft residency, or
+                    provenance auditing.
+                  </p>
+                </div>
+              </div>
+              <div class="pt-space-lg">
+                <a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-on-surface hover:text-primary transition-colors font-semibold"
+                  href="#supplier-alliance">
+                  <span>Partnership Proposal</span>
+                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <!-- Pathway 4: Press & Media -->
+            <div
+              class="flex flex-col justify-between p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow duration-300">
+              <div class="flex flex-col gap-space-md">
+                <div
+                  class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-tertiary">
+                  <span class="material-symbols-outlined text-[24px]">newspaper</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-headline-sm text-headline-sm text-on-surface">Press, Media &amp; Cultural Dispatch
+                  </h3>
+                  <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                    Editorial inquiries, high-res lookbook assets, brand monograph interviews, architectural salon
+                    permits, or symposium invitations.
+                  </p>
+                </div>
+              </div>
+              <div class="pt-space-lg">
+                <a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-tertiary hover:text-on-surface font-semibold transition-colors"
+                  href="#smart-form">
+                  <span>Media Inquiries</span>
+                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Section 4: Direct Contact Channels Rail ("Reach Us Directly") -->
+      <section class="w-full bg-surface py-space-xl">
+        <div class="max-w-[1440px] mx-auto px-margin flex flex-col gap-space-lg">
+          <div class="flex flex-col gap-1">
+            <span
+              class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">Immediate
+              Touchpoints</span>
+            <h2 class="font-headline-lg text-headline-lg text-on-surface">Reach Us Directly</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+            <!-- Channel 1: General Desk -->
+            <div
+              class="p-space-lg rounded-xl bg-surface-container shadow-sm flex flex-col justify-between gap-space-md">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">General
+                    Desk</span>
+                  <span class="material-symbols-outlined text-outline text-[18px]">mail</span>
+                </div>
+                <span class="font-label-lg text-label-lg text-on-surface font-bold break-all">[Verified General Email:
+                  contact@shopmind.ai]</span>
+                <p class="font-body-md text-body-md text-on-surface-variant">General correspondence, feedback, and
+                  atelier salon visit inquiries.</p>
+              </div>
+              <button
+                class="w-full py-2 px-3 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm hover:bg-surface-bright transition-colors text-center font-semibold shadow-sm"
+                onclick="navigator.clipboard.writeText('contact@shopmind.ai'); this.textContent = 'Copied to Clipboard!';"
+                type="button">
+                Copy Email
+              </button>
+            </div>
+            <!-- Channel 2: VIP Client Care -->
+            <div
+              class="p-space-lg rounded-xl bg-surface-container shadow-sm flex flex-col justify-between gap-space-md">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">VIP
+                    Client Care</span>
+                  <span class="material-symbols-outlined text-outline text-[18px]">call</span>
+                </div>
+                <span class="font-label-lg text-label-lg text-on-surface font-bold">[Verified Phone: +880 9612 000
+                  888]</span>
+                <p class="font-body-md text-body-md text-on-surface-variant">Available 10:00 – 21:00 BST · Saturday –
+                  Thursday for expedited concierge guidance.</p>
+              </div>
+              <a class="w-full py-2 px-3 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm hover:bg-surface-bright transition-colors text-center font-semibold shadow-sm inline-block"
+                href="tel:+8809612000888">
+                Direct Call
+              </a>
+            </div>
+            <!-- Channel 3: Official WhatsApp Desk -->
+            <div
+              class="p-space-lg rounded-xl bg-surface-container shadow-sm flex flex-col justify-between gap-space-md">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold">Official
+                    WhatsApp Desk</span>
+                  <span class="material-symbols-outlined text-primary text-[18px]">chat</span>
+                </div>
+                <span class="font-label-lg text-label-lg text-on-surface font-bold">[Verified WhatsApp: +880 1712
+                  345678]</span>
+                <p class="font-body-md text-body-md text-on-surface-variant">Live dispatch tracking, instant invoice
+                  transmission, and high-res specimen photos.</p>
+              </div>
+              <a class="w-full py-2 px-3 rounded-full bg-primary text-on-primary font-label-sm text-label-sm hover:bg-primary-container transition-colors text-center font-semibold shadow-sm inline-block"
+                href="https://wa.me/8801712345678" rel="noopener noreferrer" target="_blank">
+                Start WhatsApp
+              </a>
+            </div>
+            <!-- Channel 4: Corporate Procurement -->
+            <div
+              class="p-space-lg rounded-xl bg-surface-container shadow-sm flex flex-col justify-between gap-space-md">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">Corporate
+                    Procurement</span>
+                  <span class="material-symbols-outlined text-secondary text-[18px]">business_center</span>
+                </div>
+                <span class="font-label-lg text-label-lg text-on-surface font-bold break-all">[Verified B2B Email:
+                  corporate@shopmind.ai]</span>
+                <p class="font-body-md text-body-md text-on-surface-variant">Formal tender submissions, institutional
+                  RFPs, and corporate account management.</p>
+              </div>
+              <a class="w-full py-2 px-3 rounded-full bg-secondary-container text-on-primary font-label-sm text-label-sm hover:opacity-90 transition-opacity text-center font-semibold shadow-sm inline-block"
+                href="mailto:corporate@shopmind.ai">
+                Send Procurement Brief
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Section 5: Smart Dynamic Inquiry Form ("Tell Us What's on Your Mind") -->
+      <section class="w-full bg-surface-container-low py-space-xl" id="smart-form">
+        <div class="max-w-[1440px] mx-auto px-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+            <!-- Left Column: Context, Routing & Security Guarantees -->
+            <div class="lg:col-span-5 flex flex-col gap-space-lg pr-0 lg:pr-space-md">
+              <div class="flex flex-col gap-2">
+                <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">02
+                  · Smart Dispatch Matrix</span>
+                <h2 class="font-headline-xl text-headline-xl text-on-surface leading-tight">Direct Route,<br />Zero
+                  Redundancy.</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mt-2 leading-relaxed">
+                  Every message entered here enters our intelligent concierge triage. Instead of sitting in a generic
+                  inbox, your requirements are assigned to a verified liaison in Dhaka.
+                </p>
+              </div>
+              <!-- Feature Cards / Assurances -->
+              <div class="flex flex-col gap-space-sm">
+                <div class="p-space-md rounded-xl bg-surface-container-lowest flex items-start gap-space-sm shadow-sm">
+                  <span class="material-symbols-outlined text-primary text-[22px] mt-0.5">lock</span>
+                  <div class="flex flex-col">
+                    <span class="font-label-lg text-label-lg text-on-surface font-semibold">256-Bit Bank-Grade
+                      SSL</span>
+                    <span class="font-body-md text-body-md text-on-surface-variant">All transmissions and attached
+                      confidential specs are strictly encrypted end-to-end.</span>
+                  </div>
+                </div>
+                <div class="p-space-md rounded-xl bg-surface-container-lowest flex items-start gap-space-sm shadow-sm">
+                  <span class="material-symbols-outlined text-secondary text-[22px] mt-0.5">verified_user</span>
+                  <div class="flex flex-col">
+                    <span class="font-label-lg text-label-lg text-on-surface font-semibold">Zero Spam &amp; Privacy
+                      Mandate</span>
+                    <span class="font-body-md text-body-md text-on-surface-variant">Your email and phone are used
+                      strictly for this case resolution. We never sell or broker client dossiers.</span>
+                  </div>
+                </div>
+                <div class="p-space-md rounded-xl bg-surface-container-lowest flex items-start gap-space-sm shadow-sm">
+                  <span class="material-symbols-outlined text-on-surface text-[22px] mt-0.5">quick_reference_all</span>
+                  <div class="flex flex-col">
+                    <span class="font-label-lg text-label-lg text-on-surface font-semibold">Already Have an Order
+                      Reference?</span>
+                    <span class="font-body-md text-body-md text-on-surface-variant">If your inquiry involves an order
+                      currently dispatched or arriving today, please utilize our dedicated channels for sub-minute live
+                      updates:</span>
+                    <div class="flex items-center gap-space-md mt-2 font-label-sm text-label-sm font-semibold">
+                      <a class="text-primary hover:underline flex items-center gap-1" href="#">Track Live Order <span
+                          class="material-symbols-outlined text-[14px]">arrow_forward</span></a>
+                      <a class="text-secondary hover:underline flex items-center gap-1" href="#">Customer Care Desk
+                        <span class="material-symbols-outlined text-[14px]">arrow_forward</span></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Right Column: The Dynamic Form Card -->
+            <div
+              class="lg:col-span-7 p-space-xl rounded-xl bg-surface-container-lowest shadow-md flex flex-col gap-space-lg">
+              <div class="flex flex-col gap-1">
+                <span class="font-label-sm text-label-sm uppercase tracking-widest text-outline">Communication
+                  Dispatch</span>
+                <h3 class="font-headline-lg text-headline-lg text-on-surface">Tell Us What's on Your Mind</h3>
+              </div>
+              <form class="flex flex-col gap-space-md"
+                onsubmit="event.preventDefault(); document.getElementById('submission-confirmation').classList.remove('hidden'); this.reset();">
+                <!-- Category Pills -->
+                <div class="flex flex-col gap-2">
+                  <label
+                    class="font-label-sm text-label-sm text-on-surface font-semibold uppercase tracking-wider">Select
+                    Department / Category</label>
+                  <div class="flex flex-wrap gap-2">
+                    <label class="cursor-pointer">
+                      <input checked="" class="peer sr-only" name="inquiry_category" type="radio" value="general" />
+                      <span
+                        class="inline-block px-3 py-1.5 rounded-full text-label-sm font-label-sm bg-surface-container text-on-surface peer-checked:bg-primary-container peer-checked:text-on-primary transition-all">
+                        ● General Inquiry
+                      </span>
+                    </label>
+                    <label class="cursor-pointer">
+                      <input class="peer sr-only" name="inquiry_category" type="radio" value="b2b" />
+                      <span
+                        class="inline-block px-3 py-1.5 rounded-full text-label-sm font-label-sm bg-surface-container text-on-surface peer-checked:bg-primary-container peer-checked:text-on-primary transition-all">
+                        Corporate / B2B
+                      </span>
+                    </label>
+                    <label class="cursor-pointer">
+                      <input class="peer sr-only" name="inquiry_category" type="radio" value="supplier" />
+                      <span
+                        class="inline-block px-3 py-1.5 rounded-full text-label-sm font-label-sm bg-surface-container text-on-surface peer-checked:bg-primary-container peer-checked:text-on-primary transition-all">
+                        Supplier Proposal
+                      </span>
+                    </label>
+                    <label class="cursor-pointer">
+                      <input class="peer sr-only" name="inquiry_category" type="radio" value="media" />
+                      <span
+                        class="inline-block px-3 py-1.5 rounded-full text-label-sm font-label-sm bg-surface-container text-on-surface peer-checked:bg-primary-container peer-checked:text-on-primary transition-all">
+                        Press &amp; Media
+                      </span>
+                    </label>
+                    <label class="cursor-pointer">
+                      <input class="peer sr-only" name="inquiry_category" type="radio" value="care" />
+                      <span
+                        class="inline-block px-3 py-1.5 rounded-full text-label-sm font-label-sm bg-surface-container text-on-surface peer-checked:bg-primary-container peer-checked:text-on-primary transition-all">
+                        Customer Care
+                      </span>
+                    </label>
+                  </div>
+                </div>
+                <!-- Name and Email Split -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+                  <div class="flex flex-col gap-1.5">
+                    <label class="font-label-sm text-label-sm text-on-surface font-semibold" for="full_name">Full Name
+                      *</label>
+                    <input
+                      class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:bg-surface-bright focus:ring-2 focus:ring-primary-container/20 transition-all"
+                      id="full_name" placeholder="e.g. Tanvir Ahmed Chowdhury" required="" type="text" />
+                  </div>
+                  <div class="flex flex-col gap-1.5">
+                    <label class="font-label-sm text-label-sm text-on-surface font-semibold"
+                      for="work_email">Professional / Work Email *</label>
+                    <input
+                      class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:bg-surface-bright focus:ring-2 focus:ring-primary-container/20 transition-all"
+                      id="work_email" placeholder="e.g. t.chowdhury@acme.com.bd" required="" type="email" />
+                  </div>
+                </div>
+                <!-- Phone and Preferred Channel -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+                  <div class="flex flex-col gap-1.5">
+                    <div class="flex items-center justify-between">
+                      <label class="font-label-sm text-label-sm text-on-surface font-semibold"
+                        for="mobile_number">Mobile Number</label>
+                      <span class="font-label-sm text-[11px] text-outline">Format: 017XX-XXXXXX</span>
+                    </div>
+                    <div class="flex gap-2">
+                      <span
+                        class="inline-flex items-center px-3 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md font-semibold select-none">
+                        +880 (BD)
+                      </span>
+                      <input
+                        class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:bg-surface-bright focus:ring-2 focus:ring-primary-container/20 transition-all"
+                        id="mobile_number" placeholder="01712-345678" type="tel" />
+                    </div>
+                  </div>
+                  <div class="flex flex-col gap-1.5">
+                    <label class="font-label-sm text-label-sm text-on-surface font-semibold">Preferred Response
+                      Medium</label>
+                    <div class="grid grid-cols-3 gap-2 pt-1">
+                      <label
+                        class="flex items-center gap-1.5 p-2 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+                        <input checked="" class="text-primary focus:ring-primary" name="pref_channel" type="radio"
+                          value="email" />
+                        <span class="font-label-sm text-label-sm text-on-surface font-medium">Email</span>
+                      </label>
+                      <label
+                        class="flex items-center gap-1.5 p-2 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+                        <input class="text-primary focus:ring-primary" name="pref_channel" type="radio"
+                          value="whatsapp" />
+                        <span class="font-label-sm text-label-sm text-on-surface font-medium">WhatsApp</span>
+                      </label>
+                      <label
+                        class="flex items-center gap-1.5 p-2 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+                        <input class="text-primary focus:ring-primary" name="pref_channel" type="radio" value="call" />
+                        <span class="font-label-sm text-label-sm text-on-surface font-medium">Phone</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+                <!-- Subject Line -->
+                <div class="flex flex-col gap-1.5">
+                  <label class="font-label-sm text-label-sm text-on-surface font-semibold" for="subject_line">Subject
+                    Line *</label>
+                  <input
+                    class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:bg-surface-bright focus:ring-2 focus:ring-primary-container/20 transition-all"
+                    id="subject_line"
+                    placeholder="e.g. Corporate Procurement of 25 Sony XM5 Units for Annual Executive Gala" required=""
+                    type="text" />
+                </div>
+                <!-- Detailed Message with character counter -->
+                <div class="flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between">
+                    <label class="font-label-sm text-label-sm text-on-surface font-semibold" for="message_body">Detailed
+                      Message *</label>
+                    <span class="font-label-sm text-label-sm text-outline" id="char-count">0 / 1000</span>
+                  </div>
+                  <textarea
+                    class="w-full p-4 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:bg-surface-bright focus:ring-2 focus:ring-primary-container/20 transition-all resize-y"
+                    id="message_body" maxlength="1000"
+                    oninput="document.getElementById('char-count').textContent = this.value.length + ' / 1000';"
+                    placeholder="Please outline quantity expectations, delivery timeline in Dhaka, billing entity specifications, or artisanal craft samples required..."
+                    required="" rows="5"></textarea>
+                </div>
+                <!-- File Attachment Dropzone -->
+                <div class="flex flex-col gap-1.5">
+                  <label class="font-label-sm text-label-sm text-on-surface font-semibold">Attachments
+                    (Optional)</label>
+                  <div
+                    class="p- space-md rounded-xl bg-surface-container-low p-4 flex flex-col md:flex-row items-center justify-between gap-space-sm">
+                    <div class="flex items-center gap-space-sm">
+                      <div
+                        class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-outline">
+                        <span class="material-symbols-outlined text-[20px]">upload_file</span>
+                      </div>
+                      <div class="flex flex-col">
+                        <span class="font-label-sm text-label-sm text-on-surface font-medium">Upload RFP, purchase list,
+                          or supplier portfolio</span>
+                        <span class="font-label-sm text-[11px] text-outline">Accepts PDF, XLSX, ZIP up to 25MB</span>
+                      </div>
+                    </div>
+                    <!-- Preview Chip of uploaded asset -->
+                    <div
+                      class="flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm font-semibold">
+                      <span class="material-symbols-outlined text-[14px] text-primary">check_circle</span>
+                      <span>Corporate_Gift_Specs_2026.pdf (1.4 MB)</span>
+                      <button aria-label="Remove attachment" class="hover:text-error ml-1 transition-colors"
+                        type="button">×</button>
+                    </div>
+                  </div>
+                </div>
+                <!-- Privacy Policy Checkbox -->
+                <div class="flex items-start gap-2 pt-1">
+                  <input class="mt-1 rounded text-primary focus:ring-primary" id="consent_check" required=""
+                    type="checkbox" />
+                  <label class="font-body-md text-body-md text-on-surface-variant leading-relaxed" for="consent_check">
+                    I agree to ShopMind AI storing this correspondence for inquiry resolution. Lumière Bengal Atelier
+                    guarantees zero marketing transmission without explicit consent.
+                  </label>
+                </div>
+                <!-- Action Buttons -->
+                <div class="flex items-center gap-space-md pt-space-sm">
+                  <button
+                    class="px-8 py-3.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-sm hover:opacity-95 transition-opacity flex items-center gap-2"
+                    type="submit">
+                    <span class="material-symbols-outlined text-[18px]">send</span>
+                    <span>Transmit Inquiry</span>
+                  </button>
+                  <button
+                    class="px-6 py-3.5 rounded-full bg-surface-container text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-colors"
+                    type="reset">
+                    Clear Fields
+                  </button>
+                </div>
+                <!-- Dynamic Confirmation Notification (Hidden by default) -->
+                <div class="hidden p-space-md rounded-xl bg-surface-container-highest flex items-center gap-3"
+                  id="submission-confirmation">
+                  <span class="material-symbols-outlined text-primary text-[24px]">task_alt</span>
+                  <div class="flex flex-col">
+                    <span class="font-label-lg text-label-lg text-on-surface font-semibold">Inquiry Successfully
+                      Transmitted to Gulshan Atelier</span>
+                    <span class="font-body-md text-body-md text-on-surface-variant">Ticket #SM-2026-9812 has been
+                      created. A dedicated liaison will review within 4 business hours.</span>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Section 6: Corporate, Bulk Order & B2B Inquiry Suite ("Thoughtful Solutions for Business") -->
+      <section class="w-full bg-surface py-space-xl" id="corporate-b2b">
+        <div class="max-w-[1440px] mx-auto px-margin flex flex-col gap-space-xl">
+          <!-- B2B Header & Commercial Framing -->
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md">
+            <div class="flex flex-col gap-2 max-w-2xl">
+              <span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">03 ·
+                Institutional Procurement</span>
+              <h2 class="font-headline-xl text-headline-xl text-on-surface">Thoughtful Solutions for Business</h2>
+              <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                Elevate executive gifting, boardroom fixtures, and institutional recognition with genuine provenance,
+                formal National Board of Revenue VAT invoicing, and direct single-batch delivery.
+              </p>
+            </div>
+            <div class="flex items-center gap-space-sm">
+              <a class="px-6 py-3 rounded-full bg-surface-container-highest text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-colors flex items-center gap-2"
+                href="#">
+                <span class="material-symbols-outlined text-[18px]">download</span>
+                <span>Download 2026 Corporate Living Catalog (PDF)</span>
+              </a>
+            </div>
+          </div>
+          <!-- 3 Pillars Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+            <div class="p-space-lg rounded-xl bg-surface-container-low flex flex-col gap-space-sm">
+              <div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+                <span class="material-symbols-outlined text-[20px]">receipt_long</span>
+              </div>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface">Formal NBR Mushak-6.3 VAT Invoicing</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Full compliance with Bangladesh tax authorities. Every procurement order includes verified Mushak-6.3
+                challan papers for audited corporate tax reconciliations.
+              </p>
+            </div>
+            <div class="p-space-lg rounded-xl bg-surface-container-low flex flex-col gap-space-sm">
+              <div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-[20px]">format_image_left</span>
+              </div>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface">White-Glove Enclave Courier Fleet</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Temperature-regulated, bonded logistics fleet ensures sensitive high-craft audio, fine fragrances, and
+                leatherware arrive in impeccable presentation grade.
+              </p>
+            </div>
+            <div class="p-space-lg rounded-xl bg-surface-container-low flex flex-col gap-space-sm">
+              <div
+                class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface">
+                <span class="material-symbols-outlined text-[20px]">support_agent</span>
+              </div>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface">Dedicated Corporate Account Liaison</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                A single executive point of contact manages sample dispatch, bespoke laser-engraving prototyping,
+                scheduled staged deliveries, and net payment terms.
+              </p>
+            </div>
+          </div>
+          <!-- Multi-Product B2B Batch Allocation Preview Table -->
+          <div class="p-space-lg rounded-xl bg-surface-container-low flex flex-col gap-space-md">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-space-xs">
+              <div>
+                <span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Active
+                  Institutional Quotation Mock</span>
+                <h4 class="font-headline-sm text-headline-sm text-on-surface">Executive Gala 2026 Procurement Sample
+                </h4>
+              </div>
+              <span
+                class="px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+                Institutional Volume Tier 3
+              </span>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left">
+                <thead>
+                  <tr class="text-outline font-label-sm text-label-sm uppercase tracking-wider">
+                    <th class="py-2.5 px-3">Item Description</th>
+                    <th class="py-2.5 px-3">Category</th>
+                    <th class="py-2.5 px-3">Quantity</th>
+                    <th class="py-2.5 px-3">Customization</th>
+                    <th class="py-2.5 px-3 text-right">Unit B2B Allocation</th>
+                    <th class="py-2.5 px-3 text-right">Line Total</th>
+                  </tr>
+                </thead>
+                <tbody class="font-body-md text-body-md text-on-surface divide-y-0">
+                  <tr class="bg-surface-container-lowest">
+                    <td class="py-3 px-3 font-semibold">Sony WH-1000XM5 Wireless Headphones</td>
+                    <td class="py-3 px-3 text-on-surface-variant">Flagship Audio</td>
+                    <td class="py-3 px-3 font-mono">25 Units</td>
+                    <td class="py-3 px-3 text-on-surface-variant"><span
+                        class="px-2 py-0.5 rounded bg-surface-container text-label-sm font-label-sm">Laser Monogram:
+                        Acme Corp Leadership</span></td>
+                    <td class="py-3 px-3 text-right font-mono">৳37,200</td>
+                    <td class="py-3 px-3 text-right font-semibold font-mono">৳930,000</td>
+                  </tr>
+                  <tr class="bg-surface-container-lowest">
+                    <td class="py-3 px-3 font-semibold">Tannery 1952 Minimalist Daypack</td>
+                    <td class="py-3 px-3 text-on-surface-variant">Leather Goods</td>
+                    <td class="py-3 px-3 font-mono">25 Units</td>
+                    <td class="py-3 px-3 text-on-surface-variant"><span
+                        class="px-2 py-0.5 rounded bg-surface-container text-label-sm font-label-sm">Debossed Monogram
+                        &amp; Gift Box</span></td>
+                    <td class="py-3 px-3 text-right font-mono">৳7,200</td>
+                    <td class="py-3 px-3 text-right font-semibold font-mono">৳180,000</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="pt-space-sm flex flex-col md:flex-row items-center justify-between gap-space-sm">
+              <div class="flex items-center gap-2 text-outline font-label-sm text-label-sm">
+                <span class="material-symbols-outlined text-[16px] text-secondary">info</span>
+                <span>Reflects 15% institutional tier saving over standalone retail pricing. Excludes NBR 5% applicable
+                  rebate.</span>
+              </div>
+              <div class="flex items-center gap-space-md">
+                <div class="text-right">
+                  <span class="font-label-sm text-label-sm text-outline block">Estimated B2B Batch Allocation:</span>
+                  <span class="font-price-display text-price-display text-on-surface font-bold">৳1,110,000 BDT</span>
+                </div>
+                <a class="px-6 py-2.5 rounded-full bg-secondary-container text-on-primary font-label-sm text-label-sm font-semibold hover:opacity-90 transition-opacity"
+                  href="#smart-form">
+                  Request Customized Quote
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Section 7: Supplier & Brand Partnership Framework ("Partner With ShopMind AI") -->
+      <section class="w-full bg-surface-container-low py-space-xl" id="supplier-alliance">
+        <div class="max-w-[1440px] mx-auto px-margin flex flex-col gap-space-lg">
+          <div class="flex flex-col gap-2 max-w-3xl">
+            <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">04 ·
+              Brand Alliance Criteria</span>
+            <h2 class="font-headline-xl text-headline-xl text-on-surface">Partner With ShopMind AI</h2>
+            <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+              ShopMind AI operates as an uncompromising single-vendor curated atelier. We do not host multi-vendor open
+              marketplaces. We acquire, inspect, authenticate, and warehouse inventory directly to preserve patron
+              trust.
+            </p>
+          </div>
+          <!-- Curation Benchmarks 4-Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+            <div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+              <div class="flex items-center justify-between text-outline">
+                <span class="font-mono text-label-sm font-bold">CRITERIA 01</span>
+                <span class="material-symbols-outlined text-[20px] text-primary">eco</span>
+              </div>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface">Material Longevity</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Priority given to sustainable, generational mediums: Chittagong Hill Tracts seasoned teak, Mirpur fine
+                stoneware, non-toxic vegetable-tanned leathers, and heritage handloom silk.
+              </p>
+            </div>
+            <div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+              <div class="flex items-center justify-between text-outline">
+                <span class="font-mono text-label-sm font-bold">CRITERIA 02</span>
+                <span class="material-symbols-outlined text-[20px] text-primary">verified</span>
+              </div>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface">Provenance Authenticity</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Full audit trails required. Every prospective brand or artisan studio must demonstrate verifiable raw
+                material sourcing and ethical artisan compensation frameworks.
+              </p>
+            </div>
+            <div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+              <div class="flex items-center justify-between text-outline">
+                <span class="font-mono text-label-sm font-bold">CRITERIA 03</span>
+                <span class="material-symbols-outlined text-[20px] text-primary">contract</span>
+              </div>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface">Official BD Warranty Backing</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                For electronic, horological, and optical instruments, distributors must provide recognized Bangladesh
+                service centers with direct component replacement availability.
+              </p>
+            </div>
+            <div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+              <div class="flex items-center justify-between text-outline">
+                <span class="font-mono text-label-sm font-bold">CRITERIA 04</span>
+                <span class="material-symbols-outlined text-[20px] text-primary">rainy</span>
+              </div>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface">Subtropical Climate Resilience</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Items must undergo atelier moisture testing to withstand Bengal monsoon humidity (85%+ RH) without
+                structural degradation, leather fogging, or adhesive decay.
+              </p>
+            </div>
+          </div>
+          <!-- Action Note Banner -->
+          <div
+            class="p-space-lg rounded-xl bg-surface-container flex flex-col md:flex-row items-center justify-between gap-space-md">
+            <div class="flex items-center gap-space-md">
+              <div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-[20px]">assignment</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-label-lg text-label-lg text-on-surface font-semibold">Propose an Artisanal or
+                  Authorized Distribution Partnership</span>
+                <span class="font-body-md text-body-md text-on-surface-variant">Submit lookbook dossiers, batch scale
+                  capabilities, and compliance certifications directly to our Curation Board.</span>
+              </div>
+            </div>
+            <a class="px-6 py-2.5 rounded-full bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-container transition-colors shrink-0"
+              href="#smart-form">
+              Submit Partnership Portfolio
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- Section 8: Physical Atelier & Office Location ("Where to Find Us") -->
+      <section class="w-full bg-surface py-space-xl" id="atelier-location">
+        <div class="max-w-[1440px] mx-auto px-margin flex flex-col gap-space-lg">
+          <div class="flex flex-col gap-1">
+            <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">05 ·
+              Sanctum of Commerce</span>
+            <h2 class="font-headline-xl text-headline-xl text-on-surface">Where to Find Us</h2>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+            <!-- Details Column -->
+            <div class="lg:col-span-5 flex flex-col gap-space-lg">
+              <div class="flex flex-col gap-space-sm">
+                <span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Diplomatic
+                  Enclave Atelier</span>
+                <h3 class="font-headline-md text-headline-md text-on-surface">Lumière Atelier &amp; Executive Suite</h3>
+                <p class="font-body-lg text-body-lg text-on-surface-variant font-medium">
+                  [Verified Office / Atelier Address: Road 79, Block D, Gulshan-2 Diplomatic Enclave, Dhaka 1212,
+                  Bangladesh]
+                </p>
+              </div>
+              <div class="flex flex-col gap-space-sm">
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-primary text-[20px] mt-0.5">schedule</span>
+                  <div class="flex flex-col">
+                    <span class="font-label-md text-label-md text-on-surface font-semibold">Visiting Hours</span>
+                    <span class="font-body-md text-body-md text-on-surface-variant">Sunday – Thursday: 10:00 – 19:00
+                      BST</span>
+                    <span class="font-label-sm text-label-sm text-secondary font-medium">Visits by Prior Executive
+                      Appointment Only</span>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-primary text-[20px] mt-0.5">security</span>
+                  <div class="flex flex-col">
+                    <span class="font-label-md text-label-md text-on-surface font-semibold">Diplomatic Security
+                      Clearance Protocol</span>
+                    <span class="font-body-md text-body-md text-on-surface-variant">
+                      Gulshan Diplomatic Gate access pass is generated digitally upon confirmation of your liaison
+                      tasting or sample session.
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center gap-space-sm pt-space-xs">
+                <a class="px-5 py-2.5 rounded-full bg-on-surface text-on-primary font-label-sm text-label-sm font-semibold hover:bg-tertiary transition-colors flex items-center gap-1.5"
+                  href="https://maps.google.com" rel="noopener noreferrer" target="_blank">
+                  <span class="material-symbols-outlined text-[16px]">map</span>
+                  <span>Open in Google Maps</span>
+                </a>
+                <button
+                  class="px-5 py-2.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold hover:bg-surface-container-high transition-colors"
+                  onclick="navigator.clipboard.writeText('Road 79, Block D, Gulshan-2, Dhaka 1212, Bangladesh'); this.textContent = 'Address Copied!';"
+                  type="button">
+                  Copy Postal Address
+                </button>
+                <a class="px-5 py-2.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold hover:bg-primary-fixed-dim transition-colors"
+                  href="#smart-form">
+                  Request Appointment
+                </a>
+              </div>
+            </div>
+            <!-- Minimalist Architectural Map Representation -->
+            <div class="lg:col-span-7">
+              <div
+                class="relative w-full h-[400px] rounded-xl overflow-hidden bg-surface-container-high shadow-md bg-cover bg-center"
+                data-location="Gulshan-2 Diplomatic Enclave, Dhaka 1212, Bangladesh"
+                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBQWjBgsWPUUGAs_h66VjT6MhsTbk9e7vbPAorG8OZ3AHkOBPWnOKJRsAdCSNeh6coUMvkWd8hghj5R_aONR4Z-BN7JEhFty-gisHBvfVTOHcoyf1qnxTWDGOqWwAN9oTH7HaobYod8lNldM1a_TBaGfFV5MglJvsgsHF62am4Nux2wGAvLWtgZ_G-Vn-9rECYOpJOBlUHD0Y6ILGPl0_VEA_eQ9S67NaaQZAXqibU')">
+                <!-- Architectural Map Overlay Container -->
+                <div
+                  class="absolute inset-0 bg-surface-container-low/90 backdrop-blur-sm p-space-lg flex flex-col justify-between">
+                  <!-- Map Top Bar -->
+                  <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-lowest shadow-sm">
+                      <span class="w-2.5 h-2.5 rounded-full bg-primary animate-ping"></span>
+                      <span class="font-label-sm text-label-sm text-on-surface font-bold">Gulshan-2 Diplomatic
+                        Zone</span>
+                    </div>
+                    <div class="px-3 py-1 rounded bg-surface-container-lowest text-outline font-mono text-[11px]">
+                      23.7925° N, 90.4078° E
+                    </div>
+                  </div>
+                  <!-- Stylized Architectural Coordinate Centerpiece -->
+                  <div class="flex flex-col items-center justify-center text-center gap-space-sm my-auto">
+                    <div
+                      class="w-16 h-16 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-xl ring-4 ring-primary-fixed">
+                      <span class="material-symbols-outlined text-[32px]">storefront</span>
+                    </div>
+                    <div class="p-3 rounded-lg bg-surface-container-lowest shadow-lg max-w-xs">
+                      <span class="font-headline-sm text-headline-sm text-on-surface block">ShopMind AI · Gulshan
+                        Atelier</span>
+                      <span class="font-label-sm text-label-sm text-outline-variant block mt-0.5">Road 79 · Private
+                        Tasting Salon &amp; B2B Liaison Hub</span>
+                    </div>
+                  </div>
+                  <!-- Map Bottom Reference Rail -->
+                  <div class="flex items-center justify-between text-outline font-label-sm text-label-sm">
+                    <span class="flex items-center gap-1"><span
+                        class="material-symbols-outlined text-[16px]">water</span> Gulshan Lake Waterfront East</span>
+                    <span class="flex items-center gap-1"><span
+                        class="material-symbols-outlined text-[16px]">local_parking</span> Reserved Patron Valet
+                      Available</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Section 9: Contact FAQ Accordion ("A Few Helpful Answers") -->
+      <section class="w-full bg-surface-container-low py-space-xl" id="contact-faq">
+        <div class="max-w-[1440px] mx-auto px-margin flex flex-col gap-space-lg">
+          <div class="flex flex-col gap-1 max-w-2xl">
+            <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">06 ·
+              Clear Protocols</span>
+            <h2 class="font-headline-xl text-headline-xl text-on-surface">A Few Helpful Answers</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant">
+              Transparent expectations regarding response times, tax certifications, sample inspections, and order
+              escalations.
+            </p>
+          </div>
+          <div class="max-w-4xl flex flex-col gap-space-sm">
+            <!-- FAQ Item 1 -->
+            <details
+              class="group p-space-md rounded-xl bg-surface-container-lowest shadow-sm [&amp;_summary::-webkit-details-marker]:hidden">
+              <summary
+                class="flex items-center justify-between cursor-pointer text-on-surface font-headline-sm text-headline-sm">
+                <span>How quickly will I receive a reply to my business inquiry?</span>
+                <span
+                  class="material-symbols-outlined text-outline transition-transform group-open:rotate-180">expand_more</span>
+              </summary>
+              <div class="mt- space-md pt-space-sm text-on-surface-variant font-body-md text-body-md leading-relaxed">
+                During regular working hours (Saturday to Thursday, 10:00 – 19:00 BST), business inquiries and corporate
+                requests are reviewed within 4 hours. General correspondence is reliably answered within 1 business day.
+                We maintain dedicated liaisons rather than automated script bots.
+              </div>
+            </details>
+            <!-- FAQ Item 2 -->
+            <details
+              class="group p-space-md rounded-xl bg-surface-container-lowest shadow-sm [&amp;_summary::-webkit-details-marker]:hidden">
+              <summary
+                class="flex items-center justify-between cursor-pointer text-on-surface font-headline-sm text-headline-sm">
+                <span>How do I request a formal NBR Mushak-6.3 tax invoice for corporate accounting?</span>
+                <span
+                  class="material-symbols-outlined text-outline transition-transform group-open:rotate-180">expand_more</span>
+              </summary>
+              <div class="mt- space-md pt-space-sm text-on-surface-variant font-body-md text-body-md leading-relaxed">
+                You can indicate this requirement during checkout, or mention your organization's registered 13-digit
+                BIN (Business Identification Number) in the B2B Inquiry Form above. Our finance compliance wing
+                generates verifiable Mushak-6.3 documents printed on authorized challan stationery delivered with your
+                batch.
+              </div>
+            </details>
+            <!-- FAQ Item 3 -->
+            <details
+              class="group p-space-md rounded-xl bg-surface-container-lowest shadow-sm [&amp;_summary::-webkit-details-marker]:hidden">
+              <summary
+                class="flex items-center justify-between cursor-pointer text-on-surface font-headline-sm text-headline-sm">
+                <span>Can our company inspect physical samples before placing a bulk procurement order?</span>
+                <span
+                  class="material-symbols-outlined text-outline transition-transform group-open:rotate-180">expand_more</span>
+              </summary>
+              <div class="mt- space-md pt-space-sm text-on-surface-variant font-body-md text-body-md leading-relaxed">
+                Yes. We host private sample review sessions at our Gulshan Atelier for orders exceeding 15 units.
+                Alternatively, our white-glove courier can dispatch a curated leather, stoneware, or audio test specimen
+                box directly to your corporate office for executive committee evaluation.
+              </div>
+            </details>
+            <!-- FAQ Item 4 -->
+            <details
+              class="group p-space-md rounded-xl bg-surface-container-lowest shadow-sm [&amp;_summary::-webkit-details-marker]:hidden">
+              <summary
+                class="flex items-center justify-between cursor-pointer text-on-surface font-headline-sm text-headline-sm">
+                <span>Can international brands or suppliers outside Bangladesh partner with ShopMind AI?</span>
+                <span
+                  class="material-symbols-outlined text-outline transition-transform group-open:rotate-180">expand_more</span>
+              </summary>
+              <div class="mt- space-md pt-space-sm text-on-surface-variant font-body-md text-body-md leading-relaxed">
+                Yes. We facilitate bonded customs clearance through EPB-registered channels for verified overseas
+                ateliers and luxury equipment producers. Overseas proposals should include CE/RoHS certifications,
+                export provenance papers, and distribution exclusivity scopes for the South Asian corridor.
+              </div>
+            </details>
+            <!-- FAQ Item 5 -->
+            <details
+              class="group p-space-md rounded-xl bg-surface-container-lowest shadow-sm [&amp;_summary::-webkit-details-marker]:hidden">
+              <summary
+                class="flex items-center justify-between cursor-pointer text-on-surface font-headline-sm text-headline-sm">
+                <span>Where should I go for immediate assistance with an existing order placed today?</span>
+                <span
+                  class="material-symbols-outlined text-outline transition-transform group-open:rotate-180">expand_more</span>
+              </summary>
+              <div class="mt- space-md pt-space-sm text-on-surface-variant font-body-md text-body-md leading-relaxed">
+                For existing orders requiring rider dispatch modifications, immediate address changes, or live GPS
+                telemetry, please visit our <a class="text-primary font-semibold underline" href="#">Order Tracking
+                  Suite (Page 08)</a> or contact the WhatsApp Hotline (+880 1712 345678) directly for immediate
+                sub-minute attention.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <!-- Section 10: Patron Reassurance Bar & Clean Finish -->
+      <section class="w-full bg-surface-container py-space-lg">
+        <div class="max-w-[1440px] mx-auto px-margin">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter text-center md:text-left">
+            <div class="flex items-center gap-space-sm">
+              <div
+                class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary shrink-0 shadow-sm">
+                <span class="material-symbols-outlined text-[20px]">alt_route</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-label-md text-label-md text-on-surface font-semibold">Direct Atelier Routing</span>
+                <span class="font-label-sm text-[11px] text-outline">Zero Call-Center Runarounds</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-space-sm">
+              <div
+                class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary shrink-0 shadow-sm">
+                <span class="material-symbols-outlined text-[20px]">account_balance</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-label-md text-label-md text-on-surface font-semibold">NBR Compliant Billing</span>
+                <span class="font-label-sm text-[11px] text-outline">Mushak-6.3 Verified Invoices</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-space-sm">
+              <div
+                class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary-container shrink-0 shadow-sm">
+                <span class="material-symbols-outlined text-[20px]">lock</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-label-md text-label-md text-on-surface font-semibold">Encrypted Telemetry</span>
+                <span class="font-label-sm text-[11px] text-outline">Strict Privacy &amp; Data Security</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-space-sm">
+              <div
+                class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface shrink-0 shadow-sm">
+                <span class="material-symbols-outlined text-[20px]">person_check</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-label-md text-label-md text-on-surface font-semibold">Dhaka Concierge Liaisons</span>
+                <span class="font-label-sm text-[11px] text-outline">Authentic Human Discretion</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="w-full bg-inverse-surface text-inverse-on-surface py-space-xl">
+    <div class="max-w-[1440px] mx-auto px-margin">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter mb-space-xl">
+        <div class="flex flex-col gap-space-sm">
+          <div class="flex items-center gap-space-xs"><span
+              class="font-headline-sm text-headline-sm font-semibold tracking-tight text-on-primary">ShopMind AI</span>
+          </div>
+          <p class="font-body-md text-body-md text-outline-variant max-w-sm">Lumière Bengal Atelier brings
+            conversational discernment, artisanal curation, and editorial commerce to Dhaka, Chittagong, and the
+            discerning global diaspora.</p>
+          <div class="flex items-center gap-2 mt-space-sm text-primary-fixed"><span
+              class="material-symbols-outlined text-[18px]">shield</span><span
+              class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Certified AI Atelier
+              Concierge</span></div>
+        </div>
+        <div class="flex flex-col gap-space-sm"><span
+            class="font-label-lg text-label-lg text-on-primary font-semibold tracking-wider uppercase">Atelier
+            Address</span>
+          <p class="font-body-md text-body-md text-outline-variant">[Verified Office / Atelier Address, Gulshan-2, Dhaka
+            1212]</p><span class="font-label-sm text-label-sm text-outline-variant mt-1">Private Tastings &amp; Salon
+            Consultations by Appointment</span>
+        </div>
+        <div class="flex flex-col gap-space-sm"><span
+            class="font-label-lg text-label-lg text-on-primary font-semibold tracking-wider uppercase">Concierge &amp;
+            Inquiries</span>
+          <div class="flex flex-col gap-1"><span class="font-body-md text-body-md text-outline-variant">Direct:
+              [Verified Direct Line]</span><span class="font-body-md text-body-md text-outline-variant">WhatsApp:
+              [Verified WhatsApp Desk]</span><span class="font-body-md text-body-md text-outline-variant">Directives:
+              liaison@shopmind.ai</span></div>
+        </div>
+        <div class="flex flex-col gap-space-sm"><span
+            class="font-label-lg text-label-lg text-on-primary font-semibold tracking-wider uppercase">Compliance &amp;
+            Legal</span>
+          <div class="flex flex-col gap-1.5 text-outline-variant font-body-md text-body-md"><span>NBR VAT Registration:
+              [NBR-VAT-1212-7890]</span><span>Export Promotion Bureau (EPB) Registered</span><span>Bangladesh Trade
+              License: TRAD/DNCC/021944</span></div>
+        </div>
+      </div>
+      <div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md">
+        <div class="font-label-sm text-label-sm text-outline-variant">© 2025 ShopMind AI. Lumière Bengal Atelier. All
+          rights reserved. NBR Compliant e-Commerce Entity.</div>
+        <div class="flex items-center gap-space-md font-label-sm text-label-sm text-outline-variant"><a
+            class="hover:text-on-primary transition-colors" href="#">Terms of Service</a><a
+            class="hover:text-on-primary transition-colors" href="#">Privacy Policy</a><a
+            class="hover:text-on-primary transition-colors" href="#">VAT Compliance</a><a
+            class="hover:text-on-primary transition-colors" href="#">Concierge Protocol</a></div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

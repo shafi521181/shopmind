@@ -1,0 +1,37 @@
+/**
+ * Design/Brand.html imagery — merchandising preview only.
+ */
+const g = (id: string) => `https://lh3.googleusercontent.com/aida-public/${id}`;
+
+export const brandsDesignMedia = {
+  heroMain: g(
+    "AB6AXuAfBTTTMC1luC99m1M-RlhyEpuuuGiaPA_wy5N5ehDhkrB7Mp7it6c_JFghKhVlIFtS1T9BDG4uLzWmTqxwUUwS21Yrx6x4q1i4F3jdpEcnpetkJks3hd8eLFqJc8GYLPJkAm4tjBhvHeqtDOYAweWDlEYURmojyCu6PedZGX_xVlZh8t9OUuYBOkMIVdfxugB38gIt0jyC3QatCGwm1spQzkmFGWEs8SgOaxgBtis",
+  ),
+  heroLeather: g(
+    "AB6AXuD1YLWmgDag-tSxM_uZJTYgeNsgoVqmZ6cjpndb2JxDc0QDifue30uZv0wQZd4Vzl-4Ln4kIPtoQ97dRao8JrigAylEr-ajuExUB85P2G7JnsHKVE1aBoI2Aeb72yEsnPsvwe1XxvhxmJ5bp_Dpo3P0MFEUKK0p5H-zaalUFTbVyImpwt7_twtaQE3WbJh0lZttZaKQlnr8qsH--ls4MdMnSaphk6DuZYRGy9zdQXQ",
+  ),
+  heroCeramic: g(
+    "AB6AXuD4XSt29zdHE5GEhohcflDRileNuxc59hVAL9-0gp2a2bI-IJ5f0OxQ3UT-HU1_H924OeCcY2n1YgE2GfZro5YpiPXpVFfdJtqnZJg_vQvA98guOYsHaEnoSkEPpDBvHXQYE09bkMdfnO3fi2eKk2U3pSQyFmnR58HoxLfJUilpJRbZieNi_Q3fFOhWrfVdbPvq0q_c06RElE1c6X-XcP7SiMXsixjpBFtFJ_r6nLs",
+  ),
+  spotSony: g(
+    "AB6AXuD_wCSZzxz-TaHkQ6ZK_aAnR86k0Adw3UWVvGQ79r8-lCfNclNBaAdwPzt6WG_scNTkNx4qu6j0UsLy5QOIVXz6OBcVoCKk9K2lKlOeV-mtHeP24ITANU_7SFk-33Hxp-tOvyuOEpI3Ls_mMKjgQrdW59j9xM8quY-uHgCtiSSJFY0xEv6G1IA84qXr1cdmcEQI-wKFw8BopRTCkxmUwRqOf5dmwUZlyLrx5I9dT9A",
+  ),
+  spotBO: g(
+    "AB6AXuDVzEgQmupbqoHTgD8Tee3wMfIjh9od_JPArf65Z8YyYP-YWDPkWHhu4l5hcbSU-Ju7wTjgqFyFoz5NQW06F0J3X0Yyma2FLhxfjk3HjTfVzx5_P2V6ByoHcQNjnPhtbbXYMWrAqtwxrK73CgU0k6hE5Xmra27CahW5zGteMe9ITavRjtD_sj8jBd_WkRZ_-BmKp0_v_8tdsWa-EkI6HMhTZDbVAjS3GbBh2sAe2EU",
+  ),
+  spotWeavers: g(
+    "AB6AXuAvkT1Yk2L__VhhgIJK2xRJ_cgN3ZtwJKjMZ3qtJ_2TVWIwDBD8EcaEO-c6yCsnmO9yyo32S_aaDTcj2ojoNx6GuEVSsUv7MG7oVqdK5nlW5n9nGIkZVDpl-s5vcmi-h5HqJHKQbovDJOVgBaIcibiqUF-Et31qW4uYxTV19BcGRxNUjurEZ407DDLVyYQY3kV5xOkH0FlLWlOoO2BMxjz80J2CnkBsrRbgx_7Hqes",
+  ),
+  spotStudio: g(
+    "AB6AXuBsRUW_SpW9Ywy4emFmtQ7np-Zjfe_qQnzHhmNHqBpaXo-JPQYH4c_DFYg1UCck8AnKpXqVfY_JJDY76U31K4cHOIiWM4vpa1g57cwq5K_sUYE3DmGyxraQORnAvcw9lMpk6zj4fjhJrJX5ghbGkLwx3WOmF_DsZJvvUGrKuombp8scv4xXDIZhZMkBK2QUpUWVPoTdPQEj-gLFxIgQ8_EflDEHb0MUCd8yZm4I61g",
+  ),
+  storyDesk: g(
+    "AB6AXuDESkzyp0a3654FmDWBs0KXrEBOVNPtnKWHnFph7FQJdTt9QmZwt2Axu2nv7gVnYP7zvXC_w1c0jQDevqrnOPzyz3aFuWbXVRhBO4AxA9SyxcDune8xRGqCXRp90qNptszyAsFDjfna9yuQ-vXqOBkaPEr6LenNaaG_bK7JDtmkNPll8qr4clg074k5jlhFThCnYl0u9Haow37GZDchaRdYeSl4xwi_iO2zgtTDUfg",
+  ),
+  storyTransit: g(
+    "AB6AXuB4Qz7iQXx1b7rm_0S2KfXrFgOEzREdeE3hrcKhFJ_XH_nkO5xKJ1ZijB87wkd9HMTj_iTILoLNPmO37d5sPxujqq7Jmy7fg6ooE-3O8rkSSMf9wrSC6kPP-Y89sp1LwHfv9C4h84tPSyKnqDs1f5mPx9KNNXeenHcSwpju50NCbIPe0CWJVaEbxkSEFLYngaPuf008GoMJeA8myhv3sJAEGbtH7YuKO-Y7BH8SQPA",
+  ),
+  storySylhet: g(
+    "AB6AXuBVAH3G3Efm0rAhzR_TgEeH0mWxSUGo1kPGOvVHu-ixq4bBSkgVCsPSpQ0SRxVlR2F1woggEyNVk3WInZI2u8tQBQyFjKH8QP1s740f4fIhLu_1MVlEv9oF7uUaQSKmS9wA-fUTJc5iiG0HdGoRbV8ZLJ6G58pXYuIhtvsxrA-4tQ-4_iRw4BIVIB8fxsaE8FF3A5hvLoOVxMa9ZR9_tEgmNELQFV0VDb9gkyCEtr4",
+  ),
+} as const;

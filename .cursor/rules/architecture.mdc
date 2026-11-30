@@ -1,0 +1,16 @@
+---
+description: ShopMind AI architecture and coding standards
+globs:
+alwaysApply: true
+---
+
+# Architecture
+
+- Single-vendor eCommerce only. Never build marketplace seller flows.
+- Apps live at `/storefront` (Next.js), `/admin` (Vite React), `/backend` (Laravel API).
+- `/Design` is immutable Stitch source — do not edit, rename, or delete.
+- Prefer services/actions over fat controllers in Laravel.
+- Prefer feature folders + reusable components in frontends.
+- Do not invent live stock, pricing, warranty, delivery, or payment facts.
+- AI assists shopping; classic browse/filter/cart/checkout must always work without AI.
+- Execute only the requested phase. Do not implement future commerce modules early.

@@ -1,0 +1,1670 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="web_standard" name="shell-type" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <style>
+    @layer base {
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        overscroll-behavior: none;
+      }
+
+      main>:first-child {
+        margin-top: 0 !important;
+      }
+
+      main>:last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script
+    id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-fixed-dim": "#c8c6c5", "secondary-fixed": "#ffdbca", "tertiary": "#3f3f3f", "surface-tint": "#5e3ee1", "inverse-on-surface": "#f2f1ee", "secondary": "#9d4300", "surface-container-low": "#f4f3f1", "on-primary-fixed-variant": "#451ac9", "on-secondary": "#ffffff", "on-surface-variant": "#484555", "inverse-primary": "#c9bfff", "secondary-fixed-dim": "#ffb690", "on-tertiary-fixed": "#1c1b1b", "background": "#faf9f6", "on-error": "#ffffff", "on-background": "#1a1c1a", "on-tertiary": "#ffffff", "primary-fixed": "#e5deff", "primary": "#3e05c3", "on-tertiary-container": "#cecbcb", "on-secondary-fixed": "#341100", "error-container": "#ffdad6", "on-surface": "#1a1c1a", "secondary-container": "#fd761a", "outline-variant": "#c9c4d8", "inverse-surface": "#2f312f", "primary-container": "#5634d9", "surface-container-highest": "#e3e2e0", "tertiary-container": "#575656", "primary-fixed-dim": "#c9bfff", "on-primary-fixed": "#1b0063", "on-primary-container": "#cfc6ff", "surface-bright": "#faf9f6", "tertiary-fixed": "#e5e2e1", "outline": "#797587", "on-tertiary-fixed-variant": "#474746", "error": "#ba1a1a", "surface-container-high": "#e9e8e5", "surface-variant": "#e3e2e0", "surface-dim": "#dbdad7", "surface-container-lowest": "#ffffff", "on-error-container": "#93000a", "surface": "#faf9f6", "surface-container": "#efeeeb", "on-primary": "#ffffff", "on-secondary-fixed-variant": "#783200", "on-secondary-container": "#5c2400" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin-sm": "1.25rem", "margin": "3rem", "space-xl": "2.5rem", "gutter": "1.5rem", "space-sm": "0.5rem", "gutter-sm": "1rem", "space-xs": "0.25rem", "space-md": "1rem", "space-lg": "1.5rem" }, "fontFamily": { "body-xl": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Playfair Display"], "headline-2xl-mobile": ["Playfair Display"], "headline-lg": ["Playfair Display"], "body-md": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-2xl": ["Playfair Display"], "headline-xl": ["Playfair Display"], "headline-sm": ["Playfair Display"], "headline-md": ["Playfair Display"], "price-display": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Playfair Display"], "label-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"] }, "fontSize": { "body-xl": ["18px", { "lineHeight": "28px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }], "headline-2xl-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "500" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-2xl": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }], "price-display": ["20px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }], "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }] } } } }</script>
+</head>
+
+<body class="bg-surface font-body-md text-body-md text-on-surface antialiased">
+  <header class="fixed top-0 left-0 w-full z-50">
+    <div class="bg-inverse-surface text-inverse-on-surface text-label-sm font-label-sm py-space-xs">
+      <div class="w-full max-w-[1440px] mx-auto px-margin flex items-center justify-between">
+        <div class="flex items-center gap-space-lg"><span class="flex items-center gap-space-xs"><span
+              class="material-symbols-outlined text-[14px] text-primary-fixed">local_shipping</span><span>Complimentary
+              express delivery across Bangladesh on orders over ৳3,500</span></span><span
+            class="hidden lg:inline text-outline-variant">•</span><span class="hidden lg:inline">Curated Eid &amp;
+            Spring Collections</span><span class="hidden lg:inline text-outline-variant">•</span><span
+            class="hidden lg:inline">Easy 14-day returns</span></div>
+        <div class="flex items-center gap-space-md"><button
+            class="hover:text-primary-fixed transition-colors flex items-center gap-space-xs"><span>EN /
+              বাংলা</span></button><span class="text-outline-variant">|</span><button
+            class="hover:text-primary-fixed transition-colors flex items-center gap-space-xs"><span
+              class="font-label-sm text-label-sm">BDT (৳)</span><span
+              class="material-symbols-outlined text-[14px]">expand_more</span></button></div>
+      </div>
+    </div>
+    <div class="h-20 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+      <div class="w-full max-w-[1440px] h-full mx-auto px-margin flex items-center justify-between gap-gutter">
+        <div class="flex items-center gap-space-xl flex-shrink-0"><a class="flex items-center gap-space-xs group"
+            data-path="shop" href="#"><span
+              class="font-headline-md text-headline-md font-semibold tracking-tight text-on-surface">ShopMind</span><span
+              class="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm font-bold"><span
+                class="material-symbols-outlined text-[12px]">auto_awesome</span><span>AI</span></span></a>
+          <nav class="hidden xl:flex items-center gap-space-md font-label-lg text-label-lg"
+            data-active-classes="text-primary font-bold"><a
+              class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="shop"
+              href="#">Shop</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1"
+              data-path="categories" href="#">Categories</a><a
+              class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="new-arrivals"
+              href="#">New Arrivals</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1"
+              data-path="best-sellers" href="#">Best Sellers</a><a
+              class="text-on-surface-variant hover:text-on-surface transition-colors py-1" data-path="deals"
+              href="#">Deals</a><a class="text-on-surface-variant hover:text-on-surface transition-colors py-1"
+              data-path="brands" href="#">Brands</a></nav>
+        </div>
+        <div class="flex-1 max-w-xl mx-auto">
+          <div class="relative flex items-center w-full"><span
+              class="material-symbols-outlined absolute left-space-md text-primary text-[20px] pointer-events-none">auto_awesome</span><input
+              class="w-full pl-11 pr-12 py-2.5 bg-surface-container-lowest text-on-surface font-body-md text-body-md rounded-full shadow-[0_1px_8px_rgba(0,0,0,0.04)] focus:outline-none focus:ring-2 focus:ring-primary/20 placeholder:text-on-surface-variant/70 transition-all"
+              placeholder="Search products, styles, or describe what you need..." type="text" /><button
+              class="absolute right-space-md text-on-surface-variant hover:text-primary transition-colors flex items-center"
+              title="Visual AI Search"><span class="material-symbols-outlined text-[20px]">photo_camera</span></button>
+          </div>
+        </div>
+        <div class="flex items-center gap-space-lg flex-shrink-0"><a
+            class="hidden sm:flex items-center gap-space-xs text-on-surface-variant hover:text-on-surface transition-colors font-label-lg text-label-lg"
+            data-path="login" href="#"><span
+              class="material-symbols-outlined text-[22px]">account_circle</span><span>Sign In</span></a><a
+            class="relative p-1 text-on-surface-variant hover:text-on-surface transition-colors flex items-center"
+            data-path="wishlist" href="#" title="Wishlist"><span
+              class="material-symbols-outlined text-[24px]">favorite</span><span
+              class="absolute -top-1 -right-1.5 w-4 h-4 rounded-full bg-primary text-on-primary font-label-sm text-[10px] flex items-center justify-center font-bold">3</span></a><a
+            class="flex items-center gap-space-sm pl-space-sm py-1.5 pr-3 rounded-full hover:bg-surface-container-low transition-colors"
+            data-path="cart" href="#">
+            <div class="relative flex items-center"><span
+                class="material-symbols-outlined text-[24px] text-on-surface">shopping_bag</span><span
+                class="absolute -top-1 -right-1.5 w-4 h-4 rounded-full bg-secondary-container text-on-secondary font-label-sm text-[10px] flex items-center justify-center font-bold">2</span>
+            </div>
+            <div class="hidden md:flex flex-col text-left"><span
+                class="font-label-sm text-label-sm text-on-surface-variant leading-none">Bag</span><span
+                class="font-label-md text-label-md font-bold text-on-surface">৳8,450</span></div>
+          </a>
+          <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span
+              class="material-symbols-outlined text-on-primary text-[18px]">person</span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="w-full pt-28 bg-surface min-h-[calc(100vh-280px)]">
+    <div class="flex flex-col w-full">
+      <!-- BREADCRUMB & EDITORIAL INTRO -->
+      <section class="w-full max-w-[1440px] mx-auto px-margin-sm md:px-margin pt-space-md pb-space-lg">
+        <div class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant mb-space-md">
+          <a class="hover:text-primary transition-colors" href="#">Home</a>
+          <span>/</span>
+          <a class="hover:text-primary transition-colors" href="#">Shop</a>
+          <span>/</span>
+          <span class="text-on-surface font-semibold">All Products</span>
+          <span
+            class="ml-space-xs px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">128
+            Items Curated</span>
+        </div>
+        <!-- Split Editorial Banner -->
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center rounded-xl bg-surface-container-lowest p-space-lg md:p-space-xl shadow-sm">
+          <div class="lg:col-span-6 flex flex-col justify-center space-y-space-md">
+            <div
+              class="flex items-center gap-space-xs text-primary font-label-sm text-label-sm tracking-widest uppercase">
+              <span class="material-symbols-outlined text-[16px]">stars</span>
+              <span>The ShopMind Edit</span>
+            </div>
+            <h1
+              class="font-headline-2xl text-headline-xl md:text-headline-2xl text-on-surface font-semibold tracking-tight leading-tight">
+              Discover Something <span class="italic font-normal">Extraordinary</span>.
+            </h1>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+              Thoughtfully selected essentials, artisanal masterpieces from across Bengal, and contemporary audio
+              sanctuaries—orchestrated through anticipatory intelligence.
+            </p>
+            <div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+              <div
+                class="flex items-center gap-2 text-on-surface font-label-md text-label-md bg-surface-container-low px-3 py-1.5 rounded-full">
+                <span class="w-2 h-2 rounded-full bg-secondary-container animate-ping"></span>
+                <span>Gulshan &amp; Banani 3-Hour Express Active</span>
+              </div>
+              <div class="flex items-center gap-1.5 text-on-surface-variant font-label-md text-label-md">
+                <span class="material-symbols-outlined text-[18px] text-primary">verified</span>
+                <span>100% Genuine Atelier Sourcing</span>
+              </div>
+            </div>
+          </div>
+          <!-- Right Lifestyle Dual-Montage -->
+          <div class="lg:col-span-6 grid grid-cols-2 gap-space-md relative">
+            <div class="relative overflow-hidden rounded-lg aspect-[4/5] shadow-md group">
+              <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                data-alt="Close up photograph of exquisite ivory and gold handwoven Dhaka Jamdani silk textile with geometric heritage motifs draped softly in natural morning light, luxury South Asian atelier aesthetic."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWsLk0tda59OBK1dqdN8zRgUu-H5spfFyhX3xHRKCtZyVu59ztxaC89NfS08y8mMy5msjt6BradtaZMu9asH58IX6CQMYAXKOrcjK-y6V7KKbn04FObl9yLQ7WpV-_mOGpcJ9Yj4FEaf2m6XwE4_6UNmH-eTvhjDwCOegnZlqgM3m89u-uKGfGOA1VH7M-AttHO15Lhs6aAzKXpO7focHc5_V6eFD-Dy6HTKOIERg" />
+              <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 via-transparent to-transparent">
+              </div>
+              <div class="absolute bottom-3 left-3 right-3 text-surface-container-lowest">
+                <span class="font-label-sm text-label-sm uppercase tracking-wider block opacity-80">Heritage
+                  Weaves</span>
+                <span class="font-headline-sm text-headline-sm font-medium">Dhaka Jamdani &amp; Silk</span>
+              </div>
+            </div>
+            <div class="relative overflow-hidden rounded-lg aspect-[4/5] shadow-md mt-6 group">
+              <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                data-alt="Architectural minimalist living room corner in Dhaka featuring precision Danish audio equipment Bang and Olufsen speaker on warm teakwood plinth with architectural shadow play."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_E7qZwqYbnZ78b7hCbA_dShiHnUGY_pWPoow01sMd2i5FBEKWm_67graTyunhe444zI_Ow91uiZAqWGsSePEyz6lk5ekMpjepFXlSQQR1XGpmvqrCgCxpyFdJsItp5mb_doecLFUmTwX_cEolIYtov9Li3wiKFw51ZQlxIiZrMWxfog7kmigxK6LOzGQtQx88T_Q_A-vtitkNPa_T489cIY-4qstpwnf7fkw3ZjE" />
+              <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 via-transparent to-transparent">
+              </div>
+              <div class="absolute bottom-3 left-3 right-3 text-surface-container-lowest">
+                <span class="font-label-sm text-label-sm uppercase tracking-wider block opacity-80">Acoustic
+                  Precision</span>
+                <span class="font-headline-sm text-headline-sm font-medium">High-Craft Audio</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- HORIZONTAL VISUAL CATEGORY CAROUSEL -->
+      <section class="w-full max-w-[1440px] mx-auto px-margin-sm md:px-margin py-space-sm">
+        <div class="flex items-center justify-between mb-space-sm">
+          <span
+            class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">Curation
+            Pillars</span>
+          <span class="font-label-sm text-label-sm text-primary flex items-center gap-1 cursor-pointer hover:underline">
+            <span>View all disciplines</span>
+            <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+          </span>
+        </div>
+        <div class="flex items-center gap-space-md overflow-x-auto pb-space-sm scrollbar-none">
+          <!-- Category 1: All -->
+          <button
+            class="flex items-center gap-space-sm px-5 py-2.5 rounded-full bg-on-surface text-surface-container-lowest font-label-md text-label-md font-semibold whitespace-nowrap shadow-sm hover:opacity-95 transition-all">
+            <span class="material-symbols-outlined text-[18px]">apps</span>
+            <span>All Disciplines (128)</span>
+          </button>
+          <!-- Category 2: Fashion -->
+          <button
+            class="flex items-center gap-space-sm px-4 py-2 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-md text-label-md whitespace-nowrap transition-all shadow-sm">
+            <div class="w-6 h-6 rounded-full overflow-hidden flex-shrink-0">
+              <img class="w-full h-full object-cover"
+                data-alt="Macro portrait of luxurious black and gold embroidered silk shawl detail."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpZQcV-7z3vIYvtoBF9gqqbmyRE9Iuz7wfA8-W5cJGOsaGGs3VY4ky5qHieMGPsDWLPRG_vG9HSouBRdlRba6IF52dpNEA4o3jbtbm3ChIMf48FdDNiFdQ5Qjn8o79enQSaxWncqgoAMwwbnGPpM6_50miGu7CsMEqmJZzd-Xe1sRM_oBixmoYyeV9cQx8uxVcbRyy8zlBVaPoXZjPO-7k0f_s2mOt26re4ekHhuM" />
+            </div>
+            <span>Fashion &amp; Silks</span>
+            <span class="text-on-surface-variant font-label-sm text-label-sm">42</span>
+          </button>
+          <!-- Category 3: Audio & Tech -->
+          <button
+            class="flex items-center gap-space-sm px-4 py-2 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-md text-label-md whitespace-nowrap transition-all shadow-sm">
+            <div class="w-6 h-6 rounded-full overflow-hidden flex-shrink-0">
+              <img class="w-full h-full object-cover"
+                data-alt="Brushed aluminum speaker grille detail close up with warm ambient light."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA81sEl5JJRm386sAbDJFxEPTxKKNxTo19vwwrZlmaQ4KXsQ-XKVuJoVKZBnfPrA7w0Sj3cT5RVa5X0ylUCtgZv24MPRvt41c8lJMRfQWFXG-xpnMMixHuAocKDW3QfnoFyYUXY0drJ11hyISdhQBTVXCFScXEBSwv5_8PtrTE9FsCMMwiKnFUmg5gIrfhLK3y0WBfFg9v1ZSlXPQgrqln0S-4OrjmX5t_dGSXJF3o" />
+            </div>
+            <span>Audiophile &amp; Tech</span>
+            <span class="text-on-surface-variant font-label-sm text-label-sm">28</span>
+          </button>
+          <!-- Category 4: Home -->
+          <button
+            class="flex items-center gap-space-sm px-4 py-2 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-md text-label-md whitespace-nowrap transition-all shadow-sm">
+            <div class="w-6 h-6 rounded-full overflow-hidden flex-shrink-0">
+              <img class="w-full h-full object-cover"
+                data-alt="Chittagong teak wood curved armchair armrest with natural cane weave texture."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0NCFQAYVp1FRRoxGwRZLLxTRfNYD2cEpFg14IKpFM69imhbTFC_QAeeqqA5YJSZJ04N1_LRjyblVvWb7lzUx3KwkfynsQqBbpAZ5IXAAwYV9Puzv6CZSvqyb5nSYelhf2rHIBT4hIajPe6V-S230TfAfUniSU05bZStjo8dSNHye4YzOogOs21pIy1-f2uUFnrpyX3-FJpu5XahCZmmlCC3JuCL5ZsqXlz1GdkBA" />
+            </div>
+            <span>Artisanal Home</span>
+            <span class="text-on-surface-variant font-label-sm text-label-sm">31</span>
+          </button>
+          <!-- Category 5: Perfumery -->
+          <button
+            class="flex items-center gap-space-sm px-4 py-2 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-md text-label-md whitespace-nowrap transition-all shadow-sm">
+            <div class="w-6 h-6 rounded-full overflow-hidden flex-shrink-0">
+              <img class="w-full h-full object-cover"
+                data-alt="Amber glass fragrance flacon with golden botanical liquid and brass stopper."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCilLM3F4Ef62H1mAKMc73BkTwLv0ULT0iOhwIrid-2qmUeBEctdStC6hNY1MxBAedWPJv_e9iVCH4MJ2DCY53IMQHsrtSQugDXki2NGcbfdErvn3RC4gccW_Jm5rBoKv_8NmqkWkEnWYj0fNc-NhTM-XIlBbphwWWOxzqKb6Q4l8k0O5gcxysFVJtvG_nL1ERXRXXtAKXEymwl71zW0KyCBgu4B-k0Gg1ZkX4zmq0" />
+            </div>
+            <span>Botanical Perfumery</span>
+            <span class="text-on-surface-variant font-label-sm text-label-sm">15</span>
+          </button>
+          <!-- Category 6: Accessories -->
+          <button
+            class="flex items-center gap-space-sm px-4 py-2 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-md text-label-md whitespace-nowrap transition-all shadow-sm">
+            <div class="w-6 h-6 rounded-full overflow-hidden flex-shrink-0">
+              <img class="w-full h-full object-cover"
+                data-alt="Natural vegetable tanned leather goods neatly arranged on warm linen surface."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3RNdf2jFnJeHsGezezN_OsXBKiB5sgz-iwAxnstGPOilzy-MNRUy_Dadip8qOhclRV3ZQkIFpZlGuLUcrpYXnsgQqkoyIn_VoIVthMpkPzC0BfVQBJcJTD-S219MauecrIROF0m5OEreyi0_3crTCiZrRGGnUlEGCH9gZrtf1_EMnRYWrbKiou4Ykd0FRobGz-8UOmcDL9sZLQYldk-bD-DMBxYDzx7g-8ZslJK4" />
+            </div>
+            <span>Curated Accessories</span>
+            <span class="text-on-surface-variant font-label-sm text-label-sm">12</span>
+          </button>
+        </div>
+      </section>
+      <!-- SIGNATURE AI SMART DISCOVERY BAR -->
+      <section class="w-full max-w-[1440px] mx-auto px-margin-sm md:px-margin my-space-md">
+        <div class="p-space-lg rounded-xl bg-primary-fixed/20 shadow-sm relative overflow-hidden">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm mb-space-md">
+            <div class="flex items-center gap-2">
+              <span class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary shadow-sm">
+                <span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+              </span>
+              <div>
+                <h2 class="font-headline-sm text-headline-sm font-semibold text-on-surface">
+                  Looking for something specific? Ask ShopMind Concierge.
+                </h2>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                  Semantic AI search parses natural language, fabric preferences, acoustic specs, or room aesthetics.
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex items-center gap-1.5 self-start md:self-auto bg-surface-container-lowest px-3 py-1.5 rounded-full text-on-surface-variant font-label-sm text-label-sm shadow-sm">
+              <span class="w-2 h-2 rounded-full bg-primary"></span>
+              <span>Bengali &amp; English Context Aware</span>
+            </div>
+          </div>
+          <!-- Input Bar -->
+          <div class="relative flex items-center w-full mb-space-sm">
+            <span
+              class="material-symbols-outlined absolute left-4 text-primary text-[22px] pointer-events-none">auto_awesome</span>
+            <input
+              class="w-full pl-12 pr-32 py-3.5 bg-surface-container-lowest text-on-surface font-body-md text-body-md rounded-full shadow-sm focus:outline-none focus:ring-2 focus:ring-primary/20 placeholder:text-on-surface-variant/70"
+              placeholder="e.g. 'Breathable organic silk for warm Dhaka evenings under ৳20,000' or 'Wireless audio with wooden accents'..."
+              type="text" />
+            <div class="absolute right-2 flex items-center gap-1">
+              <button class="p-2 text-on-surface-variant hover:text-primary transition-colors rounded-full"
+                title="Visual Camera Search">
+                <span class="material-symbols-outlined text-[20px]">photo_camera</span>
+              </button>
+              <button
+                class="px-5 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-container transition-all shadow-sm">
+                Inquire
+              </button>
+            </div>
+          </div>
+          <!-- Prompt Suggestion Chips -->
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Try
+              asking:</span>
+            <button
+              class="px-3 py-1 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-sm text-label-sm shadow-sm transition-colors flex items-center gap-1">
+              <span class="material-symbols-outlined text-[14px] text-primary">search</span>
+              <span>Minimalist home decor under ৳10,000</span>
+            </button>
+            <button
+              class="px-3 py-1 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-sm text-label-sm shadow-sm transition-colors flex items-center gap-1">
+              <span class="material-symbols-outlined text-[14px] text-primary">search</span>
+              <span>Noise-cancelling headphones for Dhaka traffic</span>
+            </button>
+            <button
+              class="px-3 py-1 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-sm text-label-sm shadow-sm transition-colors flex items-center gap-1">
+              <span class="material-symbols-outlined text-[14px] text-primary">search</span>
+              <span>Breathable linen panjabi for summer soirée</span>
+            </button>
+            <button
+              class="px-3 py-1 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-sm text-label-sm shadow-sm transition-colors flex items-center gap-1">
+              <span class="material-symbols-outlined text-[14px] text-primary">search</span>
+              <span>Studio desk DAC &amp; audiophile monitors</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- PRODUCT LISTING TOOLBAR & ACTIVE FILTERS -->
+      <section class="w-full max-w-[1440px] mx-auto px-margin-sm md:px-margin pt-space-sm pb-space-xs">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md pb-space-sm">
+          <div class="flex items-center gap-space-sm">
+            <span class="font-body-md text-body-md text-on-surface-variant font-medium">Showing <strong
+                class="text-on-surface">1–12</strong> of 128 curated pieces</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+            <span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Catalog Live
+              Vault</span>
+          </div>
+          <div class="flex items-center gap-space-md flex-wrap">
+            <!-- View Density Toggle -->
+            <div class="hidden sm:flex items-center bg-surface-container-lowest p-1 rounded-full shadow-sm">
+              <button class="p-1.5 rounded-full hover:bg-surface-container text-on-surface-variant"
+                title="3 Column Display">
+                <span class="material-symbols-outlined text-[18px]">view_column</span>
+              </button>
+              <button class="p-1.5 rounded-full bg-surface-container text-on-surface font-bold"
+                title="4 Column Grid (Active)">
+                <span class="material-symbols-outlined text-[18px]">grid_view</span>
+              </button>
+            </div>
+            <!-- Filter Toggle button -->
+            <button
+              class="flex items-center gap-1.5 px-4 py-2 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-md text-label-md shadow-sm transition-colors">
+              <span class="material-symbols-outlined text-[18px] text-primary">tune</span>
+              <span>Filters</span>
+              <span
+                class="w-5 h-5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center font-bold">4</span>
+            </button>
+            <!-- Sort Select -->
+            <div class="relative">
+              <select
+                class="appearance-none bg-surface-container-lowest text-on-surface font-label-md text-label-md pl-4 pr-9 py-2 rounded-full shadow-sm focus:outline-none focus:ring-1 focus:ring-primary cursor-pointer">
+                <option>Curated: Recommended</option>
+                <option>Price: High to Low</option>
+                <option>Price: Low to High</option>
+                <option>Newest Vault Additions</option>
+                <option>Atelier Rating: Highest First</option>
+              </select>
+              <span
+                class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none text-[18px]">expand_more</span>
+            </div>
+          </div>
+        </div>
+        <!-- Active Filter Chips Bar -->
+        <div class="flex items-center gap-2 flex-wrap py-2">
+          <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Active:</span>
+          <div
+            class="flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm">
+            <span>In Stock (Dhaka Hub)</span>
+            <button class="hover:text-error transition-colors flex items-center"><span
+                class="material-symbols-outlined text-[14px]">close</span></button>
+          </div>
+          <div
+            class="flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm">
+            <span>Price: ৳2,000 – ৳60,000</span>
+            <button class="hover:text-error transition-colors flex items-center"><span
+                class="material-symbols-outlined text-[14px]">close</span></button>
+          </div>
+          <div
+            class="flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm">
+            <span>Rating: 4.5+ ★</span>
+            <button class="hover:text-error transition-colors flex items-center"><span
+                class="material-symbols-outlined text-[14px]">close</span></button>
+          </div>
+          <div
+            class="flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm">
+            <span>Express Gulshan Dispatch</span>
+            <button class="hover:text-error transition-colors flex items-center"><span
+                class="material-symbols-outlined text-[14px]">close</span></button>
+          </div>
+          <button
+            class="text-primary hover:text-primary-container font-label-sm text-label-sm font-semibold underline underline-offset-4 ml-2">
+            Clear All Filters
+          </button>
+        </div>
+      </section>
+      <!-- SPLIT CATALOG LAYOUT (Advanced Filter Sidebar + Product Grid) -->
+      <section class="w-full max-w-[1440px] mx-auto px-margin-sm md:px-margin py-space-md">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+          <!-- LEFT SIDEBAR FILTERS (approx 280px / 3 cols) -->
+          <aside
+            class="hidden lg:flex lg:col-span-3 flex-col gap-space-lg bg-surface-container-lowest p-space-lg rounded-xl shadow-sm sticky top-32">
+            <!-- Filter Header -->
+            <div class="flex items-center justify-between">
+              <span class="font-headline-sm text-headline-sm font-semibold text-on-surface">Refine Vault</span>
+              <button class="text-on-surface-variant hover:text-primary font-label-sm text-label-sm">Reset</button>
+            </div>
+            <!-- Facet: Categories -->
+            <div class="flex flex-col gap-space-xs">
+              <span
+                class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Categories</span>
+              <div class="flex flex-col gap-1.5 pt-1">
+                <label
+                  class="flex items-center justify-between font-body-md text-body-md text-on-surface cursor-pointer group">
+                  <span class="flex items-center gap-2">
+                    <input checked="" class="w-4 h-4 rounded text-primary accent-primary focus:ring-primary/20"
+                      type="checkbox" />
+                    <span class="group-hover:text-primary transition-colors">Fashion &amp; Silks</span>
+                  </span>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">42</span>
+                </label>
+                <label
+                  class="flex items-center justify-between font-body-md text-body-md text-on-surface cursor-pointer group">
+                  <span class="flex items-center gap-2">
+                    <input checked="" class="w-4 h-4 rounded text-primary accent-primary focus:ring-primary/20"
+                      type="checkbox" />
+                    <span class="group-hover:text-primary transition-colors">Tech &amp; High Audio</span>
+                  </span>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">28</span>
+                </label>
+                <label
+                  class="flex items-center justify-between font-body-md text-body-md text-on-surface cursor-pointer group">
+                  <span class="flex items-center gap-2">
+                    <input checked="" class="w-4 h-4 rounded text-primary accent-primary focus:ring-primary/20"
+                      type="checkbox" />
+                    <span class="group-hover:text-primary transition-colors">Artisanal Living</span>
+                  </span>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">31</span>
+                </label>
+                <label
+                  class="flex items-center justify-between font-body-md text-body-md text-on-surface cursor-pointer group">
+                  <span class="flex items-center gap-2">
+                    <input class="w-4 h-4 rounded text-primary accent-primary focus:ring-primary/20" type="checkbox" />
+                    <span class="group-hover:text-primary transition-colors">Fine Fragrance</span>
+                  </span>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">15</span>
+                </label>
+                <label
+                  class="flex items-center justify-between font-body-md text-body-md text-on-surface cursor-pointer group">
+                  <span class="flex items-center gap-2">
+                    <input class="w-4 h-4 rounded text-primary accent-primary focus:ring-primary/20" type="checkbox" />
+                    <span class="group-hover:text-primary transition-colors">Curated Leather &amp; Gold</span>
+                  </span>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">12</span>
+                </label>
+              </div>
+            </div>
+            <!-- Facet: Price Range -->
+            <div class="flex flex-col gap-space-xs">
+              <div class="flex items-center justify-between">
+                <span
+                  class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Price
+                  Range</span>
+                <span class="font-label-sm text-label-sm text-primary font-bold">BDT (৳)</span>
+              </div>
+              <div class="pt-2">
+                <div class="h-1.5 w-full bg-surface-container-high rounded-full relative overflow-hidden">
+                  <div class="absolute left-[10%] right-[30%] h-full bg-primary rounded-full"></div>
+                </div>
+                <div class="flex items-center justify-between gap-2 mt-3">
+                  <div class="bg-surface-container-low px-3 py-1.5 rounded-lg flex-1">
+                    <span class="text-[10px] text-on-surface-variant block uppercase font-label-sm">Min</span>
+                    <span class="font-price-display text-body-md font-bold text-on-surface">৳2,000</span>
+                  </div>
+                  <span class="text-on-surface-variant font-bold">–</span>
+                  <div class="bg-surface-container-low px-3 py-1.5 rounded-lg flex-1">
+                    <span class="text-[10px] text-on-surface-variant block uppercase font-label-sm">Max</span>
+                    <span class="font-price-display text-body-md font-bold text-on-surface">৳60,000</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Facet: Availability -->
+            <div class="flex flex-col gap-space-xs">
+              <span
+                class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Availability</span>
+              <div class="flex flex-col gap-1.5 pt-1">
+                <label class="flex items-center gap-2 font-body-md text-body-md text-on-surface cursor-pointer">
+                  <input checked="" class="w-4 h-4 rounded text-primary accent-primary" type="checkbox" />
+                  <span>In Vault (Dhaka Ready)</span>
+                </label>
+                <label class="flex items-center gap-2 font-body-md text-body-md text-on-surface cursor-pointer">
+                  <input class="w-4 h-4 rounded text-primary accent-primary" type="checkbox" />
+                  <span>Atelier Pre-Order</span>
+                </label>
+                <label class="flex items-center gap-2 font-body-md text-body-md text-on-surface cursor-pointer">
+                  <input checked="" class="w-4 h-4 rounded text-primary accent-primary" type="checkbox" />
+                  <span>On Seasonal Privilege</span>
+                </label>
+              </div>
+            </div>
+            <!-- Facet: Maisons & Brands -->
+            <div class="flex flex-col gap-space-xs">
+              <span
+                class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Maisons
+                &amp; Labels</span>
+              <div class="flex flex-col gap-1.5 pt-1 max-h-44 overflow-y-auto pr-1">
+                <label
+                  class="flex items-center justify-between font-body-md text-body-md text-on-surface cursor-pointer">
+                  <span class="flex items-center gap-2">
+                    <input checked="" class="w-4 h-4 rounded text-primary accent-primary" type="checkbox" />
+                    <span>Sony Maison</span>
+                  </span>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">18</span>
+                </label>
+                <label
+                  class="flex items-center justify-between font-body-md text-body-md text-on-surface cursor-pointer">
+                  <span class="flex items-center gap-2">
+                    <input checked="" class="w-4 h-4 rounded text-primary accent-primary" type="checkbox" />
+                    <span>Bang &amp; Olufsen</span>
+                  </span>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">14</span>
+                </label>
+                <label
+                  class="flex items-center justify-between font-body-md text-body-md text-on-surface cursor-pointer">
+                  <span class="flex items-center gap-2">
+                    <input checked="" class="w-4 h-4 rounded text-primary accent-primary" type="checkbox" />
+                    <span>Aarong Atelier</span>
+                  </span>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">26</span>
+                </label>
+                <label
+                  class="flex items-center justify-between font-body-md text-body-md text-on-surface cursor-pointer">
+                  <span class="flex items-center gap-2">
+                    <input checked="" class="w-4 h-4 rounded text-primary accent-primary" type="checkbox" />
+                    <span>Klipsch Heritage</span>
+                  </span>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">8</span>
+                </label>
+                <label
+                  class="flex items-center justify-between font-body-md text-body-md text-on-surface cursor-pointer">
+                  <span class="flex items-center gap-2">
+                    <input class="w-4 h-4 rounded text-primary accent-primary" type="checkbox" />
+                    <span>Studio Dhaka</span>
+                  </span>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">12</span>
+                </label>
+                <label
+                  class="flex items-center justify-between font-body-md text-body-md text-on-surface cursor-pointer">
+                  <span class="flex items-center gap-2">
+                    <input class="w-4 h-4 rounded text-primary accent-primary" type="checkbox" />
+                    <span>Sennheiser</span>
+                  </span>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">11</span>
+                </label>
+              </div>
+            </div>
+            <!-- Facet: Color Palette Swatches -->
+            <div class="flex flex-col gap-space-xs">
+              <span
+                class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Palette
+                Tones</span>
+              <div class="flex items-center gap-2.5 pt-1">
+                <button
+                  class="w-6 h-6 rounded-full bg-surface-container-lowest shadow-sm ring-2 ring-primary ring-offset-2"
+                  title="Ivory"></button>
+                <button class="w-6 h-6 rounded-full bg-on-surface" title="Charcoal"></button>
+                <button class="w-6 h-6 rounded-full bg-secondary-container" title="Amber Orange"></button>
+                <button class="w-6 h-6 rounded-full bg-tertiary-container" title="Slate Bronze"></button>
+                <button class="w-6 h-6 rounded-full bg-primary" title="Royal Violet"></button>
+                <button class="w-6 h-6 rounded-full bg-[#D4AF37]" title="Bengal Gold"></button>
+              </div>
+            </div>
+            <!-- Facet: Delivery Velocity -->
+            <div class="flex flex-col gap-space-xs pt-2">
+              <span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Dhaka
+                Delivery Velocity</span>
+              <div class="flex flex-col gap-1.5 pt-1">
+                <label class="flex items-center gap-2 font-body-md text-body-md text-on-surface cursor-pointer">
+                  <input checked="" class="w-4 h-4 rounded text-primary accent-primary" type="checkbox" />
+                  <span>Gulshan 3-Hour Concierge</span>
+                </label>
+                <label class="flex items-center gap-2 font-body-md text-body-md text-on-surface cursor-pointer">
+                  <input class="w-4 h-4 rounded text-primary accent-primary" type="checkbox" />
+                  <span>Chittagong 24-Hour Express</span>
+                </label>
+              </div>
+            </div>
+          </aside>
+          <!-- RIGHT PRODUCT GRID (9 cols desktop) -->
+          <div class="lg:col-span-9 flex flex-col gap-space-xl">
+            <!-- ROW 1 (Items 1-4) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-space-md">
+              <!-- Product 1: Sony XM5 -->
+              <div
+                class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 relative">
+                <div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+                  <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Sony WH1000XM5 wireless noise cancelling headphones in silver resting elegantly on a minimalist architectural stand, luxury studio softbox lighting."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAa6MreCRG5ZGfh4ihisavLSMPJI3cbsF7g91VRRydvOpaJ5-pTZI3K6PQ0OM0pcZwNHaceq3xJNL0YdhcDCnNhwPbM9OQjWYVTcxA9id5XjR9hNsPY5ed9SH6Um2WDLXev_YUaRUXJFV1Zwo0yt4uUARjjLlQ7cS0ULLFKEzDj_j2rAX9zFWYGPE3_S4lwy-2r4zaCJ4Xn54tbZXRiymNIBJftStjjMWSM0S1r94" />
+                  <div class="absolute top-2.5 left-2.5 flex flex-col gap-1">
+                    <span
+                      class="px-2 py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-semibold shadow-sm">Atelier
+                      Winner</span>
+                    <span
+                      class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary font-label-sm text-label-sm font-bold shadow-sm">11%
+                      OFF</span>
+                  </div>
+                  <button
+                    class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-primary flex items-center justify-center transition-colors shadow-sm"
+                    title="Add to Wishlist">
+                    <span class="material-symbols-outlined text-[18px]">favorite</span>
+                  </button>
+                  <!-- Quick Add Action bar on hover -->
+                  <div
+                    class="absolute inset-x-3 bottom-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <button
+                      class="flex-1 py-2 rounded-full bg-on-surface text-surface-container-lowest font-label-md text-label-md font-semibold hover:bg-primary transition-colors shadow-md flex items-center justify-center gap-1">
+                      <span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                      <span>Quick Add</span>
+                    </button>
+                    <button
+                      class="w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center shadow-md"
+                      title="Quick View">
+                      <span class="material-symbols-outlined text-[18px]">visibility</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="p-space-md flex flex-col flex-1 justify-between gap-space-xs">
+                  <div>
+                    <span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Sony
+                      Maison</span>
+                    <h3
+                      class="font-body-lg text-body-lg font-semibold text-on-surface group-hover:text-primary transition-colors line-clamp-2">
+                      Sony WH-1000XM5 Wireless Noise Cancelling Headphones
+                    </h3>
+                    <div class="flex items-center gap-1.5 mt-1">
+                      <div class="flex items-center text-[#EAB308]">
+                        <span class="material-symbols-outlined text-[16px]"
+                          style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="font-label-md text-label-md font-bold text-on-surface ml-0.5">4.8</span>
+                      </div>
+                      <span class="text-on-surface-variant font-label-sm text-label-sm">(248 reviews)</span>
+                    </div>
+                  </div>
+                  <div class="pt-2 flex items-center justify-between">
+                    <div>
+                      <span class="font-price-display text-price-display font-bold text-on-surface">৳39,900</span>
+                      <span class="text-on-surface-variant font-body-md text-body-md line-through ml-1.5">৳44,900</span>
+                    </div>
+                    <!-- Color dots -->
+                    <div class="flex items-center gap-1">
+                      <span class="w-3 h-3 rounded-full bg-surface-container-highest shadow-sm"></span>
+                      <span class="w-3 h-3 rounded-full bg-on-surface"></span>
+                      <span class="w-3 h-3 rounded-full bg-[#1b2b48]"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Product 2: B&O Beosound A1 -->
+              <div
+                class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 relative">
+                <div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+                  <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Bang and Olufsen Beosound A1 waterproof speaker in natural brushed aluminum sitting beside a stone fountain, warm Nordic design aesthetic."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7qmirgWN_Fz-z0AYLrXU5MARxQcfiTaGqwtv7RSjXi7SKRAGxiUUpY-r0de9V_Vkqak1Q626nn-jozJ2X141yBzFgPPFGCNAzXUPwoEU7Kowv2mO4eqZlcIkr9tAK__G-ycpsTKOSxbz490D30SX63Ui5oRoHfiPJRdMj3WNUX5kgd52O4PlI3N4oc-1xfoT29L2lAYwPROfKhW9elj8YFA4ZxUnwKxPLg1B89ys" />
+                  <div class="absolute top-2.5 left-2.5">
+                    <span
+                      class="px-2 py-0.5 rounded-full bg-on-surface text-surface-container-lowest font-label-sm text-label-sm font-semibold shadow-sm">Danish
+                      Craft</span>
+                  </div>
+                  <button
+                    class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-primary flex items-center justify-center transition-colors shadow-sm">
+                    <span class="material-symbols-outlined text-[18px]">favorite</span>
+                  </button>
+                  <div
+                    class="absolute inset-x-3 bottom-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <button
+                      class="flex-1 py-2 rounded-full bg-on-surface text-surface-container-lowest font-label-md text-label-md font-semibold hover:bg-primary transition-colors shadow-md flex items-center justify-center gap-1">
+                      <span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                      <span>Quick Add</span>
+                    </button>
+                    <button
+                      class="w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center shadow-md">
+                      <span class="material-symbols-outlined text-[18px]">visibility</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="p-space-md flex flex-col flex-1 justify-between gap-space-xs">
+                  <div>
+                    <span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">B&amp;O
+                      Nordic</span>
+                    <h3
+                      class="font-body-lg text-body-lg font-semibold text-on-surface group-hover:text-primary transition-colors line-clamp-2">
+                      Beosound A1 2nd Gen Waterproof Portable Speaker
+                    </h3>
+                    <div class="flex items-center gap-1.5 mt-1">
+                      <div class="flex items-center text-[#EAB308]">
+                        <span class="material-symbols-outlined text-[16px]"
+                          style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="font-label-md text-label-md font-bold text-on-surface ml-0.5">4.9</span>
+                      </div>
+                      <span class="text-on-surface-variant font-label-sm text-label-sm">(86 reviews)</span>
+                    </div>
+                  </div>
+                  <div class="pt-2 flex items-center justify-between">
+                    <div>
+                      <span class="font-price-display text-price-display font-bold text-on-surface">৳34,500</span>
+                    </div>
+                    <div class="flex items-center gap-1">
+                      <span class="w-3 h-3 rounded-full bg-[#d8d8d8] shadow-sm"></span>
+                      <span class="w-3 h-3 rounded-full bg-[#d4af37]"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Product 3: Aarong Jamdani Stole -->
+              <div
+                class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 relative">
+                <div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+                  <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Traditional luxury Bangladeshi Jamdani stole folded in an artisanal boutique in Dhaka, fine zari thread work in gold over deep charcoal black silk fabric."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRW1Xyrxr-oF7p5B6juR2Y_TIYg66iPr9JNKRb6YSHPTZxoEF3784QlcarNEJT7tblNVjgqcILauxpieI0uBv_FA5bbQRtsvT8lCE6Cz0Gfsobg7pDTvGAZgdifYdnVxavhZEl96NU0OGEJRs97otzDp7wNC18qy_-gmYRbKgfA1EptJiQJO4a2G0NiBv0ZgBdNeMNj-LiHOrSZmfaA3PXCoLv8XIbxpTLQ_mOTuM" />
+                  <div class="absolute top-2.5 left-2.5">
+                    <span
+                      class="px-2 py-0.5 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm font-bold shadow-sm">Handcrafted
+                      Heritage</span>
+                  </div>
+                  <button
+                    class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-primary flex items-center justify-center transition-colors shadow-sm">
+                    <span class="material-symbols-outlined text-[18px]">favorite</span>
+                  </button>
+                  <div
+                    class="absolute inset-x-3 bottom-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <button
+                      class="flex-1 py-2 rounded-full bg-on-surface text-surface-container-lowest font-label-md text-label-md font-semibold hover:bg-primary transition-colors shadow-md flex items-center justify-center gap-1">
+                      <span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                      <span>Quick Add</span>
+                    </button>
+                    <button
+                      class="w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center shadow-md">
+                      <span class="material-symbols-outlined text-[18px]">visibility</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="p-space-md flex flex-col flex-1 justify-between gap-space-xs">
+                  <div>
+                    <span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Aarong
+                      Atelier</span>
+                    <h3
+                      class="font-body-lg text-body-lg font-semibold text-on-surface group-hover:text-primary transition-colors line-clamp-2">
+                      Heritage Jamdani Stole in Obsidian &amp; Real Zari Gold
+                    </h3>
+                    <div class="flex items-center gap-1.5 mt-1">
+                      <div class="flex items-center text-[#EAB308]">
+                        <span class="material-symbols-outlined text-[16px]"
+                          style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="font-label-md text-label-md font-bold text-on-surface ml-0.5">4.9</span>
+                      </div>
+                      <span class="text-on-surface-variant font-label-sm text-label-sm">(112 reviews)</span>
+                    </div>
+                  </div>
+                  <div class="pt-2 flex items-center justify-between">
+                    <div>
+                      <span class="font-price-display text-price-display font-bold text-on-surface">৳16,800</span>
+                    </div>
+                    <span class="font-label-sm text-label-sm text-on-surface-variant font-medium">100% Silk</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Product 4: Klipsch The Three Plus -->
+              <div
+                class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 relative">
+                <div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+                  <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Klipsch The Three Plus walnut high resolution tabletop stereo speaker with tactile spun metal switches and woven grille cloth."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIsjQVIn3qcA75YGbe51ZBawiZIkVCbI-3dMVSfpzt9jIUy__VhMot81qisNIDOkls4TnDJNQQAMp4VuFJ3MyZlMfJICEoF9NE6zYIqy8HWQ8fx8uvozNOzAjIhc2Ome_Saz17Q_inBISRLOot6VvrYikNsZQ7_wNlr2bbFxRupuXv-JLy4Dsu2mQMfifHDgw3eiuZbHW-qiSNNXHL7u3KkJ2TcZbX7-jXOH2BjAc" />
+                  <div class="absolute top-2.5 left-2.5">
+                    <span
+                      class="px-2 py-0.5 rounded-full bg-on-surface text-surface-container-lowest font-label-sm text-label-sm font-semibold shadow-sm">Acoustic
+                      Icon</span>
+                  </div>
+                  <button
+                    class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-primary flex items-center justify-center transition-colors shadow-sm">
+                    <span class="material-symbols-outlined text-[18px]">favorite</span>
+                  </button>
+                  <div
+                    class="absolute inset-x-3 bottom-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <button
+                      class="flex-1 py-2 rounded-full bg-on-surface text-surface-container-lowest font-label-md text-label-md font-semibold hover:bg-primary transition-colors shadow-md flex items-center justify-center gap-1">
+                      <span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                      <span>Quick Add</span>
+                    </button>
+                    <button
+                      class="w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center shadow-md">
+                      <span class="material-symbols-outlined text-[18px]">visibility</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="p-space-md flex flex-col flex-1 justify-between gap-space-xs">
+                  <div>
+                    <span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Klipsch
+                      Audio</span>
+                    <h3
+                      class="font-body-lg text-body-lg font-semibold text-on-surface group-hover:text-primary transition-colors line-clamp-2">
+                      The Three Plus Walnut Hi-Res Audio Tabletop System
+                    </h3>
+                    <div class="flex items-center gap-1.5 mt-1">
+                      <div class="flex items-center text-[#EAB308]">
+                        <span class="material-symbols-outlined text-[16px]"
+                          style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="font-label-md text-label-md font-bold text-on-surface ml-0.5">4.7</span>
+                      </div>
+                      <span class="text-on-surface-variant font-label-sm text-label-sm">(43 reviews)</span>
+                    </div>
+                  </div>
+                  <div class="pt-2 flex items-center justify-between">
+                    <div>
+                      <span class="font-price-display text-price-display font-bold text-on-surface">৳42,000</span>
+                    </div>
+                    <span class="font-label-sm text-label-sm text-secondary font-bold">Walnut Wood</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- INTERMEDIATE AI RECOMMENDATION INSERT ("Selected for Your Taste") -->
+            <div class="rounded-xl p-space-lg bg-surface-container-low shadow-sm relative overflow-hidden">
+              <div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm mb-space-md">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-primary text-[22px]">auto_awesome</span>
+                  <div>
+                    <span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">ShopMind
+                      AI Intelligent Curation</span>
+                    <h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface">
+                      Curated Acoustic &amp; Summer Ensemble
+                    </h3>
+                  </div>
+                </div>
+                <span class="font-body-md text-body-md text-on-surface-variant italic">
+                  "Harmonizing noise-cancelling tech with breathable summer cottons."
+                </span>
+              </div>
+              <!-- 3 Paired Recommended Items -->
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+                <!-- Pairing Item 1 -->
+                <div class="flex items-center gap-space-sm p-space-sm bg-surface-container-lowest rounded-lg shadow-sm">
+                  <div class="w-16 h-16 rounded-md overflow-hidden bg-surface-container-low flex-shrink-0">
+                    <img class="w-full h-full object-cover"
+                      data-alt="AudioQuest DragonFly USB DAC portable headphone amplifier on a sleek minimal glass desk."
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFCwm_ONZBXxcc_9tMxO53wQ5YUV8b7jSusEINOltibQD0ecTDt2SuUCtLWZGBTlovGnTAR4c8Lpc8-K8GgBUF_Rn-VXJ_dFfFtp2YxSjD5nqx5TxRlulvXO3cQUtKdHXBLA4dwNts9LbFbG1uDnGm_hadgUTYS79XBym44GfMvjRiLtzfrSTQnhAdNmvuZFMLLdAtNngb3W6WyTb0utiQt0WKyIMRohq3puJRhrU" />
+                  </div>
+                  <div class="flex flex-col flex-1 min-w-0">
+                    <span class="font-label-sm text-label-sm text-primary font-semibold">Pairs with Sony XM5</span>
+                    <span class="font-body-md text-body-md font-semibold text-on-surface truncate">AudioQuest DragonFly
+                      DAC</span>
+                    <span class="font-price-display text-body-md font-bold text-on-surface">৳11,200</span>
+                  </div>
+                </div>
+                <!-- Pairing Item 2 -->
+                <div class="flex items-center gap-space-sm p-space-sm bg-surface-container-lowest rounded-lg shadow-sm">
+                  <div class="w-16 h-16 rounded-md overflow-hidden bg-surface-container-low flex-shrink-0">
+                    <img class="w-full h-full object-cover"
+                      data-alt="Slate gray organic washed linen kurta on an atelier mannequin with mother of pearl buttons."
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUPqbghZoKmIduHep7B8MXWq7VeD36WDaft-hPR-dCfTN4lxJQ0wuThQ4-oR3fjTFae3Jg32_wsk_FcGFyyjAdNmnJqpAnpq97IJ5l-2zpRobwcwPEXwZhay6G9_UEO5ida418g9Mss6GsVwsR-XpC4pmhHek9TFSbpofe9vzN8LHTVVq6RbV1jVZ65aQdJdQOC-vxmDWa8Z1SRcvid3DQ6EfapzMfqlbgNdNRiWw" />
+                  </div>
+                  <div class="flex flex-col flex-1 min-w-0">
+                    <span class="font-label-sm text-label-sm text-primary font-semibold">100% Breathable Flax</span>
+                    <span class="font-body-md text-body-md font-semibold text-on-surface truncate">Tailored Slate Linen
+                      Kurta</span>
+                    <span class="font-price-display text-body-md font-bold text-on-surface">৳6,200</span>
+                  </div>
+                </div>
+                <!-- Pairing Item 3 -->
+                <div class="flex items-center gap-space-sm p-space-sm bg-surface-container-lowest rounded-lg shadow-sm">
+                  <div class="w-16 h-16 rounded-md overflow-hidden bg-surface-container-low flex-shrink-0">
+                    <img class="w-full h-full object-cover"
+                      data-alt="Solid dark walnut headphone stand with curved steel armature sitting on an architect's desk."
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwtQogCCkrg9onwEi-b3sF_pSo_si7mGMaYj-0B_s5gx8bDnAqeJ_WLERZaaM4hEiFqsxpE3vkUoJLE6WwHgQEXhiQ4EMriVZ9OZBJkCRegY2A6gkPQG9Y26td86HQJyr17PJ5UkzhD0eR4LMY2Ej_lqvOuYIeUGwm8F_aHGWwC9avm01QkOQ3gPlr8Io6zJ_2KHjjS_uI_IoLo0XH6w8HYgH-7QrX2HoR1aFgYIY" />
+                  </div>
+                  <div class="flex flex-col flex-1 min-w-0">
+                    <span class="font-label-sm text-label-sm text-primary font-semibold">Desk Architecture</span>
+                    <span class="font-body-md text-body-md font-semibold text-on-surface truncate">Walnut Headphone
+                      Stand</span>
+                    <span class="font-price-display text-body-md font-bold text-on-surface">৳4,500</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Quick Bundle CTA -->
+              <div
+                class="flex flex-col sm:flex-row items-center justify-between gap-space-sm mt-space-md pt-space-sm border-t border-surface-container-highest">
+                <span class="font-body-md text-body-md text-on-surface-variant">
+                  Complete the ensemble and save ৳2,000 on algorithmic package privilege.
+                </span>
+                <div class="flex items-center gap-space-sm">
+                  <button
+                    class="px-5 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-container transition-all shadow-sm flex items-center gap-1.5">
+                    <span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+                    <span>Add Recommended Trio — ৳21,900</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- ROW 2 (Items 5-8) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-space-md">
+              <!-- Product 5: Teakwood Lounge Chair -->
+              <div
+                class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 relative">
+                <div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+                  <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Handcrafted curved teakwood lounge chair with handwoven cane webbing backrest in an upscale Dhaka apartment with tropical plants."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQxhsfItOm2MHDjIhywOqBtfEXLQUb0WhokjLKzyIFq0-k_xeMMsYh8YT7bU7_8AQ-B9UWr91-svP2HNEFW9ho6t51WVCXV9ZcosQWdwYHUQeeD04H_4vmyGu-8IIhqP93EQnGI30TemJwnfXE8q-zJTWc_Us8LL2ED2axYP3vkxmhqK240k91ugoICVTOb__2tosZaGKeSgx_j8Zq4ogcI0UbsZD5f8IPiRSuG_8" />
+                  <div class="absolute top-2.5 left-2.5">
+                    <span
+                      class="px-2 py-0.5 rounded-full bg-on-surface text-surface-container-lowest font-label-sm text-label-sm font-semibold shadow-sm">Made
+                      to Order</span>
+                  </div>
+                  <button
+                    class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-primary flex items-center justify-center transition-colors shadow-sm">
+                    <span class="material-symbols-outlined text-[18px]">favorite</span>
+                  </button>
+                  <div
+                    class="absolute inset-x-3 bottom-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <button
+                      class="flex-1 py-2 rounded-full bg-on-surface text-surface-container-lowest font-label-md text-label-md font-semibold hover:bg-primary transition-colors shadow-md flex items-center justify-center gap-1">
+                      <span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                      <span>Quick Add</span>
+                    </button>
+                    <button
+                      class="w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center shadow-md">
+                      <span class="material-symbols-outlined text-[18px]">visibility</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="p-space-md flex flex-col flex-1 justify-between gap-space-xs">
+                  <div>
+                    <span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Studio
+                      Dhaka Woodworks</span>
+                    <h3
+                      class="font-body-lg text-body-lg font-semibold text-on-surface group-hover:text-primary transition-colors line-clamp-2">
+                      Teakwood Curved Lounge Chair &amp; Woven Cane
+                    </h3>
+                    <div class="flex items-center gap-1.5 mt-1">
+                      <div class="flex items-center text-[#EAB308]">
+                        <span class="material-symbols-outlined text-[16px]"
+                          style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="font-label-md text-label-md font-bold text-on-surface ml-0.5">4.9</span>
+                      </div>
+                      <span class="text-on-surface-variant font-label-sm text-label-sm">(38 reviews)</span>
+                    </div>
+                  </div>
+                  <div class="pt-2 flex items-center justify-between">
+                    <div>
+                      <span class="font-price-display text-price-display font-bold text-on-surface">৳34,000</span>
+                    </div>
+                    <span class="font-label-sm text-label-sm text-on-surface-variant">Chittagong Teak</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Product 6: Saffron & Oud Extrait -->
+              <div
+                class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 relative">
+                <div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+                  <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Luxury heavy amber perfume bottle with pure gold cap and artisanal Bengali label lying on raw silk fabric, dramatic studio chiaroscuro lighting."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxLduLrz16bCdR7UzrlxeoebHwtVKVAS1zERHNKLU3NnHsFa5V9uU6EM4SC9cbY1a50uw4d9uESw3-bfIore2UzV7bq0ukiNYTkqoPeC2oxzQGCGcuLbssIppBbcKIXSuSgsdF1lpqRYfW5gY9rJ9GWZvATWRlbgxwuvzMN_pDkYY8erqYCDqcKlybetTr19wFN4-48sdbO9X-Pmxv3hw8yFj-Lrrfxw6c8blmblA" />
+                  <div class="absolute top-2.5 left-2.5 flex flex-col gap-1">
+                    <span
+                      class="px-2 py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-semibold shadow-sm">Artisanal
+                      Perfumery</span>
+                    <span
+                      class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary font-label-sm text-label-sm font-bold shadow-sm">15%
+                      OFF</span>
+                  </div>
+                  <button
+                    class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-primary flex items-center justify-center transition-colors shadow-sm">
+                    <span class="material-symbols-outlined text-[18px]">favorite</span>
+                  </button>
+                  <div
+                    class="absolute inset-x-3 bottom-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <button
+                      class="flex-1 py-2 rounded-full bg-on-surface text-surface-container-lowest font-label-md text-label-md font-semibold hover:bg-primary transition-colors shadow-md flex items-center justify-center gap-1">
+                      <span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                      <span>Quick Add</span>
+                    </button>
+                    <button
+                      class="w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center shadow-md">
+                      <span class="material-symbols-outlined text-[18px]">visibility</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="p-space-md flex flex-col flex-1 justify-between gap-space-xs">
+                  <div>
+                    <span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Sylhet
+                      Parfums</span>
+                    <h3
+                      class="font-body-lg text-body-lg font-semibold text-on-surface group-hover:text-primary transition-colors line-clamp-2">
+                      Saffron &amp; Wild Oud Extrait de Parfum (50ml)
+                    </h3>
+                    <div class="flex items-center gap-1.5 mt-1">
+                      <div class="flex items-center text-[#EAB308]">
+                        <span class="material-symbols-outlined text-[16px]"
+                          style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="font-label-md text-label-md font-bold text-on-surface ml-0.5">4.8</span>
+                      </div>
+                      <span class="text-on-surface-variant font-label-sm text-label-sm">(94 reviews)</span>
+                    </div>
+                  </div>
+                  <div class="pt-2 flex items-center justify-between">
+                    <div>
+                      <span class="font-price-display text-price-display font-bold text-on-surface">৳7,200</span>
+                      <span class="text-on-surface-variant font-body-md text-body-md line-through ml-1.5">৳8,500</span>
+                    </div>
+                    <span class="font-label-sm text-label-sm text-secondary-container font-bold">Pure Extrait</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Product 7: Pure Cast Brass Temple Incense Vessel -->
+              <div
+                class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 relative">
+                <div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+                  <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Traditional Bengal solid brass bell-metal incense urn burner resting on a dark slate surface with subtle scented smoke swirling upwards."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzpJSNryM4onxVzOT-pBJDWLfRRnvSBU3HXU38c5FOGbBMg3n-ivego6rcoC-e92SwvO2lkdE79_XuUgrZhQPNOYCtUqe6iYcQ_34rOjfM0zA7Ft7TZzBtdw6CDV2jzieejpixWohhvBjFHbNlicZEUmy3EvjSGDs85eGsYsNYfIDv86GuyONxkO1h0e5GT4EvAVVxT2Klh6WFyKaWGiFgiMyg3Ybor94I8HqnxRY" />
+                  <button
+                    class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-primary flex items-center justify-center transition-colors shadow-sm">
+                    <span class="material-symbols-outlined text-[18px]">favorite</span>
+                  </button>
+                  <div
+                    class="absolute inset-x-3 bottom-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <button
+                      class="flex-1 py-2 rounded-full bg-on-surface text-surface-container-lowest font-label-md text-label-md font-semibold hover:bg-primary transition-colors shadow-md flex items-center justify-center gap-1">
+                      <span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                      <span>Quick Add</span>
+                    </button>
+                    <button
+                      class="w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center shadow-md">
+                      <span class="material-symbols-outlined text-[18px]">visibility</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="p-space-md flex flex-col flex-1 justify-between gap-space-xs">
+                  <div>
+                    <span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Aromas of
+                      Bengal</span>
+                    <h3
+                      class="font-body-lg text-body-lg font-semibold text-on-surface group-hover:text-primary transition-colors line-clamp-2">
+                      Pure Cast Brass Temple Incense Burner Vessel
+                    </h3>
+                    <div class="flex items-center gap-1.5 mt-1">
+                      <div class="flex items-center text-[#EAB308]">
+                        <span class="material-symbols-outlined text-[16px]"
+                          style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="font-label-md text-label-md font-bold text-on-surface ml-0.5">4.7</span>
+                      </div>
+                      <span class="text-on-surface-variant font-label-sm text-label-sm">(61 reviews)</span>
+                    </div>
+                  </div>
+                  <div class="pt-2 flex items-center justify-between">
+                    <div>
+                      <span class="font-price-display text-price-display font-bold text-on-surface">৳3,200</span>
+                    </div>
+                    <span class="font-label-sm text-label-sm text-on-surface-variant">Dhamrai Brass</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Product 8: Sennheiser Momentum 4 -->
+              <div
+                class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 relative">
+                <div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+                  <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Sennheiser Momentum 4 wireless headphones white and copper edition placed gracefully on a light stone block with soft shadows."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuACqXmdZ0-aiLnRHl8WtHIAKYmAI_QTsCrtcuwuyS4aHA6YuxMeavUNfi3V_uFEnF9tADL6Hg5gPEHx4ewCShb9AOkMS_mS_9ezkLD0qX_hSnAQm9Xcln-CqvW-bb03cMxuducUIdw7yN2aOWIHhaXVlDWR5gU_ZVT40b4URpGiJF7kUpXcLBRQFouy9SacgGmAvMavedz-fg5LT8kTGWSLnHW3EEKgIQp2d5l9j9U" />
+                  <button
+                    class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-primary flex items-center justify-center transition-colors shadow-sm">
+                    <span class="material-symbols-outlined text-[18px]">favorite</span>
+                  </button>
+                  <div
+                    class="absolute inset-x-3 bottom-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <button
+                      class="flex-1 py-2 rounded-full bg-on-surface text-surface-container-lowest font-label-md text-label-md font-semibold hover:bg-primary transition-colors shadow-md flex items-center justify-center gap-1">
+                      <span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                      <span>Quick Add</span>
+                    </button>
+                    <button
+                      class="w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center shadow-md">
+                      <span class="material-symbols-outlined text-[18px]">visibility</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="p-space-md flex flex-col flex-1 justify-between gap-space-xs">
+                  <div>
+                    <span
+                      class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Sennheiser</span>
+                    <h3
+                      class="font-body-lg text-body-lg font-semibold text-on-surface group-hover:text-primary transition-colors line-clamp-2">
+                      Momentum 4 Wireless Studio (60hr Battery)
+                    </h3>
+                    <div class="flex items-center gap-1.5 mt-1">
+                      <div class="flex items-center text-[#EAB308]">
+                        <span class="material-symbols-outlined text-[16px]"
+                          style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="font-label-md text-label-md font-bold text-on-surface ml-0.5">4.8</span>
+                      </div>
+                      <span class="text-on-surface-variant font-label-sm text-label-sm">(156 reviews)</span>
+                    </div>
+                  </div>
+                  <div class="pt-2 flex items-center justify-between">
+                    <div>
+                      <span class="font-price-display text-price-display font-bold text-on-surface">৳37,500</span>
+                    </div>
+                    <span class="font-label-sm text-label-sm text-on-surface-variant">White/Copper</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- EDITORIAL COLLECTION BREAK ("Better Living, Beautifully Considered") -->
+            <div class="relative rounded-2xl overflow-hidden shadow-md my-space-sm">
+              <div class="h-80 md:h-96 w-full bg-cover bg-center"
+                data-alt="Expansive panoramic shot of a Dhaka penthouse interior blending authentic Bengal terracotta tiles, woven canework, and high-end acoustic installations in golden afternoon sunlight."
+                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDhkkdi7xlE2gGyE9klWAC6DbGrFTdQmPlEaNsk3r-aW3iCkGpXYYwd02CE3Nntf9hPVSRV2q3Qz7oV8xI4Kl15g1ajZjkvPvk55Nfty0DZbrGLabSXxQXKSKG8xygI1gETT4Z9mZFMG43Q_M0z16IdWP4jT3sHT3qKcr-JvJAvL_Ev7TjqDN7Skhc2lMWIsaVXruMunFIr_EK0bf_DH6CuKgHILnJsIP0SmKwn5ME')">
+                <div
+                  class="absolute inset-0 bg-gradient-to-r from-inverse-surface/90 via-inverse-surface/50 to-transparent flex items-center">
+                  <div
+                    class="p-space-lg md:p-space-xl max-w-xl text-surface-container-lowest flex flex-col space-y-space-md">
+                    <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-fixed">Editorial
+                      Perspective</span>
+                    <h2 class="font-headline-xl text-headline-xl md:text-headline-2xl font-semibold leading-tight">
+                      Where Craftsmanship Meets Everyday Clarity.
+                    </h2>
+                    <p class="font-body-lg text-body-lg text-inverse-on-surface/90">
+                      Every item in the ShopMind catalogue is vetted for authentic provenance, artisanal integrity, and
+                      longevity in subtropical climates.
+                    </p>
+                    <div>
+                      <button
+                        class="px-6 py-3 rounded-full bg-surface-container-lowest text-on-surface font-label-lg text-label-lg font-semibold hover:bg-primary-fixed hover:text-primary transition-all shadow-md">
+                        Explore the Atelier Lookbook
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- ROW 3 (Items 9-12) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-space-md">
+              <!-- Product 9: Marshall Stanmore III -->
+              <div
+                class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 relative">
+                <div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+                  <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Marshall Stanmore III Bluetooth speaker in vintage cream leatherette with brass script logo placed on a mid-century wooden credenza."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEfZC3KBB5mkdieEM_jcegt7nz8u6tclY11ar5-hvpA5J0UxI2GOCH4MqeyHXaKjmP4HJfwpMH85Cipp8yMfNALk05wgCVc9zYybQWi5zqnVARp10CGfCRg-Dcrwdr6RsNR_POyLHUzq2ZZobru6nID_qn4lBDQV-62mzsq1gFdBCmAIa3cR9QGJXgufMGRAGtZlqtZOAM8VOGlVn2JvRYy-EvDz7G3avlKLeT20E" />
+                  <button
+                    class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-primary flex items-center justify-center transition-colors shadow-sm">
+                    <span class="material-symbols-outlined text-[18px]">favorite</span>
+                  </button>
+                  <div
+                    class="absolute inset-x-3 bottom-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <button
+                      class="flex-1 py-2 rounded-full bg-on-surface text-surface-container-lowest font-label-md text-label-md font-semibold hover:bg-primary transition-colors shadow-md flex items-center justify-center gap-1">
+                      <span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                      <span>Quick Add</span>
+                    </button>
+                    <button
+                      class="w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center shadow-md">
+                      <span class="material-symbols-outlined text-[18px]">visibility</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="p-space-md flex flex-col flex-1 justify-between gap-space-xs">
+                  <div>
+                    <span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Marshall
+                      Maison</span>
+                    <h3
+                      class="font-body-lg text-body-lg font-semibold text-on-surface group-hover:text-primary transition-colors line-clamp-2">
+                      Stanmore III Bluetooth Home Speaker
+                    </h3>
+                    <div class="flex items-center gap-1.5 mt-1">
+                      <div class="flex items-center text-[#EAB308]">
+                        <span class="material-symbols-outlined text-[16px]"
+                          style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="font-label-md text-label-md font-bold text-on-surface ml-0.5">4.8</span>
+                      </div>
+                      <span class="text-on-surface-variant font-label-sm text-label-sm">(119 reviews)</span>
+                    </div>
+                  </div>
+                  <div class="pt-2 flex items-center justify-between">
+                    <div>
+                      <span class="font-price-display text-price-display font-bold text-on-surface">৳49,500</span>
+                    </div>
+                    <span class="font-label-sm text-label-sm text-on-surface-variant">Cream / Brass</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Product 10: Vachetta Leather Card Wallet -->
+              <div
+                class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 relative">
+                <div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+                  <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Hand stitched natural vegetable tanned leather slim cardholder wallet showing clean saddle stitching on linen cloth."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuTm34jTiI2TrOm9tkW7WBTJfEgthDqLtOPQXCZ4RDkrQNvVk-q4WVHcMzlchdXbYMkj2gPps3aKgS9tNUALX7EZxPFpe9Hh6D0Yyn_aUdQ39sNSkYVBgzKoEvv7Ewrs4APxH4EnukWEkn0CUEtI4vX8Qyb8ElR2rHlXHbD66cLnoel-31WvIakLiD5AUWmViiF8kmkXnCmAYAkv50fqsnvPgUSs63NarncmuX-lI" />
+                  <button
+                    class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-primary flex items-center justify-center transition-colors shadow-sm">
+                    <span class="material-symbols-outlined text-[18px]">favorite</span>
+                  </button>
+                  <div
+                    class="absolute inset-x-3 bottom-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <button
+                      class="flex-1 py-2 rounded-full bg-on-surface text-surface-container-lowest font-label-md text-label-md font-semibold hover:bg-primary transition-colors shadow-md flex items-center justify-center gap-1">
+                      <span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                      <span>Quick Add</span>
+                    </button>
+                    <button
+                      class="w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center shadow-md">
+                      <span class="material-symbols-outlined text-[18px]">visibility</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="p-space-md flex flex-col flex-1 justify-between gap-space-xs">
+                  <div>
+                    <span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Tannery
+                      1952</span>
+                    <h3
+                      class="font-body-lg text-body-lg font-semibold text-on-surface group-hover:text-primary transition-colors line-clamp-2">
+                      Pure Vachetta Hand-Stitched Cardholder
+                    </h3>
+                    <div class="flex items-center gap-1.5 mt-1">
+                      <div class="flex items-center text-[#EAB308]">
+                        <span class="material-symbols-outlined text-[16px]"
+                          style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="font-label-md text-label-md font-bold text-on-surface ml-0.5">4.9</span>
+                      </div>
+                      <span class="text-on-surface-variant font-label-sm text-label-sm">(77 reviews)</span>
+                    </div>
+                  </div>
+                  <div class="pt-2 flex items-center justify-between">
+                    <div>
+                      <span class="font-price-display text-price-display font-bold text-on-surface">৳2,100</span>
+                    </div>
+                    <span class="font-label-sm text-label-sm text-on-surface-variant">Full Grain</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Product 11: Bio-Serum Aarong Earth -->
+              <div
+                class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 relative">
+                <div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+                  <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Minimalist frosted dropper bottle with botanical niacinamide facial serum surrounded by water drops and jasmine petals."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCskbGc09CduG9t1971R2sB1W9evTxRdl_DhWqWUzHWK-W_DryJQpFcrPTqg8R6j2pHQfBt2L4lLv0F3nU-kzqjyv-uTG1Sl9i52WYM9lD1pKIlu3EnPgTDOYD4bUdMbHKjDRmUa42nL_1be-FSUS-KDcZwWjHkG_W_J3Gh2gxn2XMdnROHk9c1AWzz08hhYYeTa6NddKeIdLD--m4AuHhthcObmeBE5Op10FK7Z_4" />
+                  <button
+                    class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-primary flex items-center justify-center transition-colors shadow-sm">
+                    <span class="material-symbols-outlined text-[18px]">favorite</span>
+                  </button>
+                  <div
+                    class="absolute inset-x-3 bottom-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <button
+                      class="flex-1 py-2 rounded-full bg-on-surface text-surface-container-lowest font-label-md text-label-md font-semibold hover:bg-primary transition-colors shadow-md flex items-center justify-center gap-1">
+                      <span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                      <span>Quick Add</span>
+                    </button>
+                    <button
+                      class="w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center shadow-md">
+                      <span class="material-symbols-outlined text-[18px]">visibility</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="p-space-md flex flex-col flex-1 justify-between gap-space-xs">
+                  <div>
+                    <span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Aarong
+                      Earth Labs</span>
+                    <h3
+                      class="font-body-lg text-body-lg font-semibold text-on-surface group-hover:text-primary transition-colors line-clamp-2">
+                      Niacinamide &amp; Rice Water Bio-Serum
+                    </h3>
+                    <div class="flex items-center gap-1.5 mt-1">
+                      <div class="flex items-center text-[#EAB308]">
+                        <span class="material-symbols-outlined text-[16px]"
+                          style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="font-label-md text-label-md font-bold text-on-surface ml-0.5">4.8</span>
+                      </div>
+                      <span class="text-on-surface-variant font-label-sm text-label-sm">(310 reviews)</span>
+                    </div>
+                  </div>
+                  <div class="pt-2 flex items-center justify-between">
+                    <div>
+                      <span class="font-price-display text-price-display font-bold text-on-surface">৳2,450</span>
+                    </div>
+                    <span class="font-label-sm text-label-sm text-primary font-bold">Cold Pressed</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Product 12: Hand-Stitched Leather Mojari -->
+              <div
+                class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 relative">
+                <div class="relative aspect-[4/5] bg-surface-container-low overflow-hidden">
+                  <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    data-alt="Traditional luxury men leather mojari slippers with subtle brass wire thread work placed on an antique Bengali Persian rug."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuLFO2_0ZTu0hPaj9YV8Na-zdehlBrCxeXiQJ4YT15QGrh9xGEfEwjaAe5Uu21ufHBJqFgzvOolWgg7u05izylxQWo7u4sNx6xW5guiy4iqzaZlCnCslilkqRum0Tq4POW1pAO-yC5DZCSCg0t0U0ZwGr05ASfYNt3znUI5idwwG2oFRs-caYZdg4PWHBhVf1iiUu-H94QEHybtQFBoOnjCCipbKDyHNP3x3LuHMg" />
+                  <button
+                    class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-primary flex items-center justify-center transition-colors shadow-sm">
+                    <span class="material-symbols-outlined text-[18px]">favorite</span>
+                  </button>
+                  <div
+                    class="absolute inset-x-3 bottom-3 opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-2">
+                    <button
+                      class="flex-1 py-2 rounded-full bg-on-surface text-surface-container-lowest font-label-md text-label-md font-semibold hover:bg-primary transition-colors shadow-md flex items-center justify-center gap-1">
+                      <span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                      <span>Quick Add</span>
+                    </button>
+                    <button
+                      class="w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center shadow-md">
+                      <span class="material-symbols-outlined text-[18px]">visibility</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="p-space-md flex flex-col flex-1 justify-between gap-space-xs">
+                  <div>
+                    <span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Khaadi
+                      Atelier Men</span>
+                    <h3
+                      class="font-body-lg text-body-lg font-semibold text-on-surface group-hover:text-primary transition-colors line-clamp-2">
+                      Hand-Stitched Leather Mojari Slippers
+                    </h3>
+                    <div class="flex items-center gap-1.5 mt-1">
+                      <div class="flex items-center text-[#EAB308]">
+                        <span class="material-symbols-outlined text-[16px]"
+                          style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="font-label-md text-label-md font-bold text-on-surface ml-0.5">4.6</span>
+                      </div>
+                      <span class="text-on-surface-variant font-label-sm text-label-sm">(52 reviews)</span>
+                    </div>
+                  </div>
+                  <div class="pt-2 flex items-center justify-between">
+                    <div>
+                      <span class="font-price-display text-price-display font-bold text-on-surface">৳4,800</span>
+                    </div>
+                    <span class="font-label-sm text-label-sm text-on-surface-variant">Camel Leather</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- PAGINATION & RESULT VELOCITY -->
+            <div class="flex flex-col items-center justify-center gap-space-md pt-space-lg">
+              <div class="flex flex-col items-center gap-2 w-full max-w-xs">
+                <span class="font-body-md text-body-md text-on-surface-variant">
+                  Showing <strong class="text-on-surface">12</strong> of 128 curated pieces
+                </span>
+                <div class="w-full h-1 bg-surface-container-highest rounded-full overflow-hidden">
+                  <div class="w-[9.3%] h-full bg-primary rounded-full"></div>
+                </div>
+              </div>
+              <div class="flex items-center gap-2">
+                <button
+                  class="px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-md text-label-md shadow-sm transition-colors flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[18px]">chevron_left</span>
+                  <span>Previous</span>
+                </button>
+                <button
+                  class="w-10 h-10 rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold shadow-sm">1</button>
+                <button
+                  class="w-10 h-10 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-md text-label-md shadow-sm transition-colors">2</button>
+                <button
+                  class="w-10 h-10 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-md text-label-md shadow-sm transition-colors">3</button>
+                <span class="text-on-surface-variant px-1">...</span>
+                <button
+                  class="w-10 h-10 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-md text-label-md shadow-sm transition-colors">11</button>
+                <button
+                  class="px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-md text-label-md shadow-sm transition-colors flex items-center gap-1">
+                  <span>Next</span>
+                  <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+                </button>
+              </div>
+              <button
+                class="px-8 py-3 rounded-full bg-on-surface text-surface-container-lowest font-label-lg text-label-lg font-semibold hover:bg-primary transition-all shadow-md mt-2">
+                Load Next 12 Pieces
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- RECENTLY VIEWED & DISCOVERIES CAROUSEL -->
+      <section class="w-full max-w-[1440px] mx-auto px-margin-sm md:px-margin pt-space-xl pb-space-lg">
+        <div class="flex items-center justify-between mb-space-md">
+          <div>
+            <span
+              class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold">Personal
+              Memory</span>
+            <h2 class="font-headline-md text-headline-md font-semibold text-on-surface">Your Recent Discoveries</h2>
+          </div>
+          <button class="font-label-sm text-label-sm text-primary hover:underline">Clear History</button>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-space-md">
+          <!-- Item 1 -->
+          <div
+            class="flex items-center gap-space-sm p-space-sm bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-16 h-16 rounded-lg overflow-hidden bg-surface-container-low flex-shrink-0">
+              <img class="w-full h-full object-cover"
+                data-alt="Sony WH1000XM5 headphones silver thumbnail shot on stone."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtm2zfSEu03mYwzCxT86lcGm_TX8ijEc__aas8l1btATS7jh-hrLU31McL31mHwGl_fiaPl5YSyD8AFNHwvH-22Jyq5Q1yetpZeg3gzxOJxtoJAaz11ZjrZvU6BMN739cHpQ24ufQ7-o_GGmPVeNgtw_kSXooHopSrxMOVbiwapTWr-3-MzrtQAiKWe-xe4lXdIWHBAx4ynIpkG-Xi847ZJO6pOdyWsAJWVKwnxAo" />
+            </div>
+            <div class="flex flex-col min-w-0">
+              <span class="font-label-sm text-label-sm text-on-surface-variant truncate">Sony Maison</span>
+              <span class="font-body-md text-body-md font-semibold text-on-surface truncate">WH-1000XM5</span>
+              <span class="font-price-display text-body-md font-bold text-on-surface">৳39,900</span>
+            </div>
+          </div>
+          <!-- Item 2 -->
+          <div
+            class="flex items-center gap-space-sm p-space-sm bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-16 h-16 rounded-lg overflow-hidden bg-surface-container-low flex-shrink-0">
+              <img class="w-full h-full object-cover"
+                data-alt="Bang and Olufsen Beosound A1 portable speaker thumbnail."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk4SFhruU3A-IvIRy0e7wPaIzGC8qgX2ofs-b5bQwMqUVLKS9QG_IJuuh8gcvedXwxQjwzvUwnBm7boxseBiSvy6zmxQZvCWygfVV_EyDbMSrifa6jXC1D7JykT0Xsw1BkV7E-1mfnCEQ0i6Lqs7Zg5i1MWMoCIeNN5I-AdEyaAqk8WpQpNdoadhAIBl8acfKMjh2LSxWq2soFKMAfEz1pdHMu3ihYFdJQagAQP5A" />
+            </div>
+            <div class="flex flex-col min-w-0">
+              <span class="font-label-sm text-label-sm text-on-surface-variant truncate">B&amp;O Nordic</span>
+              <span class="font-body-md text-body-md font-semibold text-on-surface truncate">Beosound A1</span>
+              <span class="font-price-display text-body-md font-bold text-on-surface">৳34,500</span>
+            </div>
+          </div>
+          <!-- Item 3 -->
+          <div
+            class="flex items-center gap-space-sm p-space-sm bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-16 h-16 rounded-lg overflow-hidden bg-surface-container-low flex-shrink-0">
+              <img class="w-full h-full object-cover" data-alt="Dhaka Jamdani stole folded pattern thumbnail."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6DUEnAVUil8QoQyHlyOjD11AcnoIjstk22acqOzrkft7fm01SbSF-1-B0n7DX20mpUqp-bkmMGZA-QUcMDcb4V5sPIjGYeETj_YRb_5MNt23gGcYT3GAYe-NTpqAjq5JKTic81o7C3B4_YLJaZ2_T-VPQ5vD6tvPKXGl-sa7AlCiqzU407t8XIvEBkINz2Z7ctJ_oxlnDcioCpxdS9WHXyF1HAOY5N1Fo7ad9kLw" />
+            </div>
+            <div class="flex flex-col min-w-0">
+              <span class="font-label-sm text-label-sm text-on-surface-variant truncate">Aarong Atelier</span>
+              <span class="font-body-md text-body-md font-semibold text-on-surface truncate">Heritage Jamdani</span>
+              <span class="font-price-display text-body-md font-bold text-on-surface">৳16,800</span>
+            </div>
+          </div>
+          <!-- Item 4 -->
+          <div
+            class="flex items-center gap-space-sm p-space-sm bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-16 h-16 rounded-lg overflow-hidden bg-surface-container-low flex-shrink-0">
+              <img class="w-full h-full object-cover" data-alt="Teakwood chair minimal armrest detail thumbnail."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_f3vjuvqzTzZfi8YAg7aKhPC6JgyzCcdBoz_JZiGvoEzOT5ppDd4N5YmfxXy6poi0DEewVo33Oz9-7NtQvVPYH_70K5Naga5UdpLh5DYITX36U57sfSw-hN0XEzi3ZvjQeiJF6OZGgauOW8TSZxa8BzjrSBgyLcO3reO6oCSVuFROpwo6jB3tiDcdOgRaXS-4HDcqWPfReBYpGUJVrCfiF2ultPEdablCCcQZSdw" />
+            </div>
+            <div class="flex flex-col min-w-0">
+              <span class="font-label-sm text-label-sm text-on-surface-variant truncate">Studio Dhaka</span>
+              <span class="font-body-md text-body-md font-semibold text-on-surface truncate">Lounge Chair</span>
+              <span class="font-price-display text-body-md font-bold text-on-surface">৳34,000</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- TRUST REASSURANCE STRIP -->
+      <section class="w-full max-w-[1440px] mx-auto px-margin-sm md:px-margin py-space-lg mb-space-lg">
+        <div
+          class="grid grid-cols-1 md:grid-cols-4 gap-space-md p-space-lg rounded-xl bg-surface-container-low shadow-sm">
+          <div class="flex items-center gap-space-sm">
+            <div
+              class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+              <span class="material-symbols-outlined text-[20px]">verified</span>
+            </div>
+            <div>
+              <span class="font-label-lg text-label-lg font-bold text-on-surface block">100% Atelier Stock</span>
+              <span class="font-body-md text-body-md text-on-surface-variant">Verified authenticity directly from
+                artisans &amp; makers.</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-space-sm">
+            <div
+              class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary flex-shrink-0">
+              <span class="material-symbols-outlined text-[20px]">local_shipping</span>
+            </div>
+            <div>
+              <span class="font-label-lg text-label-lg font-bold text-on-surface block">White-Glove Dhaka</span>
+              <span class="font-body-md text-body-md text-on-surface-variant">3-hour courier dispatch to Gulshan,
+                Banani, Baridhara.</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-space-sm">
+            <div
+              class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+              <span class="material-symbols-outlined text-[20px]">lock_reset</span>
+            </div>
+            <div>
+              <span class="font-label-lg text-label-lg font-bold text-on-surface block">Protected Escrow</span>
+              <span class="font-body-md text-body-md text-on-surface-variant">Seamless settlement via bKash, Nagad, or
+                Amex.</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-space-sm">
+            <div
+              class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface flex-shrink-0">
+              <span class="material-symbols-outlined text-[20px]">support_agent</span>
+            </div>
+            <div>
+              <span class="font-label-lg text-label-lg font-bold text-on-surface block">VIP Concierge Care</span>
+              <span class="font-body-md text-body-md text-on-surface-variant">24/7 dedicated support for luxury
+                commissions.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- INTERACTIVE QUICK VIEW MODAL (Docked & Pre-Rendered State) -->
+      <div class="hidden fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-sm flex items-center justify-center p-4"
+        id="quickview-modal">
+        <div
+          class="bg-surface-container-lowest rounded-2xl max-w-3xl w-full p-space-lg shadow-xl relative overflow-hidden">
+          <button
+            class="absolute top-4 right-4 w-8 h-8 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors"
+            onclick="document.getElementById('quickview-modal').classList.add('hidden')">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+            <div class="aspect-[4/5] rounded-xl overflow-hidden bg-surface-container-low">
+              <img class="w-full h-full object-cover"
+                data-alt="Sony WH1000XM5 wireless noise cancelling headphones in silver resting elegantly on a minimalist architectural stand."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxxfB5Yn_Rn9bZ8IqquzKiKpW2-4mOwa5blXyr7zOMppKDtYQ4vN1gkLXAUL7jeqdvB7aTuCgoDVv6g5QAIOzNO3MSbv2X-JDYwxMkVEQ35Vmf4yqIHV3zr5hmhbcFPD5r1kbzEDN7N_w07_OuCGjZHelZuRI-Fg1JrEEaUkAE0HYHW4zj5FEK17h_doP_MNbRx-7y9wlMBaQLV64r0KaGb1v8tOCrPjiJd3qBAdk" />
+            </div>
+            <div class="flex flex-col justify-between space-y-space-md">
+              <div class="space-y-space-xs">
+                <span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Sony
+                  Maison</span>
+                <h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface">
+                  Sony WH-1000XM5 Wireless Headphones
+                </h3>
+                <div class="flex items-center gap-2">
+                  <span class="font-price-display text-price-display font-bold text-on-surface">৳39,900</span>
+                  <span class="text-on-surface-variant font-body-md text-body-md line-through">৳44,900</span>
+                  <span
+                    class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary font-label-sm text-label-sm font-bold">11%
+                    OFF</span>
+                </div>
+                <p class="font-body-md text-body-md text-on-surface-variant pt-2">
+                  Industry-leading noise cancellation optimized with two processors and eight microphones. Exceptional
+                  sound quality engineered for discerning listeners in urban environments.
+                </p>
+              </div>
+              <div class="space-y-space-sm">
+                <span
+                  class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-bold block">Finish:
+                  Platinum Silver</span>
+                <div class="flex items-center gap-2">
+                  <button
+                    class="w-8 h-8 rounded-full bg-surface-container-highest ring-2 ring-primary ring-offset-2"></button>
+                  <button class="w-8 h-8 rounded-full bg-on-surface"></button>
+                  <button class="w-8 h-8 rounded-full bg-[#1b2b48]"></button>
+                </div>
+              </div>
+              <div class="flex items-center gap-space-sm pt-space-xs">
+                <button
+                  class="flex-1 py-3 rounded-full bg-primary text-on-primary font-label-lg text-label-lg font-semibold hover:bg-primary-container transition-all shadow-md flex items-center justify-center gap-2">
+                  <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+                  <span>Add to Bag — ৳39,900</span>
+                </button>
+                <button
+                  class="w-12 h-12 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors shadow-sm">
+                  <span class="material-symbols-outlined text-[22px]">favorite</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <script>
+        // Lightweight interactions for quick view preview toggles
+        document.querySelectorAll('[title="Quick View"]').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            const modal = document.getElementById('quickview-modal');
+            if (modal) modal.classList.remove('hidden');
+          });
+        });
+      </script>
+    </div>
+  </main>
+  <aside class="fixed bottom-6 right-6 z-40"><button
+      class="flex items-center gap-space-xs px-space-lg py-3 rounded-full bg-primary text-on-primary font-label-lg text-label-lg font-semibold shadow-[0_12px_32px_-4px_rgba(23,23,23,0.2)] hover:bg-primary-container transition-all hover:scale-105 active:scale-95"><span
+        class="material-symbols-outlined text-[20px] animate-pulse">auto_awesome</span><span>Ask ShopMind
+        AI</span></button></aside>
+  
+  
+        <footer class="w-full bg-inverse-surface text-inverse-on-surface pt-space-xl pb-space-lg mt-space-xl">
+    <div class="w-full max-w-[1440px] mx-auto px-margin">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl pb-space-xl">
+        <div class="lg:col-span-2 flex flex-col gap-space-md">
+          <div class="flex items-center gap-space-xs"><span
+              class="font-headline-md text-headline-md font-semibold tracking-tight text-surface-container-lowest">ShopMind</span><span
+              class="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm font-bold"><span
+                class="material-symbols-outlined text-[12px]">auto_awesome</span><span>AI</span></span></div>
+          <p class="font-body-md text-body-md text-outline-variant max-w-sm">Bangladesh's premier AI-curated luxury
+            lifestyle atelier. Bridging authentic South Asian craft, fine fragrance, artisanal living, and global
+            ready-to-wear through anticipatory intelligence.</p>
+          <div class="flex flex-col gap-space-xs pt-space-sm"><span
+              class="font-label-sm text-label-sm uppercase tracking-wider text-outline-variant">Experience
+              Concierge</span><span
+              class="font-label-lg text-label-lg text-surface-container-lowest">concierge@shopmind.ai | +880 9612 000
+              888</span></div>
+        </div>
+        <div class="flex flex-col gap-space-sm"><span
+            class="font-label-lg text-label-lg font-bold text-surface-container-lowest uppercase tracking-wider">Shop</span>
+          <nav class="flex flex-col gap-space-xs font-body-md text-body-md text-outline-variant"><a
+              class="hover:text-surface-container-lowest transition-colors" data-path="shop" href="#">Artisanal Silk
+              &amp; Jamdani</a><a class="hover:text-surface-container-lowest transition-colors" data-path="shop"
+              href="#">Fine Fragrance &amp; Oud</a><a class="hover:text-surface-container-lowest transition-colors"
+              data-path="shop" href="#">Contemporary Ready-to-Wear</a><a
+              class="hover:text-surface-container-lowest transition-colors" data-path="shop" href="#">High Craft
+              Electronics</a><a class="hover:text-surface-container-lowest transition-colors" data-path="shop"
+              href="#">Home &amp; Handcrafted Living</a></nav>
+        </div>
+        <div class="flex flex-col gap-space-sm"><span
+            class="font-label-lg text-label-lg font-bold text-surface-container-lowest uppercase tracking-wider">Categories</span>
+          <nav class="flex flex-col gap-space-xs font-body-md text-body-md text-outline-variant"><a
+              class="hover:text-surface-container-lowest transition-colors" data-path="categories" href="#">Eid &amp;
+              Festive Edit</a><a class="hover:text-surface-container-lowest transition-colors" data-path="new-arrivals"
+              href="#">New Season Arrivals</a><a class="hover:text-surface-container-lowest transition-colors"
+              data-path="best-sellers" href="#">Dhaka Exclusive Drops</a><a
+              class="hover:text-surface-container-lowest transition-colors" data-path="deals" href="#">Private Sale
+              Vault</a><a class="hover:text-surface-container-lowest transition-colors" data-path="brands"
+              href="#">Partner Maisons</a></nav>
+        </div>
+        <div class="flex flex-col gap-space-sm"><span
+            class="font-label-lg text-label-lg font-bold text-surface-container-lowest uppercase tracking-wider">Concierge
+            &amp; Support</span>
+          <nav class="flex flex-col gap-space-xs font-body-md text-body-md text-outline-variant"><a
+              class="hover:text-surface-container-lowest transition-colors" data-path="faq-support" href="#">AI Style
+              Consultation</a><a class="hover:text-surface-container-lowest transition-colors" data-path="faq-support"
+              href="#">Nationwide Delivery Guide</a><a class="hover:text-surface-container-lowest transition-colors"
+              data-path="faq-support" href="#">14-Day Returns &amp; Exchange</a><a
+              class="hover:text-surface-container-lowest transition-colors" data-path="faq-support"
+              href="#">Authenticity Guarantee</a><a class="hover:text-surface-container-lowest transition-colors"
+              data-path="faq-support" href="#">Contact Atelier Support</a></nav>
+        </div>
+      </div>
+      <div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md">
+        <div class="flex flex-wrap items-center gap-space-md text-outline-variant font-label-sm text-label-sm">
+          <span>Secure Payment Partners in Bangladesh:</span><span
+            class="px-2.5 py-1 rounded bg-tertiary font-bold text-surface-container-lowest">bKash</span><span
+            class="px-2.5 py-1 rounded bg-tertiary font-bold text-surface-container-lowest">Nagad</span><span
+            class="px-2.5 py-1 rounded bg-tertiary font-bold text-surface-container-lowest">VISA</span><span
+            class="px-2.5 py-1 rounded bg-tertiary font-bold text-surface-container-lowest">Mastercard</span><span
+            class="px-2.5 py-1 rounded bg-tertiary font-bold text-surface-container-lowest">AMEX</span></div>
+        <div class="flex items-center gap-space-lg text-outline-variant font-label-sm text-label-sm"><span>© 2025
+            ShopMind AI Technologies Ltd. All rights reserved.</span><a
+            class="hover:text-surface-container-lowest transition-colors" data-path="terms-privacy" href="#">Privacy
+            Policy</a><a class="hover:text-surface-container-lowest transition-colors" data-path="terms-privacy"
+            href="#">Terms of Service</a></div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

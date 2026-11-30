@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>ShopMind AI — Secure Checkout & Payment</title>
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap"
+    rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "error-container": "#ffdad6",
+            "inverse-primary": "#c9bfff",
+            "surface-container": "#efeeeb",
+            "outline": "#797587",
+            "on-primary": "#ffffff",
+            "primary-fixed-dim": "#c9bfff",
+            "primary-container": "#5634d9",
+            "on-secondary-container": "#5c2400",
+            "on-primary-container": "#cfc6ff",
+            "error": "#ba1a1a",
+            "on-primary-fixed-variant": "#451ac9",
+            "tertiary": "#3f3f3f",
+            "secondary": "#9d4300",
+            "secondary-fixed": "#ffdbca",
+            "on-secondary": "#ffffff",
+            "surface-container-highest": "#e3e2e0",
+            "surface-dim": "#dbdad7",
+            "on-tertiary-fixed": "#1c1b1b",
+            "tertiary-fixed": "#e5e2e1",
+            "secondary-fixed-dim": "#ffb690",
+            "on-tertiary": "#ffffff",
+            "surface-container-high": "#e9e8e5",
+            "surface": "#faf9f6",
+            "on-surface-variant": "#484555",
+            "tertiary-container": "#575656",
+            "on-error": "#ffffff",
+            "surface-bright": "#faf9f6",
+            "inverse-surface": "#2f312f",
+            "inverse-on-surface": "#f2f1ee",
+            "primary-fixed": "#e5deff",
+            "surface-container-low": "#f4f3f1",
+            "on-tertiary-fixed-variant": "#474746",
+            "outline-variant": "#c9c4d8",
+            "on-secondary-fixed-variant": "#783200",
+            "on-secondary-fixed": "#341100",
+            "surface-container-lowest": "#ffffff",
+            "surface-tint": "#5e3ee1",
+            "surface-variant": "#e3e2e0",
+            "tertiary-fixed-dim": "#c8c6c5",
+            "on-surface": "#1a1c1a",
+            "primary": "#3e05c3",
+            "on-background": "#1a1c1a",
+            "on-error-container": "#93000a",
+            "secondary-container": "#fd761a",
+            "on-tertiary-container": "#cecbcb",
+            "on-primary-fixed": "#1b0063",
+            "background": "#faf9f6"
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          spacing: {
+            "space-xs": "0.25rem",
+            "space-xl": "2.5rem",
+            "space-lg": "1.5rem",
+            "margin": "3rem",
+            "space-sm": "0.5rem",
+            "gutter": "1.5rem",
+            "margin-sm": "1.25rem",
+            "space-md": "1rem",
+            "gutter-sm": "1rem"
+          },
+          fontFamily: {
+            "label-lg": ["Plus Jakarta Sans"],
+            "headline-xl-mobile": ["Playfair Display"],
+            "label-md": ["Plus Jakarta Sans"],
+            "headline-2xl": ["Playfair Display"],
+            "headline-md": ["Playfair Display"],
+            "price-display": ["Plus Jakarta Sans"],
+            "headline-2xl-mobile": ["Playfair Display"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "body-xl": ["Plus Jakarta Sans"],
+            "headline-xl": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Playfair Display"],
+            "body-md": ["Plus Jakarta Sans"]
+          },
+          fontSize: {
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-2xl": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "price-display": ["20px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-2xl-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "body-xl": ["18px", { "lineHeight": "28px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+      vertical-align: middle;
+    }
+
+    .material-symbols-filled {
+      font-family: 'Material Symbols Outlined';
+      font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 20;
+      vertical-align: middle;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      box-shadow: 0 0 0 1.5px #5634d9;
+    }
+  </style>
+</head>
+
+<body
+  class="bg-background text-on-surface font-body-md antialiased min-h-screen flex flex-col selection:bg-primary-fixed selection:text-on-primary-fixed">
+  <!-- Top Minimalist Secure Navigation -->
+  <header class="border-b border-surface-container-high bg-surface-container-lowest sticky top-0 z-40">
+    <div class="max-w-[1200px] mx-auto px-6 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <a class="flex items-center gap-2 group" href="#">
+          <div
+            class="w-8 h-8 rounded-lg bg-on-surface flex items-center justify-center text-surface text-lg font-headline-md font-bold tracking-tight">
+            S
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline-sm text-lg tracking-tight font-semibold text-on-surface leading-none">ShopMind
+              <span
+                class="text-primary-container font-sans text-xs tracking-widest uppercase font-bold ml-0.5">AI</span></span>
+            <span class="text-[10px] text-on-surface-variant font-label-sm tracking-wider uppercase mt-0.5">Lumière
+              Atelier Curation</span>
+          </div>
+        </a>
+      </div>
+      <div class="flex items-center gap-6">
+        <div
+          class="flex items-center gap-2 text-on-surface-variant text-label-md bg-surface-container-low px-3 py-1.5 rounded-full border border-surface-container-high">
+          <span class="material-symbols-outlined text-primary-container text-base">verified_user</span>
+          <span class="font-medium">256-Bit Bank-Grade SSL</span>
+        </div>
+        <div class="h-4 w-px bg-surface-container-highest"></div>
+        <a class="text-on-surface-variant hover:text-on-surface text-label-md flex items-center gap-1 transition-colors"
+          href="#">
+          <span class="material-symbols-outlined text-base">help</span>
+          <span>Concierge Help</span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <!-- Main Checkout Area -->
+  <main class="flex-grow py-10 px-6">
+    <div class="max-w-[1200px] mx-auto">
+      <!-- Stepper / Breadcrumbs Component -->
+      <section class="mb-10">
+        <div class="max-w-2xl mx-auto flex items-center justify-between relative">
+          <!-- Connector Track -->
+          <div class="absolute left-6 right-6 top-4 h-[1px] bg-surface-container-highest -z-0"></div>
+          <!-- Step 1 -->
+          <div class="relative z-10 flex flex-col items-center group">
+            <div
+              class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center text-xs font-semibold shadow-sm ring-4 ring-surface">
+              <span class="material-symbols-outlined text-sm">check</span>
+            </div>
+            <span class="mt-2 text-label-md font-medium text-on-surface">1. Information & Address</span>
+          </div>
+          <!-- Step 2 (Active) -->
+          <div class="relative z-10 flex flex-col items-center">
+            <div
+              class="w-8 h-8 rounded-full bg-on-surface text-surface-container-lowest flex items-center justify-center text-xs font-semibold shadow-sm ring-4 ring-surface">
+              2
+            </div>
+            <span class="mt-2 text-label-md font-bold text-on-surface">2. Delivery Method</span>
+          </div>
+          <!-- Step 3 (Upcoming) -->
+          <div class="relative z-10 flex flex-col items-center opacity-60">
+            <div
+              class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center text-xs font-semibold ring-4 ring-surface">
+              3
+            </div>
+            <span class="mt-2 text-label-md font-medium text-on-surface-variant">3. Payment & Review</span>
+          </div>
+        </div>
+      </section>
+      <!-- 2-Column Content Layout (64% Left, 36% Right) -->
+      <div class="flex flex-col lg:flex-row gap-10 items-start">
+        <!-- LEFT COLUMN: Forms, Delivery & Payment (~740px) -->
+        <div class="w-full lg:w-[64%] space-y-10">
+          <!-- 1. Guest Checkout / Account Options -->
+          <div
+            class="bg-surface-container-lowest rounded-xl p-7 border border-surface-container-high shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
+            <div class="flex items-center justify-between mb-4">
+              <h2 class="font-headline-sm text-xl text-on-surface">How would you like to continue?</h2>
+              <span class="text-xs text-on-surface-variant">Step 1 of 3</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <!-- Guest Checkout (Selected) -->
+              <label
+                class="relative flex flex-col p-4 rounded-lg border-2 border-primary-container bg-surface-container-low cursor-pointer transition-all">
+                <input checked="" class="hidden" name="checkout_type" type="radio" value="guest" />
+                <div class="flex items-start justify-between">
+                  <div class="flex items-center gap-2">
+                    <span
+                      class="w-4 h-4 rounded-full border-4 border-primary-container bg-surface-container-lowest flex items-center justify-center"></span>
+                    <span class="font-label-lg text-sm text-on-surface">Continue as Guest</span>
+                  </div>
+                  <span class="material-symbols-outlined text-primary-container text-lg">bolt</span>
+                </div>
+                <p class="mt-2 text-xs text-on-surface-variant leading-relaxed">
+                  Fast, frictionless checkout. Real-time courier tracking sent via SMS & digital invoice to email.
+                </p>
+              </label>
+              <!-- Member Login -->
+              <label
+                class="relative flex flex-col p-4 rounded-lg border border-surface-container-high bg-surface-container-lowest hover:border-outline-variant cursor-pointer transition-all">
+                <input class="hidden" name="checkout_type" type="radio" value="member" />
+                <div class="flex items-start justify-between">
+                  <div class="flex items-center gap-2">
+                    <span class="w-4 h-4 rounded-full border border-outline-variant bg-surface-container-lowest"></span>
+                    <span class="font-label-lg text-sm text-on-surface">Sign In to Lumière Club</span>
+                  </div>
+                  <span class="material-symbols-outlined text-on-surface-variant text-lg">workspace_premium</span>
+                </div>
+                <p class="mt-2 text-xs text-on-surface-variant leading-relaxed">
+                  Access saved concierge addresses, atelier credits, and 5% privilege reward points.
+                </p>
+              </label>
+            </div>
+            <div
+              class="mt-4 pt-4 border-t border-surface-container flex items-center justify-between text-xs text-on-surface-variant">
+              <span>Already an atelier member with active orders?</span>
+              <a class="font-medium text-primary-container hover:underline flex items-center gap-1" href="#">
+                Sign in to your account
+                <span class="material-symbols-outlined text-xs">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+          <!-- 2. Contact Information -->
+          <div
+            class="bg-surface-container-lowest rounded-xl p-7 border border-surface-container-high shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
+            <div class="flex items-center gap-2.5 mb-5 pb-3 border-b border-surface-container">
+              <span
+                class="w-6 h-6 rounded-full bg-surface-container-high text-on-surface text-xs font-semibold flex items-center justify-center">1</span>
+              <h2 class="font-headline-sm text-lg text-on-surface">Contact Information</h2>
+            </div>
+            <div class="space-y-4">
+              <div>
+                <label class="block text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-1.5">Full
+                  Name</label>
+                <div class="relative">
+                  <input
+                    class="w-full h-11 px-3.5 bg-surface-container-low border border-surface-container-highest rounded-lg text-sm text-on-surface font-body-md focus:bg-surface-container-lowest transition-colors"
+                    type="text" value="Tanvir Ahmed Chowdhury" />
+                  <span
+                    class="material-symbols-outlined absolute right-3 top-3 text-on-surface-variant text-base">person</span>
+                </div>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <!-- Mobile Phone with BD selector -->
+                <div>
+                  <div class="flex items-center justify-between mb-1.5">
+                    <label class="block text-xs font-semibold text-on-surface-variant uppercase tracking-wider">Mobile
+                      Number</label>
+                    <span class="text-[11px] text-emerald-700 flex items-center gap-1 font-medium">
+                      <span class="material-symbols-filled text-xs">check_circle</span> Valid BD Mobile format
+                    </span>
+                  </div>
+                  <div class="flex">
+                    <span
+                      class="inline-flex items-center px-3 rounded-l-lg border border-r-0 border-surface-container-highest bg-surface-container text-xs font-medium text-on-surface">
+                      🇧🇩 +880
+                    </span>
+                    <input
+                      class="w-full h-11 px-3.5 bg-surface-container-low border border-surface-container-highest rounded-r-lg text-sm text-on-surface font-body-md focus:bg-surface-container-lowest transition-colors"
+                      type="tel" value="01712 345678" />
+                  </div>
+                  <p class="text-[11px] text-on-surface-variant mt-1.5">Required for SMS delivery dispatch updates &
+                    courier coordination.</p>
+                </div>
+                <!-- Email -->
+                <div>
+                  <label
+                    class="block text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-1.5">Email
+                    Address</label>
+                  <div class="relative">
+                    <input
+                      class="w-full h-11 px-3.5 bg-surface-container-low border border-surface-container-highest rounded-lg text-sm text-on-surface font-body-md focus:bg-surface-container-lowest transition-colors"
+                      type="email" value="tanvir.chowdhury@atelier.com.bd" />
+                    <span
+                      class="material-symbols-outlined absolute right-3 top-3 text-on-surface-variant text-base">mail</span>
+                  </div>
+                  <p class="text-[11px] text-on-surface-variant mt-1.5">For digital invoice and escrow receipt.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- 3. Bangladesh Delivery Address -->
+          <div
+            class="bg-surface-container-lowest rounded-xl p-7 border border-surface-container-high shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
+            <div class="flex items-center justify-between mb-5 pb-3 border-b border-surface-container">
+              <div class="flex items-center gap-2.5">
+                <span
+                  class="w-6 h-6 rounded-full bg-surface-container-high text-on-surface text-xs font-semibold flex items-center justify-center">2</span>
+                <h2 class="font-headline-sm text-lg text-on-surface">Where Should We Deliver?</h2>
+              </div>
+              <div class="flex items-center gap-1.5 bg-surface-container p-1 rounded-lg">
+                <button
+                  class="px-2.5 py-1 text-xs font-medium rounded bg-surface-container-lowest text-on-surface shadow-xs"
+                  type="button">Home</button>
+                <button class="px-2.5 py-1 text-xs font-medium rounded text-on-surface-variant hover:text-on-surface"
+                  type="button">Office</button>
+                <button class="px-2.5 py-1 text-xs font-medium rounded text-on-surface-variant hover:text-on-surface"
+                  type="button">Atelier / Studio</button>
+              </div>
+            </div>
+            <div class="space-y-4">
+              <div>
+                <label
+                  class="block text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-1.5">Recipient
+                  Full Name</label>
+                <input
+                  class="w-full h-11 px-3.5 bg-surface-container-low border border-surface-container-highest rounded-lg text-sm text-on-surface font-body-md"
+                  type="text" value="Tanvir Ahmed Chowdhury" />
+              </div>
+              <!-- Division & District -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label
+                    class="block text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-1.5">Division</label>
+                  <div class="relative">
+                    <select
+                      class="w-full h-11 px-3.5 bg-surface-container-low border border-surface-container-highest rounded-lg text-sm text-on-surface font-body-md appearance-none">
+                      <option selected="">Dhaka Division</option>
+                      <option>Chittagong Division</option>
+                      <option>Sylhet Division</option>
+                    </select>
+                    <span
+                      class="material-symbols-outlined absolute right-3 top-3 pointer-events-none text-on-surface-variant text-base">expand_more</span>
+                  </div>
+                </div>
+                <div>
+                  <label
+                    class="block text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-1.5">District</label>
+                  <div class="relative">
+                    <select
+                      class="w-full h-11 px-3.5 bg-surface-container-low border border-surface-container-highest rounded-lg text-sm text-on-surface font-body-md appearance-none">
+                      <option selected="">Dhaka District</option>
+                      <option>Gazipur District</option>
+                      <option>Narayanganj District</option>
+                    </select>
+                    <span
+                      class="material-symbols-outlined absolute right-3 top-3 pointer-events-none text-on-surface-variant text-base">expand_more</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Thana & Area -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label
+                    class="block text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-1.5">Thana /
+                    Upazila</label>
+                  <div class="relative">
+                    <select
+                      class="w-full h-11 px-3.5 bg-surface-container-low border border-surface-container-highest rounded-lg text-sm text-on-surface font-body-md appearance-none">
+                      <option selected="">Gulshan</option>
+                      <option>Banani</option>
+                      <option>Dhanmondi</option>
+                      <option>Uttara</option>
+                    </select>
+                    <span
+                      class="material-symbols-outlined absolute right-3 top-3 pointer-events-none text-on-surface-variant text-base">expand_more</span>
+                  </div>
+                </div>
+                <div>
+                  <label
+                    class="block text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-1.5">Area /
+                    Locality</label>
+                  <input
+                    class="w-full h-11 px-3.5 bg-surface-container-low border border-surface-container-highest rounded-lg text-sm text-on-surface font-body-md"
+                    type="text" value="Gulshan-2 Diplomatic Zone / Road 79" />
+                </div>
+              </div>
+              <!-- Street Address -->
+              <div>
+                <label
+                  class="block text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-1.5">Street
+                  Address / House & Road</label>
+                <input
+                  class="w-full h-11 px-3.5 bg-surface-container-low border border-surface-container-highest rounded-lg text-sm text-on-surface font-body-md"
+                  type="text" value="House 14/B, Road 79, Gulshan-2, Dhaka" />
+              </div>
+              <!-- Flat/Suite & Postal Code -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="sm:col-span-2">
+                  <label
+                    class="block text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-1.5">Flat /
+                    Apartment / Suite (Optional)</label>
+                  <input
+                    class="w-full h-11 px-3.5 bg-surface-container-low border border-surface-container-highest rounded-lg text-sm text-on-surface font-body-md"
+                    type="text" value="Apartment 6-A (Lumière Heights)" />
+                </div>
+                <div>
+                  <label
+                    class="block text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-1.5">Postal
+                    Code</label>
+                  <input
+                    class="w-full h-11 px-3.5 bg-surface-container-low border border-surface-container-highest rounded-lg text-sm text-on-surface font-body-md"
+                    type="text" value="1212" />
+                </div>
+              </div>
+              <!-- Dispatch Instructions -->
+              <div>
+                <label
+                  class="block text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-1.5">Delivery
+                  Notes / Dispatch Instructions</label>
+                <textarea
+                  class="w-full px-3.5 py-2.5 bg-surface-container-low border border-surface-container-highest rounded-lg text-sm text-on-surface font-body-md leading-relaxed resize-none"
+                  rows="2">Please call upon arrival at the security gate. Fragile audio equipment in order.</textarea>
+              </div>
+              <!-- Checkbox: Save Address -->
+              <div class="pt-2">
+                <label class="inline-flex items-center gap-2.5 cursor-pointer">
+                  <input checked=""
+                    class="w-4 h-4 rounded border-surface-container-highest text-primary-container focus:ring-0"
+                    type="checkbox" />
+                  <span class="text-xs font-medium text-on-surface">Save this address for future curations</span>
+                </label>
+              </div>
+            </div>
+          </div>
+          <!-- 4. Delivery Speed & Options -->
+          <div
+            class="bg-surface-container-lowest rounded-xl p-7 border border-surface-container-high shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
+            <div class="flex items-center gap-2.5 mb-5 pb-3 border-b border-surface-container">
+              <span
+                class="w-6 h-6 rounded-full bg-surface-container-high text-on-surface text-xs font-semibold flex items-center justify-center">3</span>
+              <h2 class="font-headline-sm text-lg text-on-surface">Delivery Speed & Velocity</h2>
+            </div>
+            <div class="space-y-3.5">
+              <!-- Premium White Glove VIP (Selected) -->
+              <label
+                class="relative flex items-start gap-4 p-4.5 rounded-xl border-2 border-primary-container bg-surface-container-low cursor-pointer transition-all">
+                <input checked="" class="mt-1 w-4 h-4 text-primary-container border-surface-container-highest"
+                  name="shipping_speed" type="radio" value="vip" />
+                <div class="flex-grow">
+                  <div class="flex items-center justify-between flex-wrap gap-2">
+                    <div class="flex items-center gap-2">
+                      <span class="font-semibold text-on-surface text-sm">Gulshan 3-Hour White-Glove VIP Courier</span>
+                      <span
+                        class="bg-primary-container/10 text-primary-container text-[11px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">
+                        Guaranteed Today
+                      </span>
+                    </div>
+                    <div class="text-right">
+                      <span class="text-sm font-bold text-on-surface">FREE</span>
+                      <span class="text-xs text-on-surface-variant line-through ml-1.5">৳150</span>
+                    </div>
+                  </div>
+                  <p class="text-xs text-on-surface-variant mt-1.5 leading-relaxed">
+                    Order before 2:00 PM for doorstep delivery today by 5:30 PM. Handled in climate-controlled transit
+                    with zero-waste protective packaging.
+                  </p>
+                  <p class="text-[11px] text-primary-container font-medium mt-1">
+                    ✓ Fee waived for orders exceeding ৳3,500
+                  </p>
+                </div>
+              </label>
+              <!-- Standard Delivery -->
+              <label
+                class="relative flex items-start gap-4 p-4.5 rounded-xl border border-surface-container-high bg-surface-container-lowest hover:border-outline-variant cursor-pointer transition-all">
+                <input class="mt-1 w-4 h-4 text-primary-container border-surface-container-highest"
+                  name="shipping_speed" type="radio" value="standard" />
+                <div class="flex-grow">
+                  <div class="flex items-center justify-between">
+                    <span class="font-medium text-on-surface text-sm">Standard Nationwide Tracked Delivery</span>
+                    <span class="text-sm font-semibold text-on-surface">FREE</span>
+                  </div>
+                  <p class="text-xs text-on-surface-variant mt-1 leading-relaxed">
+                    Delivery within 24–48 hours across Greater Dhaka & Nationwide. Real-time GPS tracking link provided
+                    upon courier handoff.
+                  </p>
+                </div>
+              </label>
+            </div>
+            <!-- Billing Address Checkbox -->
+            <div class="mt-6 pt-4 border-t border-surface-container">
+              <label class="inline-flex items-center gap-2.5 cursor-pointer">
+                <input checked=""
+                  class="w-4 h-4 rounded border-surface-container-highest text-primary-container focus:ring-0"
+                  type="checkbox" />
+                <span class="text-xs font-medium text-on-surface">Billing address is the same as delivery address</span>
+              </label>
+            </div>
+          </div>
+          <!-- 5. Payment Method -->
+          <div
+            class="bg-surface-container-lowest rounded-xl p-7 border border-surface-container-high shadow-[0_1px_3px_rgba(0,0,0,0.02)]">
+            <div class="flex items-center justify-between mb-5 pb-3 border-b border-surface-container">
+              <div class="flex items-center gap-2.5">
+                <span
+                  class="w-6 h-6 rounded-full bg-surface-container-high text-on-surface text-xs font-semibold flex items-center justify-center">4</span>
+                <h2 class="font-headline-sm text-lg text-on-surface">Choose Your Payment Method</h2>
+              </div>
+              <span
+                class="text-[11px] text-on-surface-variant bg-surface-container px-2.5 py-1 rounded font-medium">Bank-Grade
+                256-Bit Escrow</span>
+            </div>
+            <!-- Escrow Trust strip -->
+            <div
+              class="mb-5 bg-surface-container-low border border-surface-container-high p-3.5 rounded-lg flex items-center gap-3">
+              <span class="material-symbols-outlined text-primary-container text-xl flex-shrink-0">shield_lock</span>
+              <p class="text-xs text-on-surface-variant leading-tight">
+                Funds are held in an authorized Bangladesh Bank escrow holding until doorstep verification and
+                satisfaction.
+              </p>
+            </div>
+            <div class="space-y-4">
+              <!-- Option A: Secure Online Payment (Selected) -->
+              <div class="border-2 border-primary-container rounded-xl overflow-hidden bg-surface-container-low/40">
+                <label
+                  class="flex items-center justify-between p-4.5 cursor-pointer bg-surface-container-low border-b border-surface-container-high">
+                  <div class="flex items-center gap-3">
+                    <input checked="" class="w-4 h-4 text-primary-container border-surface-container-highest"
+                      name="payment_method" type="radio" value="online" />
+                    <div>
+                      <span class="text-sm font-semibold text-on-surface">Secure Online Payment</span>
+                      <p class="text-xs text-on-surface-variant">Instant confirmation via Bangladesh Bank authorized
+                        payment gateways & cards</p>
+                    </div>
+                  </div>
+                  <span
+                    class="text-xs font-semibold text-primary-container bg-primary-container/10 px-2.5 py-1 rounded-full">Recommended</span>
+                </label>
+                <!-- Expanded Gateway Options -->
+                <div class="p-5 space-y-4 bg-surface-container-lowest">
+                  <!-- Supported Badges -->
+                  <div>
+                    <span
+                      class="text-[11px] font-semibold text-on-surface-variant uppercase tracking-wider block mb-2.5">Supported
+                      Payment Systems</span>
+                    <div class="flex flex-wrap items-center gap-2">
+                      <div
+                        class="px-3 py-1.5 border border-surface-container-high rounded-md bg-surface-container-lowest flex items-center gap-1.5 shadow-2xs">
+                        <span class="w-2 h-2 rounded-full bg-[#E2136E]"></span>
+                        <span class="text-xs font-bold text-on-surface">bKash</span>
+                        <span
+                          class="text-[10px] text-primary-container bg-primary-fixed px-1 rounded font-medium">1-Tap</span>
+                      </div>
+                      <div
+                        class="px-3 py-1.5 border border-surface-container-high rounded-md bg-surface-container-lowest flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-[#F7941D]"></span>
+                        <span class="text-xs font-bold text-on-surface">Nagad</span>
+                      </div>
+                      <div
+                        class="px-3 py-1.5 border border-surface-container-high rounded-md bg-surface-container-lowest flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-[#8C3494]"></span>
+                        <span class="text-xs font-bold text-on-surface">Rocket</span>
+                      </div>
+                      <div
+                        class="px-3 py-1.5 border border-surface-container-high rounded-md bg-surface-container-lowest text-xs font-semibold text-on-surface">
+                        VISA
+                      </div>
+                      <div
+                        class="px-3 py-1.5 border border-surface-container-high rounded-md bg-surface-container-lowest text-xs font-semibold text-on-surface">
+                        Mastercard
+                      </div>
+                      <div
+                        class="px-3 py-1.5 border border-surface-container-high rounded-md bg-surface-container-lowest text-xs font-semibold text-on-surface">
+                        Amex
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    class="rounded-lg bg-surface-container-low p-3 text-xs text-on-surface-variant flex items-start gap-2.5">
+                    <span class="material-symbols-outlined text-base text-primary-container mt-0.5">info</span>
+                    <p class="leading-relaxed">
+                      You will be securely redirected to the authorized PCI-DSS Level 1 payment gateway to complete OTP
+                      authentication. No card credentials or MFS PINs are stored on ShopMind AI servers.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- Option B: Cash on Delivery -->
+              <div
+                class="border border-surface-container-high rounded-xl overflow-hidden hover:border-outline-variant transition-colors">
+                <label class="flex items-center justify-between p-4.5 cursor-pointer bg-surface-container-lowest">
+                  <div class="flex items-center gap-3">
+                    <input class="w-4 h-4 text-primary-container border-surface-container-highest" name="payment_method"
+                      type="radio" value="cod" />
+                    <div>
+                      <span class="text-sm font-semibold text-on-surface">Cash on Delivery (COD)</span>
+                      <p class="text-xs text-on-surface-variant">Pay with cash or mobile POS terminal when your package
+                        arrives</p>
+                    </div>
+                  </div>
+                  <span class="text-xs text-on-surface-variant">Available in Dhaka & CTG</span>
+                </label>
+              </div>
+            </div>
+          </div>
+          <!-- 6. Consent & Commanding Action CTA -->
+          <div class="space-y-4 pt-2">
+            <p class="text-xs text-on-surface-variant leading-relaxed text-center sm:text-left">
+              By placing this order, you agree to ShopMind AI's
+              <a class="underline text-on-surface hover:text-primary-container" href="#">Terms of Service</a>,
+              <a class="underline text-on-surface hover:text-primary-container" href="#">Return & Exchange Policy</a>,
+              and
+              <a class="underline text-on-surface hover:text-primary-container" href="#">Privacy Protocol</a>.
+            </p>
+            <button
+              class="w-full h-14 bg-on-surface hover:bg-neutral-800 text-surface-container-lowest rounded-xl font-label-lg text-sm uppercase tracking-wider flex items-center justify-center gap-3 transition-all shadow-md active:scale-[0.99]"
+              type="button">
+              <span class="material-symbols-outlined text-base text-primary-fixed">lock</span>
+              <span>CONTINUE TO SECURE PAYMENT — ৳49,360</span>
+              <span class="material-symbols-outlined text-base">arrow_forward</span>
+            </button>
+            <!-- Reassurance footer badge row -->
+            <div class="flex items-center justify-center gap-6 pt-2 text-[11px] text-on-surface-variant">
+              <span class="flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-sm text-emerald-700">lock</span>
+                256-Bit SSL Encrypted
+              </span>
+              <span class="w-1 h-1 rounded-full bg-surface-container-highest"></span>
+              <span class="flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-sm text-emerald-700">published_with_changes</span>
+                14-Day Hassle-Free Returns
+              </span>
+              <span class="w-1 h-1 rounded-full bg-surface-container-highest"></span>
+              <span class="flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-sm text-emerald-700">verified</span>
+                100% Authentic Guarantee
+              </span>
+            </div>
+          </div>
+        </div>
+        <!-- RIGHT COLUMN: Sticky Order Summary Panel (~420px) -->
+        <aside class="w-full lg:w-[36%] lg:sticky lg:top-28 space-y-6">
+          <div
+            class="bg-surface-container-lowest rounded-xl p-6 border border-surface-container-high shadow-[0_4px_20px_rgba(0,0,0,0.03)]">
+            <!-- Summary Header -->
+            <div class="flex items-baseline justify-between pb-4 border-b border-surface-container">
+              <h3 class="font-headline-sm text-lg text-on-surface">Your Order Summary</h3>
+              <span class="text-xs text-on-surface-variant font-medium">3 items · 4 units</span>
+            </div>
+            <!-- Product Items List -->
+            <div class="divide-y divide-surface-container">
+              <!-- Item 1: Sony Headphones -->
+              <div class="py-4 flex gap-3.5">
+                <div
+                  class="w-16 h-16 rounded-lg bg-surface-container-low border border-surface-container flex-shrink-0 overflow-hidden relative">
+                  <img class="w-full h-full object-cover"
+                    data-alt="A minimalist studio photography shot of premium silver platinum Sony wireless headphones sitting on a warm ivory surface. Natural directional studio lighting highlights the matte textures and sleek industrial design. The background is subtle cream with soft shadows."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfHNDTHayKa6Q38UeX9ecH18PmkwlnCtCeZPqZIy8X9FXktuHyRiuMCf-1LQ2LkmIsXzEV0gK1vvHj8-2m-myA6AEJw6ELjGF2XR2XnDRUvxXbbyr-KmhbOnCBXYRmApsx80NCgXbjDO6Mq-iPe-PTMvP2jywQ-2nxIVQA4k1FEI30XeBDaBogDlwUZS3IOg-9X-eOSBWKxXlW8HYp4xai1unA5PPYYdR_EwEiSW4" />
+                  <span
+                    class="absolute bottom-0 right-0 bg-on-surface/80 text-surface text-[10px] px-1 rounded-tl font-semibold">1x</span>
+                </div>
+                <div class="flex-grow flex flex-col justify-between">
+                  <div class="flex justify-between items-start gap-2">
+                    <h4 class="text-xs font-semibold text-on-surface line-clamp-1">Sony WH-1000XM5 Studio Wireless</h4>
+                    <span class="text-xs font-bold text-on-surface font-price-display whitespace-nowrap">৳39,900</span>
+                  </div>
+                  <p class="text-[11px] text-on-surface-variant">Silver Platinum · Official 2-Year BD Warranty</p>
+                  <div class="text-[10px] text-emerald-700 font-medium flex items-center gap-1 mt-1">
+                    <span class="material-symbols-outlined text-xs">local_shipping</span>
+                    Immediate VIP Dispatch
+                  </div>
+                </div>
+              </div>
+              <!-- Item 2: Tannery Daypack -->
+              <div class="py-4 flex gap-3.5">
+                <div
+                  class="w-16 h-16 rounded-lg bg-surface-container-low border border-surface-container flex-shrink-0 overflow-hidden relative">
+                  <img class="w-full h-full object-cover"
+                    data-alt="High-end artisanal sand khaki canvas and leather laptop daypack resting against a soft beige limestone wall. Calm ambient daylighting showcasing rich brass hardware and detailed stitching. The composition is clean, architectural, and restrained."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPfKKvpezwuUW6zidWwM6ZpD4L453b_AXcRKs-dj-BgsFStTiBmoS9-Yw8vg1roiMEqEx0vXeYf7xLwZhj_AsHLuey8EVKD_XilxlYonAluQaMA_0a0jLh24NW-cK1yW7BFuaTYDJWHeuYWs8TVdMjBHg4Loj9TM3aVnt3ug6pAL0MwWh-p0JZ8cMgwTRRPPHyw7JwjRfUb-dLMgKgyIcLiwn3OLB2vVbgV2uSU1Y" />
+                  <span
+                    class="absolute bottom-0 right-0 bg-on-surface/80 text-surface text-[10px] px-1 rounded-tl font-semibold">1x</span>
+                </div>
+                <div class="flex-grow flex flex-col justify-between">
+                  <div class="flex justify-between items-start gap-2">
+                    <h4 class="text-xs font-semibold text-on-surface line-clamp-1">Tannery 1952 Minimalist Daypack</h4>
+                    <span class="text-xs font-bold text-on-surface font-price-display whitespace-nowrap">৳4,500</span>
+                  </div>
+                  <p class="text-[11px] text-on-surface-variant">Sand Khaki · Fits 16" MacBook Pro</p>
+                  <span class="text-[10px] text-on-surface-variant">Handcrafted in Hazaribagh</span>
+                </div>
+              </div>
+              <!-- Item 3: Studio Dhaka Lamp -->
+              <div class="py-4 flex gap-3.5">
+                <div
+                  class="w-16 h-16 rounded-lg bg-surface-container-low border border-surface-container flex-shrink-0 overflow-hidden relative">
+                  <img class="w-full h-full object-cover"
+                    data-alt="A sculptural matte ivory ceramic table lamp with a natural linen cord set on a warm oak surface. Soft golden diffuse light illuminates the organic textured earthenware silhouette in an elegant, serene light-mode interior setting."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDA5bkSRDkb9LNtyfWq4FGqPnZUOaGRxk27CmRmkBjqW5FzcmdjGsTToU_G6vs6yUtzsjs58TS_Ugdgl27zIDpRbzCLtFgwqTNY2DY_CzlJe434wXi7vWfthgOinFP0UfIiUZyxoB0OQW_0hH1GdxCA1cv6XmII-XRzF1n-fFVsdv0hNJq5iePhiA_Yt61MnAPeR7ScKZbd8Sq02yQ9sKrkbFhxyJ8yP777HAk2ERg" />
+                  <span
+                    class="absolute bottom-0 right-0 bg-on-surface/80 text-surface text-[10px] px-1 rounded-tl font-semibold">2x</span>
+                </div>
+                <div class="flex-grow flex flex-col justify-between">
+                  <div class="flex justify-between items-start gap-2">
+                    <div>
+                      <h4 class="text-xs font-semibold text-on-surface line-clamp-1">Studio Dhaka Living Tactile Lamp
+                      </h4>
+                      <p class="text-[11px] text-on-surface-variant">Matte Ivory · Linen Cord (Qty: 2)</p>
+                    </div>
+                    <div class="text-right">
+                      <span class="text-xs font-bold text-on-surface font-price-display whitespace-nowrap">৳6,400</span>
+                      <span class="text-[10px] text-on-surface-variant line-through block">৳7,200</span>
+                    </div>
+                  </div>
+                  <span class="text-[10px] text-secondary font-medium">Seasonal bundle savings applied</span>
+                </div>
+              </div>
+            </div>
+            <!-- Promo Code Section -->
+            <div class="pt-4 border-t border-surface-container">
+              <div
+                class="bg-primary-fixed/30 border border-primary-container/20 rounded-lg p-3 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-primary-container text-base">sell</span>
+                  <div>
+                    <div class="text-xs font-bold text-on-surface flex items-center gap-1.5">
+                      <span>LUMIERE10</span>
+                      <span
+                        class="text-[10px] font-normal text-primary-container bg-surface-container-lowest px-1.5 py-0.2 rounded border border-primary-container/30">Active</span>
+                    </div>
+                    <p class="text-[10px] text-on-surface-variant">-10% VIP Privilege discount on artisanal home goods
+                    </p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-bold text-primary-container">-৳640</span>
+                  <button class="text-on-surface-variant hover:text-on-surface" title="Remove promo" type="button">
+                    <span class="material-symbols-outlined text-sm">close</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- Cost Breakdown Table -->
+            <div class="mt-5 pt-4 border-t border-surface-container space-y-2.5 text-xs">
+              <div class="flex justify-between text-on-surface-variant">
+                <span>Subtotal (3 items, 4 units)</span>
+                <span class="font-medium text-on-surface font-price-display">৳50,800</span>
+              </div>
+              <div class="flex justify-between text-secondary">
+                <span>Lamp Seasonal Savings</span>
+                <span class="font-medium font-price-display">-৳800</span>
+              </div>
+              <div class="flex justify-between text-primary-container">
+                <span>Privilege Promo (LUMIERE10)</span>
+                <span class="font-medium font-price-display">-৳640</span>
+              </div>
+              <div class="flex justify-between text-on-surface-variant">
+                <div class="flex items-center gap-1">
+                  <span>White-Glove VIP Courier</span>
+                  <span class="text-[10px] bg-surface-container px-1 rounded text-on-surface">Gulshan</span>
+                </div>
+                <div class="text-right">
+                  <span class="font-semibold text-emerald-700">FREE</span>
+                  <span class="text-on-surface-variant line-through text-[11px] ml-1">৳150</span>
+                </div>
+              </div>
+              <div class="flex justify-between text-on-surface-variant pb-2">
+                <span>Estimated VAT / AIT (0% at checkout)</span>
+                <span class="font-medium text-on-surface">৳0 (Inclusive)</span>
+              </div>
+              <!-- Grand Total -->
+              <div class="pt-3 border-t-2 border-surface-container flex items-baseline justify-between">
+                <div>
+                  <span class="font-headline-md text-base text-on-surface font-semibold block">Total Payable</span>
+                  <span class="text-[11px] text-on-surface-variant">All taxes and handling included</span>
+                </div>
+                <div class="text-right">
+                  <span class="text-2xl font-bold font-price-display text-on-surface tracking-tight">৳49,360</span>
+                </div>
+              </div>
+              <!-- Savings Banner -->
+              <div
+                class="mt-3 p-2.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-medium flex items-center justify-center gap-1.5">
+                <span class="material-symbols-filled text-sm text-emerald-700">savings</span>
+                <span>You are saving ৳1,440 on this curated order.</span>
+              </div>
+            </div>
+          </div>
+          <!-- Trust Pillars Card -->
+          <div class="bg-surface-container-low rounded-xl p-5 border border-surface-container space-y-3.5">
+            <h4 class="text-xs font-semibold text-on-surface uppercase tracking-wider">The ShopMind Promise</h4>
+            <div class="space-y-3 text-xs text-on-surface-variant">
+              <div class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-primary-container text-base mt-0.5">verified</span>
+                <div>
+                  <span class="font-semibold text-on-surface block">100% Authentic Atelier Guarantee</span>
+                  <span class="text-[11px]">Directly sourced from verified master craft houses and official warranty
+                    distributors.</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-primary-container text-base mt-0.5">payments</span>
+                <div>
+                  <span class="font-semibold text-on-surface block">Cash on Delivery Available</span>
+                  <span class="text-[11px]">Inspect physical sealed packages before settling payment at your
+                    residence.</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-2.5">
+                <span
+                  class="material-symbols-outlined text-primary-container text-base mt-0.5">published_with_changes</span>
+                <div>
+                  <span class="font-semibold text-on-surface block">14-Day Complimentary Exchange</span>
+                  <span class="text-[11px]">Hassle-free doorstep pickup within Dhaka Metropolitan for seamless sizing or
+                    shade swaps.</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-primary-container text-base mt-0.5">support_agent</span>
+                <div>
+                  <span class="font-semibold text-on-surface block">Dedicated VIP Concierge Support</span>
+                  <span class="text-[11px] text-primary-container font-medium">+880 9612 000 888 (Daily 9 AM – 11
+                    PM)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <!-- Editorial Calm Commerce Footer -->
+  <footer class="border-t border-surface-container-high bg-surface-container-lowest mt-16 py-8">
+    <div
+      class="max-w-[1200px] mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-on-surface-variant">
+      <div class="flex items-center gap-4">
+        <span>© 2025 ShopMind AI Technologies Ltd.</span>
+        <span>·</span>
+        <span>Gulshan-2, Dhaka 1212, Bangladesh</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a class="hover:text-on-surface transition-colors" href="#">Privacy Charter</a>
+        <a class="hover:text-on-surface transition-colors" href="#">Escrow Guarantee</a>
+        <a class="hover:text-on-surface transition-colors" href="#">Courier Protocols</a>
+        <a class="hover:text-on-surface transition-colors" href="#">Certifications (PCI-DSS)</a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

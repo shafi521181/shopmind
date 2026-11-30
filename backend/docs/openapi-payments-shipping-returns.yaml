@@ -1,0 +1,147 @@
+openapi: 3.0.3
+info:
+  title: ShopMind AI Payments, COD, Shipping & Returns API
+  version: 1.0.0
+  description: |
+    Phase 17. Provider-independent payments with sandbox default.
+    Live gateways refuse until credentials + real adapters exist.
+    Sandbox payments/tracking are explicitly labeled — never presented as live.
+    Never store PAN/CVV. COD collection is independent of delivery.
+servers:
+  - url: /api/v1
+tags:
+  - name: Payments
+  - name: COD
+  - name: Shipping
+  - name: Returns
+components:
+  securitySchemes:
+    sanctum:
+      type: apiKey
+      in: cookie
+      name: shopmind_session
+paths:
+  /webhooks/payments/{provider}:
+    post:
+      tags: [Payments]
+      summary: Payment provider webhook (HMAC verified, idempotent)
+      parameters:
+        - in: path
+          name: provider
+          required: true
+          schema: { type: string, enum: [sandbox, sslcommerz, bkash] }
+      responses:
+        '200': { description: Processed or duplicate no-op }
+        '401': { description: Invalid signature }
+  /orders/{orderNumber}/payments/initiate:
+    post:
+      tags: [Payments]
+      security: [{ sanctum: [] }]
+      summary: Initiate online payment (sandbox labeled when simulated)
+      responses:
+        '201': { description: Attempt created with redirect_url / is_sandbox }
+  /staff/payments/attempts/{attempt}/reconcile:
+    post:
+      tags: [Payments]
+      security: [{ sanctum: [] }]
+      summary: Query provider for unknown/ambiguous attempt status
+      responses:
+        '200': { description: Reconciled attempt }
+  /staff/cod/collections/{collection}/collect:
+    post:
+      tags: [COD]
+      security: [{ sanctum: [] }]
+      summary: Record COD cash collection (does not imply delivery)
+      responses:
+        '200': { description: Updated collection }
+  /staff/cod/collections/{collection}/delivered:
+    post:
+      tags: [COD]
+      security: [{ sanctum: [] }]
+      summary: Mark COD delivery independently of collection
+      responses:
+        '200': { description: Updated collection }
+  /staff/cod/remittances:
+    post:
+      tags: [COD]
+      security: [{ sanctum: [] }]
+      summary: Create courier remittance batch
+      responses:
+        '201': { description: Remittance created }
+  /shipping/serviceability:
+    get:
+      tags: [Shipping]
+      summary: Check serviceable area and rates
+      parameters:
+        - in: query
+          name: division
+          required: true
+          schema: { type: string }
+        - in: query
+          name: district
+          schema: { type: string }
+      responses:
+        '200': { description: serviceable + rates + mode_label }
+  /staff/shipments/{shipment}/register:
+    post:
+      tags: [Shipping]
+      security: [{ sanctum: [] }]
+      summary: Register shipment with provider (sandbox = fictional)
+      responses:
+        '200': { description: Shipment with warning when sandbox }
+  /staff/shipments/{shipment}/sync-tracking:
+    post:
+      tags: [Shipping]
+      security: [{ sanctum: [] }]
+      summary: Sync tracking (fictional events only from sandbox)
+      responses:
+        '200': { description: tracking_is_fictional flag included }
+  /returns:
+    post:
+      tags: [Returns]
+      security: [{ sanctum: [] }]
+      summary: Customer return request
+      responses:
+        '201': { description: Return created }
+  /staff/returns/{productReturn}/authorize:
+    post:
+      tags: [Returns]
+      security: [{ sanctum: [] }]
+      summary: Authorize return
+      responses:
+        '200': { description: Authorized }
+  /staff/returns/{productReturn}/receive:
+    post:
+      tags: [Returns]
+      security: [{ sanctum: [] }]
+      summary: Mark return received
+      responses:
+        '200': { description: Received }
+  /staff/returns/{productReturn}/inspect:
+    post:
+      tags: [Returns]
+      security: [{ sanctum: [] }]
+      summary: Record item inspection
+      responses:
+        '200': { description: Inspected }
+  /staff/returns/{productReturn}/restock-decision:
+    post:
+      tags: [Returns]
+      security: [{ sanctum: [] }]
+      summary: Restock or dispose
+      responses:
+        '200': { description: Decision recorded }
+  /staff/returns/{productReturn}/approve-refund:
+    post:
+      tags: [Returns]
+      security: [{ sanctum: [] }]
+      summary: Approve refund for return
+      responses:
+        '200': { description: Refund approved }
+  /staff/returns/{productReturn}/execute-refund:
+    post:
+      tags: [Returns]
+      security: [{ sanctum: [] }]
+      summary: Execute refund (idempotent)
+      responses:
+        '201': { description: Refund posted }

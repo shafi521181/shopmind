@@ -1,0 +1,30 @@
+#!/usr/bin/env php
+<?php
+
+/**
+ * STAGING-LARAGON-1 — Artisan entry that loads .env.browser-commerce only.
+ * Does not read or modify backend/.env once loadEnvironmentFrom is set
+ * (Laravel LoadEnvironmentVariables uses environmentFile()).
+ */
+
+use Illuminate\Foundation\Application;
+use Symfony\Component\Console\Input\ArgvInput;
+
+define('LARAVEL_START', microtime(true));
+
+require __DIR__.'/vendor/autoload.php';
+
+/** @var Application $app */
+$app = require_once __DIR__.'/bootstrap/app.php';
+
+$envFile = '.env.browser-commerce';
+if (! is_file($app->environmentPath().DIRECTORY_SEPARATOR.$envFile)) {
+    fwrite(STDERR, "Missing {$envFile}. Copy .env.browser-commerce.example first.\n");
+    exit(1);
+}
+
+$app->loadEnvironmentFrom($envFile);
+
+$status = $app->handleCommand(new ArgvInput);
+
+exit($status);

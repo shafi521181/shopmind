@@ -1,0 +1,112 @@
+:root {
+  /* ——— Approved ShopMind AI palette ——— */
+  --color-warm-ivory: #faf9f6;
+  --color-white: #ffffff;
+  --color-soft-cream: #f3f0e9;
+  --color-charcoal: #171717;
+  --color-gray: #666666;
+  --color-border: #e8e6e1;
+  /* Design homepage primary */
+  --color-ai-violet: #3e05c3;
+  --color-soft-violet: #f2efff;
+  --color-promo-orange: #fd761a;
+  /* Text-safe promo ink for light surfaces (WCAG AA) */
+  --color-promo-ink: #9d4300;
+  --color-success: #16835d;
+  --color-error: #c83b3b;
+
+  /* Stitch surface ladder (kept where it matches warm neutrals) */
+  --color-surface: #faf9f6;
+  --color-surface-low: #f4f3f1;
+  --color-surface-container: #efeeeb;
+  --color-surface-high: #e9e8e5;
+  --color-surface-highest: #e3e2e0;
+  --color-inverse: #2f312f;
+  --color-inverse-fg: #f2f1ee;
+  --color-on-surface-muted: #484555;
+  /* Darkened from Stitch #797587 for WCAG AA on warm-ivory (~4.5:1+) */
+  --color-outline: #5c5868;
+  --color-outline-variant: #5f5b6b;
+  --color-error-soft: #ffdad6;
+  --color-success-soft: #d8f3e7;
+
+  --color-primary: var(--color-ai-violet);
+  --color-primary-fg: #ffffff;
+  --color-primary-soft: var(--color-soft-violet);
+  --color-primary-fixed: #e5deff;
+  --color-on-primary-fixed: #1b0063;
+  --color-primary-container: #5634d9;
+  --color-secondary: #9d4300;
+  --color-secondary-fg: #ffffff;
+  --color-secondary-container: #fd761a;
+
+  /* GLOBAL-TYPOGRAPHY-2 — Switzer (sole Latin design font) */
+  --font-ui: var(--font-switzer), ui-sans-serif, system-ui, sans-serif;
+  --font-editorial: var(--font-switzer), ui-sans-serif, system-ui, sans-serif;
+
+  /* Leading companions for body/price utilities */
+  --text-headline-2xl: clamp(2.25rem, 4vw, 3.5rem);
+  --leading-headline-2xl: 1.1;
+  --text-headline-xl: clamp(1.75rem, 3vw, 2.75rem);
+  --leading-headline-xl: 1.15;
+  --text-headline-lg: clamp(1.5rem, 2.4vw, 2rem);
+  --leading-headline-lg: 1.2;
+  --text-headline-md: clamp(1.25rem, 2vw, 1.5rem);
+  --leading-headline-md: 1.3;
+  --text-headline-sm: clamp(1rem, 1.5vw, 1.25rem);
+  --leading-headline-sm: 1.35;
+  --text-body-xl: 1.125rem;
+  --leading-body-xl: 1.6;
+  --text-body-lg: 1rem;
+  --leading-body-lg: 1.5;
+  --text-body-md: 0.9375rem;
+  --leading-body-md: 1.5;
+  --text-label-lg: 0.875rem;
+  --leading-label-lg: 1.25rem;
+  --text-label-md: 0.8125rem;
+  --leading-label-md: 1.125rem;
+  --text-label-sm: 0.75rem;
+  --leading-label-sm: 1rem;
+  --text-price: clamp(1.25rem, 2vw, 1.5rem);
+  --leading-price: 1.2;
+
+  /* Combined top strip + sticky header (~laptop first paint) */
+  --header-offset: 6.5rem;
+
+  /* Spacing (Stitch) */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --gutter-sm: 1rem;
+  --gutter: 1.5rem;
+  --margin-sm: 1.25rem;
+  --margin: 3rem;
+
+  /* Radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1rem;
+  --radius-full: 9999px;
+
+  /* Shadows (Stitch-restrained) */
+  --shadow-soft: 0 1px 8px rgba(0, 0, 0, 0.04);
+  --shadow-card: 0 4px 20px -2px rgba(23, 23, 23, 0.03);
+  --shadow-md: 0 4px 12px rgba(23, 23, 23, 0.08);
+  --shadow-ai: 0 2px 12px rgba(86, 52, 217, 0.25);
+
+  /* Layout */
+  --container-max: 1440px;
+
+  /* Breakpoints (reference; Tailwind uses theme) */
+  --bp-mobile: 390px;
+  --bp-tablet: 768px;
+  --bp-laptop: 1280px;
+  --bp-desktop: 1440px;
+
+  /* Focus */
+  --focus-ring: 0 0 0 2px var(--color-warm-ivory), 0 0 0 4px var(--color-ai-violet);
+}

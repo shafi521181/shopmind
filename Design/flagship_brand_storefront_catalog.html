@@ -1,0 +1,1543 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="web_standard" name="shell-type" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <style>
+    @layer base {
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        overscroll-behavior: none;
+      }
+
+      main>:first-child {
+        margin-top: 0 !important;
+      }
+
+      main>:last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script
+    id="tailwind-config">tailwind.config = { "darkMode": "class", "theme": { "extend": { "colors": { "background": "#faf9f6", "surface-variant": "#e3e2e0", "surface-container-high": "#e9e8e5", "on-tertiary-fixed-variant": "#474746", "tertiary-fixed-dim": "#c8c6c5", "surface-container-lowest": "#ffffff", "surface-dim": "#dbdad7", "on-background": "#1a1c1a", "outline-variant": "#c9c4d8", "on-error-container": "#93000a", "on-secondary-fixed": "#341100", "primary": "#3e05c3", "secondary": "#9d4300", "on-surface": "#1a1c1a", "secondary-fixed-dim": "#ffb690", "on-primary": "#ffffff", "outline": "#797587", "on-surface-variant": "#484555", "surface-bright": "#faf9f6", "secondary-container": "#fd761a", "inverse-primary": "#c9bfff", "on-secondary-container": "#5c2400", "on-primary-fixed-variant": "#451ac9", "tertiary-container": "#575656", "on-error": "#ffffff", "error": "#ba1a1a", "primary-fixed": "#e5deff", "on-primary-container": "#cfc6ff", "primary-container": "#5634d9", "surface-tint": "#5e3ee1", "on-primary-fixed": "#1b0063", "tertiary": "#3f3f3f", "surface-container-low": "#f4f3f1", "surface-container-highest": "#e3e2e0", "on-secondary": "#ffffff", "on-secondary-fixed-variant": "#783200", "error-container": "#ffdad6", "tertiary-fixed": "#e5e2e1", "secondary-fixed": "#ffdbca", "primary-fixed-dim": "#c9bfff", "on-tertiary": "#ffffff", "inverse-surface": "#2f312f", "surface": "#faf9f6", "inverse-on-surface": "#f2f1ee", "surface-container": "#efeeeb", "on-tertiary-fixed": "#1c1b1b", "on-tertiary-container": "#cecbcb" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin-sm": "1.25rem", "space-xl": "2.5rem", "gutter": "1.5rem", "space-md": "1rem", "gutter-sm": "1rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "margin": "3rem", "space-sm": "0.5rem" }, "fontFamily": { "headline-xl": ["Playfair Display"], "headline-lg": ["Playfair Display"], "headline-md": ["Playfair Display"], "headline-2xl-mobile": ["Playfair Display"], "label-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Playfair Display"], "headline-xl-mobile": ["Playfair Display"], "price-display": ["Plus Jakarta Sans"], "headline-2xl": ["Playfair Display"], "label-sm": ["Plus Jakarta Sans"], "headline-sm": ["Playfair Display"], "body-xl": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"] }, "fontSize": { "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "500" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }], "headline-2xl-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "price-display": ["20px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-2xl": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600" }], "body-xl": ["18px", { "lineHeight": "28px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }] } } } }</script>
+</head>
+
+<body class="bg-surface font-body-md text-on-surface antialiased">
+  <header class="fixed top-0 left-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+    <div class="w-full bg-surface-container-high py-space-xs px-margin border-b border-surface-variant/40">
+      <div
+        class="max-w-[1440px] mx-auto flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+        <div class="flex items-center gap-space-md"><span class="flex items-center gap-space-xs"><span
+              class="material-symbols-outlined text-[14px] text-primary-container">verified</span>Complimentary delivery
+            across Bangladesh above ৳3,500</span><span class="text-outline-variant">•</span><span>Curated
+            Luxury</span><span class="text-outline-variant">•</span><span class="flex items-center gap-space-xs"><span
+              class="material-symbols-outlined text-[14px] text-primary-container">bolt</span>Smart Delivery
+            Guarantee</span></div>
+        <div class="flex items-center gap-space-md"><span class="font-medium text-on-surface">BDT (৳)</span><span
+            class="text-outline-variant">|</span>
+          <div class="flex items-center gap-space-xs cursor-pointer hover:text-on-surface"><span
+              class="font-medium">English</span><span class="text-on-surface-variant/70">/</span><span>বাংলা</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="h-20 max-w-[1440px] mx-auto px-margin flex items-center justify-between gap-gutter">
+      <div class="flex items-center gap-gutter"><a class="flex items-center gap-space-xs group" data-path="shop"
+          href="#"><span class="material-symbols-outlined text-primary-container text-[26px]">auto_awesome</span><span
+            class="font-headline-md text-headline-md tracking-tight text-on-surface font-semibold">ShopMind<span
+              class="font-body-md text-label-sm ml-space-xs uppercase tracking-widest text-primary-container font-semibold">AI</span></span></a>
+        <nav class="hidden xl:flex items-center gap-space-lg"
+          data-active-classes="text-on-surface font-semibold after:content-[''] after:absolute after:-bottom-2 after:left-0 after:right-0 after:h-[2px] after:bg-primary-container">
+          <a class="relative text-on-surface-variant hover:text-on-surface transition-colors font-label-lg text-label-lg py-space-xs"
+            data-path="shop" href="#">Shop</a><a
+            class="relative text-on-surface-variant hover:text-on-surface transition-colors font-label-lg text-label-lg py-space-xs"
+            data-path="categories" href="#">Categories</a><a
+            class="relative text-on-surface-variant hover:text-on-surface transition-colors font-label-lg text-label-lg py-space-xs"
+            data-path="new-arrivals" href="#">New Arrivals</a><a
+            class="relative text-on-surface-variant hover:text-on-surface transition-colors font-label-lg text-label-lg py-space-xs"
+            data-path="best-sellers" href="#">Best Sellers</a><a
+            class="relative text-on-surface-variant hover:text-on-surface transition-colors font-label-lg text-label-lg py-space-xs"
+            data-path="deals" href="#">Deals</a><a aria-current="page"
+            class="relative transition-colors py-space-xs text-on-surface font-semibold after:content-[''] after:absolute after:-bottom-2 after:left-0 after:right-0 after:h-[2px] after:bg-primary-container"
+            data-path="brands" href="#">Brands</a></nav>
+      </div>
+      <div class="flex-1 max-w-md mx-gutter">
+        <div
+          class="relative flex items-center bg-surface-container-lowest rounded-full border border-surface-variant/80 hover:border-primary-container/40 focus-within:border-primary-container px-space-md py-space-xs shadow-[0_2px_12px_-2px_rgba(23,23,23,0.04)] transition-all">
+          <span
+            class="material-symbols-outlined text-primary-container text-[18px] mr-space-sm">arrow_back_ios_new</span><input
+            class="w-full bg-transparent text-on-surface placeholder:text-on-surface-variant/60 font-body-md text-body-md focus:outline-none"
+            placeholder="Ask Lumière AI for silk attires, fine scents, acoustic craft..." type="text" /><button
+            aria-label="Visual search"
+            class="ml-space-xs p-1 text-on-surface-variant hover:text-primary-container rounded-full hover:bg-surface-container transition-colors"><span
+              class="material-symbols-outlined text-[18px]">photo_camera</span></button></div>
+      </div>
+      <div class="flex items-center gap-space-md"><a
+          class="p-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded-full transition-colors relative"
+          data-path="wishlist" href="#"><span class="material-symbols-outlined text-[22px]">favorite</span></a><a
+          class="p-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded-full transition-colors relative"
+          data-path="cart" href="#"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span
+            class="absolute top-1 right-1 w-4 h-4 bg-primary-container text-on-primary font-label-sm text-[10px] rounded-full flex items-center justify-center font-bold">3</span></a><a
+          class="p-1 pl-space-xs rounded-full hover:bg-surface-container flex items-center gap-space-xs transition-colors"
+          data-path="account" href="#">
+          <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span
+              class="material-symbols-outlined text-on-primary text-[18px]">person</span></div>
+        </a></div>
+    </div>
+  </header>
+  <main class="w-full pt-28 bg-surface min-h-[calc(100vh-28rem)]">
+    <div class="flex flex-col w-full">
+      <!-- 1. Breadcrumb & Brand Identity Strip -->
+      <section class="w-full bg-surface-container-low py-space-md">
+        <div class="max-w-[1440px] mx-auto px-margin">
+          <!-- Breadcrumb -->
+          <nav class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant mb-space-md">
+            <a class="hover:text-primary-container transition-colors" href="#">Home</a>
+            <span class="text-outline-variant">/</span>
+            <a class="hover:text-primary-container transition-colors" href="#">Brands</a>
+            <span class="text-outline-variant">/</span>
+            <span class="text-on-surface font-semibold">Sony</span>
+          </nav>
+          <!-- Brand Identity Ribbon -->
+          <div
+            class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-lg bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+            <div class="flex flex-col sm:flex-row items-start sm:items-center gap-space-lg">
+              <!-- Minimalist Sony Atelier Emblem -->
+              <div class="w-24 h-14 bg-on-surface flex items-center justify-center rounded-lg shadow-sm">
+                <span
+                  class="font-headline-md text-headline-md tracking-[0.25em] text-surface font-bold pl-1">SONY</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center flex-wrap gap-space-xs">
+                  <span class="font-headline-sm text-headline-sm text-on-surface">Sony Atelier Flagship</span>
+                  <span
+                    class="inline-flex items-center gap-1 bg-surface-container text-primary-container font-label-sm text-label-sm px-space-sm py-0.5 rounded-full font-semibold">
+                    <span class="material-symbols-outlined text-[13px]"
+                      style="font-variation-settings: 'FILL' 1;">verified</span>
+                    Official Flagship Partner
+                  </span>
+                </div>
+                <p class="font-body-md text-body-md text-on-surface-variant">Acoustic Engineering &amp; Precision
+                  Electronics • Tokyo, Japan · Founded 1946</p>
+              </div>
+            </div>
+            <!-- Badges & Jump Links -->
+            <div class="flex flex-wrap items-center gap-space-md">
+              <div
+                class="flex items-center gap-space-sm bg-surface-container-high px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface">
+                <span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+                <span>29 Verified Pieces in Dhaka</span>
+              </div>
+              <div class="flex items-center gap-space-xs text-primary-container font-label-md text-label-md">
+                <span class="material-symbols-outlined text-[16px]">shield</span>
+                <span>Official BD Warranty</span>
+              </div>
+              <div class="flex items-center gap-space-sm pl-space-sm border-l-0">
+                <a class="font-label-md text-label-md font-semibold text-on-surface hover:text-primary-container transition-colors"
+                  href="#brand-catalog">Explore Catalog ↓</a>
+                <span class="text-outline-variant">•</span>
+                <a class="font-label-md text-label-md font-semibold text-on-surface hover:text-primary-container transition-colors"
+                  href="#brand-story">Brand Story</a>
+                <span class="text-outline-variant">•</span>
+                <a class="font-label-md text-label-md font-semibold text-primary-container flex items-center gap-1 hover:text-primary transition-colors"
+                  href="#ai-advisor">
+                  <span class="material-symbols-outlined text-[14px]">arrow_back_ios_new</span> AI Advisor
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 2. Brand Cinematic Hero Section -->
+      <section class="w-full relative overflow-hidden bg-surface py-space-xl">
+        <div class="max-w-[1440px] mx-auto px-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+            <!-- Text Pillar -->
+            <div class="lg:col-span-6 flex flex-col items-start gap-space-lg z-10">
+              <div
+                class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm uppercase tracking-wider font-semibold">
+                <span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+                Bengali Atelier Exclusive Launch
+              </div>
+              <h1 class="font-headline-2xl text-headline-2xl text-on-surface tracking-tight">
+                Sound That Moves <br class="hidden sm:block" />With You.
+              </h1>
+              <p class="font-body-xl text-body-xl text-on-surface-variant max-w-xl">
+                Experience the pinnacle of Japanese acoustic architecture, industrial design, and intelligent
+                noise-cancelling technology curated for discerning ears.
+              </p>
+              <!-- Specifications Micro Bar -->
+              <div
+                class="grid grid-cols-3 gap-space-md w-full max-w-lg py-space-sm bg-surface-container-low rounded-xl px-space-md shadow-sm">
+                <div>
+                  <p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Noise Cancellation</p>
+                  <p class="font-headline-sm text-headline-sm text-on-surface mt-0.5">Dual V1 / QN1</p>
+                </div>
+                <div>
+                  <p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Hi-Res Audio</p>
+                  <p class="font-headline-sm text-headline-sm text-on-surface mt-0.5">LDAC Lossless</p>
+                </div>
+                <div>
+                  <p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Dhaka Delivery</p>
+                  <p class="font-headline-sm text-headline-sm text-primary-container mt-0.5">3-Hour VIP</p>
+                </div>
+              </div>
+              <!-- Dual CTAs -->
+              <div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+                <a class="inline-flex items-center gap-space-sm bg-on-surface hover:bg-tertiary text-on-primary px-space-xl py-3.5 rounded-full font-label-lg text-label-lg font-semibold shadow-md transition-all duration-200"
+                  href="#brand-catalog">
+                  <span>Explore Sony Catalog (29 Pieces)</span>
+                  <span class="material-symbols-outlined text-[18px]">arrow_downward</span>
+                </a>
+                <button
+                  class="inline-flex items-center gap-space-sm bg-surface-container-lowest hover:bg-surface-container text-on-surface px-space-lg py-3.5 rounded-full font-label-lg text-label-lg font-semibold shadow-sm transition-all duration-200">
+                  <span class="material-symbols-outlined text-primary-container text-[18px]">verified</span>
+                  <span>Audition at Gulshan Concierge</span>
+                  <span
+                    class="bg-secondary text-on-secondary text-[10px] font-label-sm px-1.5 py-0.5 rounded-full uppercase tracking-wider font-bold">VIP</span>
+                </button>
+              </div>
+            </div>
+            <!-- Visual Pillar: High-End Lifestyle Showcase -->
+            <div class="lg:col-span-6 relative">
+              <div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden shadow-xl bg-surface-container-high">
+                <div class="w-full h-full bg-cover bg-center"
+                  data-alt="Cinematic macro editorial photograph of Sony WH-1000XM5 studio headphones in silver platinum resting gracefully on a dark polished walnut artisan desk. Soft volumetric studio spotlight highlights the micro-texture of the plush leatherette ear cushions and the minimalist matte headband. A warm brass tea cup and subtle warm ambient studio glow frame the background with high-end luxury editorial elegance."
+                  style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCdstnua6vCyMDL-l38ktCo0ab4uLFrWXkooBCxSfGfn2j7dgHiyLMNA4Ce73_qlMoBTQq0iKUajU2-6d_8Wp3l57l3Z3b6rUJ_ZNQX3_LOt06yZEgVNp8j497YElEsXxknZNg5IK4GmAbb4b4QzsArZC9-Mi4nA-32OAizBQ1cvTlUICfDWw5_AaCj5Pi2aJO8A8nk85zTR8TpzDEBgK-Z-pB5dyVJYCIy2zLhLVU')">
+                </div>
+                <!-- Floating VIP Specification Tag -->
+                <div
+                  class="absolute bottom-6 left-6 bg-surface-container-lowest/95 backdrop-blur-md p-space-md rounded-xl shadow-lg max-w-xs flex items-center gap-space-md">
+                  <div
+                    class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]">graphic_eq</span>
+                  </div>
+                  <div class="flex flex-col">
+                    <span
+                      class="font-label-sm text-label-sm uppercase tracking-wider text-primary-container font-semibold">Flagship
+                      Reference</span>
+                    <span class="font-headline-sm text-headline-sm text-on-surface font-semibold">WH-1000XM5</span>
+                    <span class="font-body-md text-label-md text-on-surface-variant">BDT 39,900 • Gulshan Ready</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 3. Brand Storytelling & Innovation Pillar -->
+      <section class="w-full bg-surface-container-lowest py-space-xl" id="brand-story">
+        <div class="max-w-[1440px] mx-auto px-margin">
+          <div class="flex flex-col gap-space-xs mb-space-lg">
+            <span class="font-label-sm text-label-sm text-primary-container uppercase tracking-widest font-bold">The
+              Story &amp; Craft</span>
+            <h2 class="font-headline-xl text-headline-xl text-on-surface">Engineered Silence. Pure Sensory Depth.</h2>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+            <!-- Macro Photography Left -->
+            <div class="lg:col-span-5 relative">
+              <div class="w-full aspect-[4/5] rounded-2xl overflow-hidden shadow-lg bg-surface-container">
+                <div class="w-full h-full bg-cover bg-center"
+                  data-alt="Macro cutaway photograph of high-fidelity precision audio engineering displaying carbon fiber composite driver dome, micro-acoustic chambers, and eight gold-accented directional beamforming microphones in an atelier workshop setting. Soft rim lighting with ambient violet reflections highlighting industrial craft and aerospace-grade tolerances."
+                  style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCBkDatw1EiLadvWXYLTyZtc8OBmmak2teUJjUkGKg-1Lyc7-tDbgeSIMDG0cv1eQ6PwyC3Uo1YRR6Nt7V0ZEW5K8tEEh5crKzlnb2Ztt3Gd18FL1PuS7HK_R1N341QwvtTyekHnvqpOzjVtqw0unV-YbrsOOQHw6IhSEVNP_el_A0akYXSuHCRl_R5iIdZYO4EjY-7ip8NJavAFwM5rzdp1IeFFMbHaNxShvyDeiA')">
+                </div>
+              </div>
+              <!-- Floating Inset Metric -->
+              <div
+                class="absolute -bottom-6 -right-6 bg-surface-container-high text-on-surface p-space-md rounded-xl shadow-md hidden sm:flex flex-col max-w-[200px]">
+                <span class="font-headline-lg text-headline-lg font-bold text-primary-container">8 Mics</span>
+                <span class="font-body-md text-body-md text-on-surface-variant">Precision beamforming noise-cancellation
+                  sensors</span>
+              </div>
+            </div>
+            <!-- Narrative Editorial Right -->
+            <div class="lg:col-span-7 flex flex-col gap-space-md lg:pl-space-lg">
+              <p class="font-body-xl text-body-xl text-on-surface leading-relaxed">
+                In the heart of Tokyo’s Shinagawa design laboratories, Sony acoustic artisans set out to master silence
+                itself. By marrying the proprietary <strong class="text-primary-container font-semibold">Integrated
+                  Processor V1</strong> with the dedicated <strong class="text-primary-container font-semibold">HD Noise
+                  Cancelling Processor QN1</strong>, Sony unlocks an unprecedented benchmark of atmospheric insulation.
+              </p>
+              <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                For Dhaka’s tastemakers, this transforms every commute along Gulshan Avenue or flight across the
+                diaspora into an intimate sanctuary. Outside, the roar of bustling traffic dissolves; inside, Sony’s
+                custom 30mm carbon-fiber composite driver delivers pristine vocal clarity and natural, resonant lows
+                without artificial exaggeration.
+              </p>
+              <!-- Technical Pillars Bento -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md mt-space-sm pt-space-md">
+                <div class="p-space-md bg-surface-container rounded-xl flex flex-col gap-1">
+                  <span
+                    class="material-symbols-outlined text-primary-container text-[24px]">network_intelligence_update</span>
+                  <h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-1">Dual V1/QN1</h4>
+                  <p class="font-body-md text-body-md text-on-surface-variant">Real-time processing calculates Dhaka
+                    ambient acoustics across 8 sensors.</p>
+                </div>
+                <div class="p-space-md bg-surface-container rounded-xl flex flex-col gap-1">
+                  <span
+                    class="material-symbols-outlined text-primary-container text-[24px]">battery_charging_full</span>
+                  <h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-1">30H Battery</h4>
+                  <p class="font-body-md text-body-md text-on-surface-variant">Uninterrupted fidelity. A 3-minute quick
+                    burst provides 3 hours of play.</p>
+                </div>
+                <div class="p-space-md bg-surface-container rounded-xl flex flex-col gap-1">
+                  <span class="material-symbols-outlined text-primary-container text-[24px]">spatial_audio_off</span>
+                  <h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-1">LDAC Hi-Res</h4>
+                  <p class="font-body-md text-body-md text-on-surface-variant">Transmits 3x more data than standard
+                    Bluetooth for lossless reproduction.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 4. Brand Collection Navigation (Visual Category Switcher) -->
+      <section class="w-full bg-surface py-space-xl">
+        <div class="max-w-[1440px] mx-auto px-margin">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-space-lg gap-space-sm">
+            <div>
+              <span
+                class="font-label-sm text-label-sm text-primary-container uppercase tracking-widest font-bold">Curated
+                Divisions</span>
+              <h2 class="font-headline-xl text-headline-xl text-on-surface">Explore by Acoustic Architecture</h2>
+            </div>
+            <span class="font-body-md text-body-md text-on-surface-variant">5 Disciplines • 29 Official BD
+              Editions</span>
+          </div>
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-space-md">
+            <!-- Division 1 -->
+            <a class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300"
+              href="#brand-catalog">
+              <div class="relative w-full aspect-square bg-surface-container overflow-hidden">
+                <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Sony over-ear wireless noise cancelling headphones showcased on a sculptured limestone pedestal with warm ambient lighting and soft studio reflections."
+                  style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBfc79ri1l0Y-NqgpvsYtYJRU5zPDSTSBCyWIm_Tsg2lNHID_o0Bc6LcpGHu_llegJUtOK1v1E4JCgPqdYTMRb7lDybetOrL-lPnHtvrFr5aQeYNVC9Jaf7kB4a0FIzM9YCSyAIjMMnJQWU6CEmXxEN5TcU-9b0NJFr-MCNGfvgTZyXv9Jiopqiq9NzOFRFNuSq7GlLykjh85uzcZ5uNIVWke7uBJ1PCheGl8dH0ss')">
+                </div>
+              </div>
+              <div class="p-space-md flex flex-col">
+                <span
+                  class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors">Over-Ear
+                  Headphones</span>
+                <span class="font-label-md text-label-md text-on-surface-variant mt-1">6 models • WH Series</span>
+              </div>
+            </a>
+            <!-- Division 2 -->
+            <a class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300"
+              href="#brand-catalog">
+              <div class="relative w-full aspect-square bg-surface-container overflow-hidden">
+                <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Sony true wireless earbuds in matte charcoal case open showing precision audio ear tips resting on raw textured stone with ivory background."
+                  style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA-OUomL_RwJ3lfKF-JyUw86CH_LBkpVX8PmIYDs9XASiucjKYrgoLVd5a8NLl96CuNbY3Z65ryywXbuyRSETC8eZq1DPG2XT-T2n9Qrp_6M0furyR5CnoISammC7DaEJH9ULrHJQfNz7OgusWYP1ixoerp9EG-MkWC377WL0y7FpCY_4jyXO6y7yqp2-Q2TRlFcVMY2NTqmQT84pSdDc_ZFT2gRmtcyQx7UNNq3xg')">
+                </div>
+              </div>
+              <div class="p-space-md flex flex-col">
+                <span
+                  class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors">True
+                  Wireless Earbuds</span>
+                <span class="font-label-md text-label-md text-on-surface-variant mt-1">5 models • WF Series</span>
+              </div>
+            </a>
+            <!-- Division 3 -->
+            <a class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300"
+              href="#brand-catalog">
+              <div class="relative w-full aspect-square bg-surface-container overflow-hidden">
+                <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Sony signature gold-plated Walkman audiophile player with balanced audio cable connectors displayed on black brushed aluminum."
+                  style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC1eR3zo4ZmX4fSifGoyL4fk4nu3iLqYqEYCMIiHHf0X5AmuYX1wpm35FHAEsDpqjy_SsgZuHR8kqLoYXurem0ucwaM-LfQeUWe3LhZ4pPm79J7YlHccXEqpxM493_LiwgyZntHUGB64w_toPWNIDuu3HGnFOCJW0nVPogZYpO8KaRB2Z2v3ogk0MhgRAF83EVLiT0ZUohlkioUvgdtTP70Q9zGr90j6uyp1iXY99E')">
+                </div>
+              </div>
+              <div class="p-space-md flex flex-col">
+                <span
+                  class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors">Audiophile
+                  &amp; Walkmans</span>
+                <span class="font-label-md text-label-md text-on-surface-variant mt-1">4 models • Signature</span>
+              </div>
+            </a>
+            <!-- Division 4 -->
+            <a class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300"
+              href="#brand-catalog">
+              <div class="relative w-full aspect-square bg-surface-container overflow-hidden">
+                <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Sony premium home ambient wireless speaker with bronze accents and 360 reality audio grille in an architect-designed modern living room."
+                  style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDbSnE3PV0D7QlEwu9un4t2TlI2HlnjDPqP1iLPaSZU0nbH2xX4MItmEPAIYS3eqY1P4itFO-Jg0hG0EkoDj6SDk4XN1iPkqzALjH5Zw_gmk5LOBbNXlQ3FYdUintoCEcZ3v-12gnB-IwMj6wJh1MK_3okzS2cvJ-v9w_K6fy87xOs9XXRmjoGsxa1m6TdImiOIucZ_wz0tgEX5Z_w-ED3lSrBE-u-1YhlwNpaZnlA')">
+                </div>
+              </div>
+              <div class="p-space-md flex flex-col">
+                <span
+                  class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors">Wireless
+                  Speakers</span>
+                <span class="font-label-md text-label-md text-on-surface-variant mt-1">6 models • 360 Audio</span>
+              </div>
+            </a>
+            <!-- Division 5 -->
+            <a class="group flex flex-col bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300"
+              href="#brand-catalog">
+              <div class="relative w-full aspect-square bg-surface-container overflow-hidden">
+                <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Braided balanced silver-coated oxygen-free copper audio cables and precision Sony leather carrying cases resting on an architectural drafting table."
+                  style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAW0CO7-s8NZ-dEvB-0TuU4u0sQmx1a3sql2tgdmbvOQN_tcYUV2R2c1oKeqLYIxnl8aoicYA4lWzpLAc6VDFTtjg1PKIdX6wxcNxqkPA8Z1mgziuxpJqdgnkO8mHd3D-h3hLJbIkzlvaUVnoqvfJs6Wu1O5rhxC1XZTk39TqjprlJKc8-I-MDfKhG4HmvxIjUL0zhTh12wqna0XGHvG2xcPDzEVFnO4A67jc2-hUs')">
+                </div>
+              </div>
+              <div class="p-space-md flex flex-col">
+                <span
+                  class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors">Cables
+                  &amp; VIP Accs</span>
+                <span class="font-label-md text-label-md text-on-surface-variant mt-1">8 models • Atelier Spares</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- 5. "The Favorites" — Sony Best Sellers Grid -->
+      <section class="w-full bg-surface-container-low py-space-xl">
+        <div class="max-w-[1440px] mx-auto px-margin">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-space-lg gap-space-sm">
+            <div>
+              <span
+                class="font-label-sm text-label-sm text-primary-container uppercase tracking-widest font-bold">Atelier
+                Best Sellers</span>
+              <h2 class="font-headline-xl text-headline-xl text-on-surface">Acclaimed by Dhaka Audiophiles</h2>
+            </div>
+            <a class="font-label-lg text-label-lg font-semibold text-primary-container hover:text-primary flex items-center gap-1"
+              href="#brand-catalog">
+              <span>View All Best Sellers</span>
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+            </a>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+            <!-- Best Seller 1: WH-1000XM5 -->
+            <div
+              class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between group">
+              <div class="p-space-md flex flex-col">
+                <!-- Badges -->
+                <div class="flex items-center justify-between gap-space-xs mb-space-sm">
+                  <span
+                    class="bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm px-space-sm py-0.5 rounded-full font-semibold flex items-center gap-1">
+                    <span class="material-symbols-outlined text-[12px]">auto_awesome</span> Commute Champ
+                  </span>
+                  <span
+                    class="text-secondary font-label-sm text-label-sm font-bold bg-secondary-fixed/50 px-2 py-0.5 rounded-full">Save
+                    6%</span>
+                </div>
+                <!-- Product Image -->
+                <div class="relative w-full aspect-square bg-surface-container rounded-xl overflow-hidden mb-space-md">
+                  <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-300"
+                    data-alt="Sony WH-1000XM5 wireless noise cancelling headphones in silver platinum shown from front three-quarters angle on warm studio light background."
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAxeQtOFPfPn6GwOKJTzPze1SVsq_aX0M2Qv_1gpPtD4XtKFn7ZQUIQesJFVzSW0Mfq2RlCIO46NEC_vah4yNh4VwoDOEqBlooSkApgsooS7s8_2i69BnRmkWuC55U5-3znWIcWmnknjoPnw9N7s1u4yk7bncd7PSUrd5UuZM831DNGyZLjcJGwWW7uz56KAscLxWXCAh20L0g1TD61h9OcjJJ68qAbOmfmzgIJAwQ')">
+                  </div>
+                  <button aria-label="Add to wishlist"
+                    class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm flex items-center justify-center text-on-surface hover:text-error transition-colors">
+                    <span class="material-symbols-outlined text-[18px]">favorite</span>
+                  </button>
+                </div>
+                <!-- Details -->
+                <div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm mb-1">
+                  <span class="material-symbols-outlined text-secondary text-[14px]"
+                    style="font-variation-settings: 'FILL' 1;">star</span>
+                  <span class="font-bold text-on-surface">4.9</span>
+                  <span>(142 reviews) • 2-Yr BD Warranty</span>
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors line-clamp-1">
+                  Sony WH-1000XM5 Studio Wireless</h3>
+                <p class="font-body-md text-label-md text-on-surface-variant mt-0.5">Silver Platinum • 30H Battery •
+                  Dual V1/QN1</p>
+                <!-- Price -->
+                <div class="flex items-baseline gap-space-xs mt-space-md">
+                  <span class="font-price-display text-price-display text-on-surface font-bold">৳39,900</span>
+                  <span class="font-label-md text-label-md text-on-surface-variant line-through">৳42,500</span>
+                </div>
+                <span class="font-label-sm text-label-sm text-primary-container font-semibold mt-1">Gulshan VIP 3H
+                  Express In Stock</span>
+              </div>
+              <!-- CTAs -->
+              <div class="p-space-md pt-0 grid grid-cols-5 gap-space-xs mt-space-sm">
+                <button
+                  class="col-span-4 bg-on-surface hover:bg-tertiary text-on-primary py-2.5 rounded-full font-label-md text-label-md font-semibold flex items-center justify-center gap-space-xs transition-colors">
+                  <span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                  <span>Add to Bag</span>
+                </button>
+                <button aria-label="Compare WH-1000XM5"
+                  class="col-span-1 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-full flex items-center justify-center transition-colors">
+                  <span class="material-symbols-outlined text-[18px]">compare_arrows</span>
+                </button>
+              </div>
+            </div>
+            <!-- Best Seller 2: WF-1000XM5 -->
+            <div
+              class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between group">
+              <div class="p-space-md flex flex-col">
+                <!-- Badges -->
+                <div class="flex items-center justify-between gap-space-xs mb-space-sm">
+                  <span
+                    class="bg-surface-container text-on-surface font-label-sm text-label-sm px-space-sm py-0.5 rounded-full font-semibold">
+                    Dynamic Driver X
+                  </span>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">In Stock</span>
+                </div>
+                <!-- Product Image -->
+                <div class="relative w-full aspect-square bg-surface-container rounded-xl overflow-hidden mb-space-md">
+                  <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-300"
+                    data-alt="Sony WF-1000XM5 flagship true wireless noise-cancelling earbuds in deep black with gold microphone accents shown alongside charging case on warm ivory surface."
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBAMdt3EP8ZJEhO_PIBxhVHiUxS1zCtc9eQSgJAGJAlNv9fq_zExrcWJHKieLyynMUDK5OZPkF6py_4J8-CFxFip0l_5r44EfNqijZ_7kLKyiXs9Wlzs5YPXHJWBPnK1Ft0SLLfTs7URmh-vEXWkc6ogsbklhdZOsMaFRFRvYomnr5nfymbv4SAt7WgLWsj2KIGmqvQXgcpouyovcTgdCc6X3kvE1OlnF3rtHl8ZRs')">
+                  </div>
+                  <button aria-label="Add to wishlist"
+                    class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm flex items-center justify-center text-on-surface hover:text-error transition-colors">
+                    <span class="material-symbols-outlined text-[18px]">favorite</span>
+                  </button>
+                </div>
+                <!-- Details -->
+                <div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm mb-1">
+                  <span class="material-symbols-outlined text-secondary text-[14px]"
+                    style="font-variation-settings: 'FILL' 1;">star</span>
+                  <span class="font-bold text-on-surface">4.8</span>
+                  <span>(96 reviews) • Dual Processor V2</span>
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors line-clamp-1">
+                  Sony WF-1000XM5 Earbuds</h3>
+                <p class="font-body-md text-label-md text-on-surface-variant mt-0.5">Deep Black • 24H Battery • IPX4
+                  Water</p>
+                <!-- Price -->
+                <div class="flex items-baseline gap-space-xs mt-space-md">
+                  <span class="font-price-display text-price-display text-on-surface font-bold">৳28,500</span>
+                </div>
+                <span class="font-label-sm text-label-sm text-primary-container font-semibold mt-1">Official 2-Year BD
+                  Warranty</span>
+              </div>
+              <!-- CTAs -->
+              <div class="p-space-md pt-0 grid grid-cols-5 gap-space-xs mt-space-sm">
+                <button
+                  class="col-span-4 bg-on-surface hover:bg-tertiary text-on-primary py-2.5 rounded-full font-label-md text-label-md font-semibold flex items-center justify-center gap-space-xs transition-colors">
+                  <span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                  <span>Add to Bag</span>
+                </button>
+                <button aria-label="Compare WF-1000XM5"
+                  class="col-span-1 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-full flex items-center justify-center transition-colors">
+                  <span class="material-symbols-outlined text-[18px]">compare_arrows</span>
+                </button>
+              </div>
+            </div>
+            <!-- Best Seller 3: NW-A306 -->
+            <div
+              class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between group">
+              <div class="p-space-md flex flex-col">
+                <!-- Badges -->
+                <div class="flex items-center justify-between gap-space-xs mb-space-sm">
+                  <span
+                    class="bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm px-space-sm py-0.5 rounded-full font-semibold">
+                    Audiophile Choice
+                  </span>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">Rare Allocation</span>
+                </div>
+                <!-- Product Image -->
+                <div class="relative w-full aspect-square bg-surface-container rounded-xl overflow-hidden mb-space-md">
+                  <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-300"
+                    data-alt="Sony NW-A306 Walkman high-resolution audio player in textured matte black chassis with golden headphone jack and vibrant color display showing studio high-res waveform."
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD-hxfnTigL9F_UoKMwUO43vnqajfaXUqVf8aVZDLRVdjwmqh5jVrTlEvP_dAaJoeVeeCa9A-q9XckNsF9L0go_lxxaIzUCT2IX8gmBpQOSJpf9IxfK2EtDzgfD_dv7bVA8txZLFd9IN-xYSX52Ldvz_bvog7SaFexLX5YmP2EItZ_IxkPGa3Ur0arm32I7hzUYF6nNhcB9YYIbeT9KW3tXPYY_e1QSLe2HzqeWREI')">
+                  </div>
+                  <button aria-label="Add to wishlist"
+                    class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm flex items-center justify-center text-on-surface hover:text-error transition-colors">
+                    <span class="material-symbols-outlined text-[18px]">favorite</span>
+                  </button>
+                </div>
+                <!-- Details -->
+                <div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm mb-1">
+                  <span class="material-symbols-outlined text-secondary text-[14px]"
+                    style="font-variation-settings: 'FILL' 1;">star</span>
+                  <span class="font-bold text-on-surface">4.9</span>
+                  <span>(48 reviews) • S-Master HX Amp</span>
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors line-clamp-1">
+                  Sony Walkman NW-A306 Hi-Res</h3>
+                <p class="font-body-md text-label-md text-on-surface-variant mt-0.5">32GB MicroSD • DSD Native • Android
+                  12</p>
+                <!-- Price -->
+                <div class="flex items-baseline gap-space-xs mt-space-md">
+                  <span class="font-price-display text-price-display text-on-surface font-bold">৳34,000</span>
+                </div>
+                <span class="font-label-sm text-label-sm text-primary-container font-semibold mt-1">Gulshan VIP
+                  Concierge Ready</span>
+              </div>
+              <!-- CTAs -->
+              <div class="p-space-md pt-0 grid grid-cols-5 gap-space-xs mt-space-sm">
+                <button
+                  class="col-span-4 bg-on-surface hover:bg-tertiary text-on-primary py-2.5 rounded-full font-label-md text-label-md font-semibold flex items-center justify-center gap-space-xs transition-colors">
+                  <span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                  <span>Add to Bag</span>
+                </button>
+                <button aria-label="Compare NW-A306"
+                  class="col-span-1 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-full flex items-center justify-center transition-colors">
+                  <span class="material-symbols-outlined text-[18px]">compare_arrows</span>
+                </button>
+              </div>
+            </div>
+            <!-- Best Seller 4: WH-1000XM4 -->
+            <div
+              class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between group">
+              <div class="p-space-md flex flex-col">
+                <!-- Badges -->
+                <div class="flex items-center justify-between gap-space-xs mb-space-sm">
+                  <span
+                    class="bg-surface-container-high text-on-surface font-label-sm text-label-sm px-space-sm py-0.5 rounded-full font-semibold">
+                    Value Legend
+                  </span>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">Foldable Swivel</span>
+                </div>
+                <!-- Product Image -->
+                <div class="relative w-full aspect-square bg-surface-container rounded-xl overflow-hidden mb-space-md">
+                  <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-300"
+                    data-alt="Sony WH-1000XM4 wireless noise cancelling headphones in Midnight Blue folded neatly alongside its compact travel case on warm architectural background."
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBh8erjSRgLze4kCuFt4X9fpxCr_xm63ocJzrneLHNlFNAhKciIM4fuficGQYB2EtHeSOWvt-O_elRqizzMakhQUN5R9-P6gkIVvsGZ1v7sKDCRBwT3TokImY90UYx3O9c5t5YY3OwPFv3JzdEZ_pWVDYoyqhI7IkG2vukDLjbqrxw9tMyoWOzdVFQncxXtlV-2nw8jWbf7BNoYJdIsSoExg9DQTbeYA6viua6bPng')">
+                  </div>
+                  <button aria-label="Add to wishlist"
+                    class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm flex items-center justify-center text-on-surface hover:text-error transition-colors">
+                    <span class="material-symbols-outlined text-[18px]">favorite</span>
+                  </button>
+                </div>
+                <!-- Details -->
+                <div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm mb-1">
+                  <span class="material-symbols-outlined text-secondary text-[14px]"
+                    style="font-variation-settings: 'FILL' 1;">star</span>
+                  <span class="font-bold text-on-surface">4.8</span>
+                  <span>(210 reviews) • Classic Foldable</span>
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors line-clamp-1">
+                  Sony WH-1000XM4 Icon</h3>
+                <p class="font-body-md text-label-md text-on-surface-variant mt-0.5">Midnight Blue • 30H Battery •
+                  Speak-to-Chat</p>
+                <!-- Price -->
+                <div class="flex items-baseline gap-space-xs mt-space-md">
+                  <span class="font-price-display text-price-display text-on-surface font-bold">৳31,500</span>
+                  <span class="font-label-md text-label-md text-on-surface-variant line-through">৳35,000</span>
+                </div>
+                <span class="font-label-sm text-label-sm text-primary-container font-semibold mt-1">Official BD Stock
+                  Guaranteed</span>
+              </div>
+              <!-- CTAs -->
+              <div class="p-space-md pt-0 grid grid-cols-5 gap-space-xs mt-space-sm">
+                <button
+                  class="col-span-4 bg-on-surface hover:bg-tertiary text-on-primary py-2.5 rounded-full font-label-md text-label-md font-semibold flex items-center justify-center gap-space-xs transition-colors">
+                  <span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                  <span>Add to Bag</span>
+                </button>
+                <button aria-label="Compare WH-1000XM4"
+                  class="col-span-1 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-full flex items-center justify-center transition-colors">
+                  <span class="material-symbols-outlined text-[18px]">compare_arrows</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 6. Comprehensive Brand Product Catalog (Full PLP Section) -->
+      <section class="w-full bg-surface py-space-xl" id="brand-catalog">
+        <div class="max-w-[1440px] mx-auto px-margin">
+          <!-- Section Header -->
+          <div class="flex flex-col gap-space-xs mb-space-md">
+            <span
+              class="font-label-sm text-label-sm text-primary-container uppercase tracking-widest font-bold">Flagship
+              Atelier Portfolio</span>
+            <h2 class="font-headline-xl text-headline-xl text-on-surface">Explore All Sony Products (29 Curated Items)
+            </h2>
+          </div>
+          <!-- Interactive Catalog Toolbar -->
+          <div
+            class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm mb-space-lg flex flex-col lg:flex-row items-center justify-between gap-space-md">
+            <!-- Search within Sony -->
+            <div
+              class="w-full lg:w-96 relative flex items-center bg-surface-container-low rounded-full px-space-md py-space-xs">
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant mr-space-xs">search</span>
+              <input
+                class="w-full bg-transparent text-on-surface placeholder:text-on-surface-variant font-body-md text-body-md focus:outline-none"
+                placeholder="Search Sony models (e.g. XM5, Walkman, LinkBuds)..." type="text" />
+            </div>
+            <!-- Filter Controls & View Toggles -->
+            <div class="flex flex-wrap items-center gap-space-md w-full lg:w-auto justify-between lg:justify-end">
+              <div class="flex items-center gap-space-xs">
+                <span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Sort
+                  by:</span>
+                <select aria-label="Sort Sony Products"
+                  class="bg-surface-container-low text-on-surface font-label-md text-label-md rounded-full px-space-md py-2 border-0 focus:outline-none cursor-pointer">
+                  <option>Popularity in Bangladesh</option>
+                  <option>Price: Low to High</option>
+                  <option>Price: High to Low</option>
+                  <option>Newest Atelier Releases</option>
+                  <option>Staff Audiophile Picks</option>
+                </select>
+              </div>
+              <div class="flex items-center gap-1 bg-surface-container-low p-1 rounded-full">
+                <button aria-label="Grid View"
+                  class="p-1.5 rounded-full bg-surface-container-lowest text-primary-container shadow-xs">
+                  <span class="material-symbols-outlined text-[18px]">grid_view</span>
+                </button>
+                <button aria-label="List View" class="p-1.5 rounded-full text-on-surface-variant hover:text-on-surface">
+                  <span class="material-symbols-outlined text-[18px]">view_list</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Split Layout: Filters Sidebar + 4-Column Product Grid -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+            <!-- Filter Sidebar Left (3 cols / ~260px) -->
+            <aside
+              class="lg:col-span-3 bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col gap-space-lg sticky top-32">
+              <div class="flex items-center justify-between pb-space-sm border-b-0">
+                <span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Refine Selection</span>
+                <button class="font-label-sm text-label-sm text-primary-container hover:underline">Reset All</button>
+              </div>
+              <!-- Filter Group 1: Category -->
+              <div class="flex flex-col gap-space-sm">
+                <span
+                  class="font-label-lg text-label-lg font-semibold text-on-surface uppercase tracking-wider">Acoustic
+                  Form</span>
+                <label class="flex items-center gap-space-sm text-on-surface font-body-md text-body-md cursor-pointer">
+                  <input checked="" class="w-4 h-4 rounded text-primary-container accent-primary-container"
+                    type="checkbox" />
+                  <span>Over-Ear Studio (6)</span>
+                </label>
+                <label class="flex items-center gap-space-sm text-on-surface font-body-md text-body-md cursor-pointer">
+                  <input checked="" class="w-4 h-4 rounded text-primary-container accent-primary-container"
+                    type="checkbox" />
+                  <span>True Wireless Buds (5)</span>
+                </label>
+                <label class="flex items-center gap-space-sm text-on-surface font-body-md text-body-md cursor-pointer">
+                  <input class="w-4 h-4 rounded text-primary-container accent-primary-container" type="checkbox" />
+                  <span>Walkman Players &amp; DACs (4)</span>
+                </label>
+                <label class="flex items-center gap-space-sm text-on-surface font-body-md text-body-md cursor-pointer">
+                  <input class="w-4 h-4 rounded text-primary-container accent-primary-container" type="checkbox" />
+                  <span>Architectural Speakers (6)</span>
+                </label>
+                <label class="flex items-center gap-space-sm text-on-surface font-body-md text-body-md cursor-pointer">
+                  <input class="w-4 h-4 rounded text-primary-container accent-primary-container" type="checkbox" />
+                  <span>High-Grade Cables (8)</span>
+                </label>
+              </div>
+              <!-- Filter Group 2: Noise Cancellation Tech -->
+              <div class="flex flex-col gap-space-sm pt-space-xs">
+                <span class="font-label-lg text-label-lg font-semibold text-on-surface uppercase tracking-wider">Noise
+                  Cancellation</span>
+                <label class="flex items-center gap-space-sm text-on-surface font-body-md text-body-md cursor-pointer">
+                  <input checked="" class="w-4 h-4 rounded text-primary-container accent-primary-container"
+                    type="checkbox" />
+                  <span>Dual V1/QN1 Multi-Mic ANC</span>
+                </label>
+                <label class="flex items-center gap-space-sm text-on-surface font-body-md text-body-md cursor-pointer">
+                  <input class="w-4 h-4 rounded text-primary-container accent-primary-container" type="checkbox" />
+                  <span>Integrated Processor V1</span>
+                </label>
+                <label class="flex items-center gap-space-sm text-on-surface font-body-md text-body-md cursor-pointer">
+                  <input class="w-4 h-4 rounded text-primary-container accent-primary-container" type="checkbox" />
+                  <span>Open-Ring Ambient Passthrough</span>
+                </label>
+              </div>
+              <!-- Filter Group 3: Codec Support -->
+              <div class="flex flex-col gap-space-sm pt-space-xs">
+                <span class="font-label-lg text-label-lg font-semibold text-on-surface uppercase tracking-wider">Codec
+                  &amp; Fidelity</span>
+                <label class="flex items-center gap-space-sm text-on-surface font-body-md text-body-md cursor-pointer">
+                  <input checked="" class="w-4 h-4 rounded text-primary-container accent-primary-container"
+                    type="checkbox" />
+                  <span>LDAC 990kbps Lossless</span>
+                </label>
+                <label class="flex items-center gap-space-sm text-on-surface font-body-md text-body-md cursor-pointer">
+                  <input class="w-4 h-4 rounded text-primary-container accent-primary-container" type="checkbox" />
+                  <span>DSEE Extreme AI Upscaling</span>
+                </label>
+                <label class="flex items-center gap-space-sm text-on-surface font-body-md text-body-md cursor-pointer">
+                  <input class="w-4 h-4 rounded text-primary-container accent-primary-container" type="checkbox" />
+                  <span>360 Reality Audio Certified</span>
+                </label>
+              </div>
+              <!-- Filter Group 4: Battery Stamina -->
+              <div class="flex flex-col gap-space-sm pt-space-xs">
+                <span class="font-label-lg text-label-lg font-semibold text-on-surface uppercase tracking-wider">Battery
+                  Endurance</span>
+                <label class="flex items-center gap-space-sm text-on-surface font-body-md text-body-md cursor-pointer">
+                  <input checked="" class="w-4 h-4 text-primary-container accent-primary-container" name="battery"
+                    type="radio" />
+                  <span>All Ranges</span>
+                </label>
+                <label class="flex items-center gap-space-sm text-on-surface font-body-md text-body-md cursor-pointer">
+                  <input class="w-4 h-4 text-primary-container accent-primary-container" name="battery" type="radio" />
+                  <span>30+ Hours Continuous</span>
+                </label>
+                <label class="flex items-center gap-space-sm text-on-surface font-body-md text-body-md cursor-pointer">
+                  <input class="w-4 h-4 text-primary-container accent-primary-container" name="battery" type="radio" />
+                  <span>50+ Hours Long-Haul</span>
+                </label>
+              </div>
+              <!-- Bangladesh Official Trust Assurance Card -->
+              <div class="bg-surface-container-high p-space-md rounded-xl flex items-start gap-space-sm">
+                <span class="material-symbols-outlined text-primary-container text-[20px] shrink-0">verified_user</span>
+                <div class="flex flex-col">
+                  <span class="font-label-sm text-label-sm font-bold text-on-surface">100% Bangladesh Official</span>
+                  <p class="font-body-md text-[12px] text-on-surface-variant leading-tight mt-0.5">Every unit is
+                    serial-verified with Smart Technologies (BD) warranty.</p>
+                </div>
+              </div>
+            </aside>
+            <!-- 8 Realistic Product Cards (9 cols, 3 or 4 per row depending on viewport) -->
+            <main class="lg:col-span-9 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-space-md">
+              <!-- Item 1: WH-1000XM5 Black -->
+              <div
+                class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col justify-between group">
+                <div class="p-space-sm flex flex-col">
+                  <div
+                    class="relative w-full aspect-square bg-surface-container rounded-lg overflow-hidden mb-space-sm">
+                    <div
+                      class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-300"
+                      data-alt="Sony WH-1000XM5 studio headphones in matte midnight black resting on light textured background."
+                      style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBWXq1HeznwB1-xKbIKgQhamQbJJbTLQ-53v1_VRKvaSwILuuYAkWNqYc1-JgDPV9BHdhCiil0VOo27wOy1K9hpQXOTeCdTHAlFqfVRCwJ2lwEG4w3TUD3d53zU4uHLmij2fL7PfxrUpgIrosuWS70a8yH-Zj87AFpv9FiBp3bwTsCHMLo2ryxLoB8GqgHxLfT8Hly42wyuAYe2ChuMSLFJQFRRmzGhWhDjMQUHL0M')">
+                    </div>
+                    <span
+                      class="absolute top-2 left-2 bg-on-surface text-surface text-[10px] font-label-sm px-2 py-0.5 rounded-full font-bold">TOP
+                      PICK</span>
+                  </div>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">WH Series • 30H Play</span>
+                  <h4
+                    class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors line-clamp-1 mt-0.5">
+                    Sony WH-1000XM5</h4>
+                  <p class="font-body-md text-label-md text-on-surface-variant">Midnight Black</p>
+                  <div class="flex items-baseline gap-1 mt-space-sm">
+                    <span class="font-price-display text-price-display text-on-surface font-bold">৳39,900</span>
+                    <span class="font-label-sm text-label-sm text-on-surface-variant line-through">৳42,500</span>
+                  </div>
+                </div>
+                <div class="p-space-sm pt-0 flex items-center gap-space-xs">
+                  <button
+                    class="flex-1 bg-on-surface hover:bg-tertiary text-on-primary py-2 rounded-full font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1">
+                    <span class="material-symbols-outlined text-[15px]">shopping_bag</span> Add
+                  </button>
+                  <button aria-label="Compare"
+                    class="p-2 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-full transition-colors">
+                    <span class="material-symbols-outlined text-[16px]">compare_arrows</span>
+                  </button>
+                </div>
+              </div>
+              <!-- Item 2: LinkBuds S -->
+              <div
+                class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col justify-between group">
+                <div class="p-space-sm flex flex-col">
+                  <div
+                    class="relative w-full aspect-square bg-surface-container rounded-lg overflow-hidden mb-space-sm">
+                    <div
+                      class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-300"
+                      data-alt="Sony LinkBuds S ultra-lightweight noise cancelling earbuds in ecru earth blue marble finish on warm minimal studio backdrop."
+                      style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCARukNArkMwWVtkV4pfet_26K_0yCuzC6-2GTwDdnWLk-jEm7DXlgyS6ZtS-FaJAgnpVyf71ZsK8m_tZSHoeAl4ZGbE7vdeqwK-YPrfH6_iRm1AfU8_VPFWrWiyww8bGYXJ9ZKaMmoCEoSZvbkDiDcpXKUNblQYKtfEJIfXMqb1HOuMCa6cAKTvE8yvBamA6hbJU-qzc-uBQUpwKJmOXhWGzr7sGWQwFIUn_tos40')">
+                    </div>
+                    <span
+                      class="absolute top-2 left-2 bg-primary-fixed text-on-primary-fixed text-[10px] font-label-sm px-2 py-0.5 rounded-full font-bold">4.8g
+                      ULTRA LIGHT</span>
+                  </div>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">LinkBuds • 20H Play</span>
+                  <h4
+                    class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors line-clamp-1 mt-0.5">
+                    Sony LinkBuds S</h4>
+                  <p class="font-body-md text-label-md text-on-surface-variant">Earth Blue Edition</p>
+                  <div class="flex items-baseline gap-1 mt-space-sm">
+                    <span class="font-price-display text-price-display text-on-surface font-bold">৳18,500</span>
+                  </div>
+                </div>
+                <div class="p-space-sm pt-0 flex items-center gap-space-xs">
+                  <button
+                    class="flex-1 bg-on-surface hover:bg-tertiary text-on-primary py-2 rounded-full font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1">
+                    <span class="material-symbols-outlined text-[15px]">shopping_bag</span> Add
+                  </button>
+                  <button aria-label="Compare"
+                    class="p-2 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-full transition-colors">
+                    <span class="material-symbols-outlined text-[16px]">compare_arrows</span>
+                  </button>
+                </div>
+              </div>
+              <!-- Item 3: WH-CH720N -->
+              <div
+                class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col justify-between group">
+                <div class="p-space-sm flex flex-col">
+                  <div
+                    class="relative w-full aspect-square bg-surface-container rounded-lg overflow-hidden mb-space-sm">
+                    <div
+                      class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-300"
+                      data-alt="Sony WH-CH720N lightweight over-ear wireless noise cancelling headphones in pure white on soft shadow background."
+                      style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDJ4dSphxa49AVKPRjZ6wLtS_H9LkXY-lL_OoPLgOluH4iLs9U_bUDXIiZS2oFBB0CZibB4wnDZm5iJmnJ2ySRIxefrB281kd2Hta4sgFiAsRvyjEHoDQX70b_cn28Qv6c4ySOGvkAbtCQv_L9JOCGTaNWSVvunwjK8NtIQEmcctvfgxqbNdN5kchuETmkQzCLtanVizOZuZbkgCtdjZ2iB-e6JvqlMe0VuSfYrtkE')">
+                    </div>
+                    <span
+                      class="absolute top-2 left-2 bg-surface-container text-on-surface text-[10px] font-label-sm px-2 py-0.5 rounded-full font-bold">50H
+                      STAMINA</span>
+                  </div>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">CH Series • 50H Battery</span>
+                  <h4
+                    class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors line-clamp-1 mt-0.5">
+                    Sony WH-CH720N</h4>
+                  <p class="font-body-md text-label-md text-on-surface-variant">White • V1 Processor</p>
+                  <div class="flex items-baseline gap-1 mt-space-sm">
+                    <span class="font-price-display text-price-display text-on-surface font-bold">৳14,900</span>
+                  </div>
+                </div>
+                <div class="p-space-sm pt-0 flex items-center gap-space-xs">
+                  <button
+                    class="flex-1 bg-on-surface hover:bg-tertiary text-on-primary py-2 rounded-full font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1">
+                    <span class="material-symbols-outlined text-[15px]">shopping_bag</span> Add
+                  </button>
+                  <button aria-label="Compare"
+                    class="p-2 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-full transition-colors">
+                    <span class="material-symbols-outlined text-[16px]">compare_arrows</span>
+                  </button>
+                </div>
+              </div>
+              <!-- Item 4: MDR-Z1R Flagship -->
+              <div
+                class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col justify-between group">
+                <div class="p-space-sm flex flex-col">
+                  <div
+                    class="relative w-full aspect-square bg-surface-container rounded-lg overflow-hidden mb-space-sm">
+                    <div
+                      class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-300"
+                      data-alt="Sony Signature Series MDR-Z1R premium closed-back dynamic headphones handcrafted in Japan with breathable acoustic filter and resonance-free housing."
+                      style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDjpyLwunkAE7XAYiQtlDm2guO5BMNoTbXbQ1n2-2ZKHALUx21WAr_ygMBUK9vN_tyH494YnIlKwvL5RVZtWWuxMZVTp5chu8ycp3RFYYktGuoQz9dJkMsI3KHf2thHRZ9YpJkFYS_aQiHsBBhbHnDRD95kghGINxlKwvJbnuiBUnEnsm9XJ9v7NIpIEyY4RvGXcufssIoT1fRGzfwCcW8bUCy2WoIU7Uewu0Q_mFI')">
+                    </div>
+                    <span
+                      class="absolute top-2 left-2 bg-secondary text-on-secondary text-[10px] font-label-sm px-2 py-0.5 rounded-full font-bold">SIGNATURE</span>
+                  </div>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">Made in Japan • 70mm HD</span>
+                  <h4
+                    class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors line-clamp-1 mt-0.5">
+                    Sony MDR-Z1R Flagship</h4>
+                  <p class="font-body-md text-label-md text-on-surface-variant">Signature Master Reference</p>
+                  <div class="flex items-baseline gap-1 mt-space-sm">
+                    <span class="font-price-display text-price-display text-on-surface font-bold">৳195,000</span>
+                  </div>
+                </div>
+                <div class="p-space-sm pt-0 flex items-center gap-space-xs">
+                  <button
+                    class="flex-1 bg-on-surface hover:bg-tertiary text-on-primary py-2 rounded-full font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1">
+                    <span class="material-symbols-outlined text-[15px]">shopping_bag</span> Add
+                  </button>
+                  <button aria-label="Compare"
+                    class="p-2 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-full transition-colors">
+                    <span class="material-symbols-outlined text-[16px]">compare_arrows</span>
+                  </button>
+                </div>
+              </div>
+              <!-- Item 5: SRS-RA3000 Ambient Speaker -->
+              <div
+                class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col justify-between group">
+                <div class="p-space-sm flex flex-col">
+                  <div
+                    class="relative w-full aspect-square bg-surface-container rounded-lg overflow-hidden mb-space-sm">
+                    <div
+                      class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-300"
+                      data-alt="Sony SRS-RA3000 premium spatial audio home speaker with warm bronze trim on minimalist oak side table."
+                      style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCcntlJBizKQ2tlxK0TOXJbbb5ac4Awdvb_4GzQowFUUa5iPRKfba9rD9E27IiZgGs--4acYXu4AD2QdKJglid6dZlbItnBHGqskjHLcI-gXKprqBl8SyzUtgA16ZWi_z3EI16h39sZHJFZw-X0QxqRo2nO4iSrqq6WwL10JHB72QEpXwDXkkZnXyafol3FeupoXJ-re32uwmGN_bvstWszPIlj5ESF6dD1r0iVoBg')">
+                    </div>
+                    <span
+                      class="absolute top-2 left-2 bg-primary-fixed text-on-primary-fixed text-[10px] font-label-sm px-2 py-0.5 rounded-full font-bold">360
+                      REALITY</span>
+                  </div>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">Home • Auto Room Calibration</span>
+                  <h4
+                    class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors line-clamp-1 mt-0.5">
+                    Sony SRS-RA3000</h4>
+                  <p class="font-body-md text-label-md text-on-surface-variant">Ambient Room-Filling Sound</p>
+                  <div class="flex items-baseline gap-1 mt-space-sm">
+                    <span class="font-price-display text-price-display text-on-surface font-bold">৳38,500</span>
+                  </div>
+                </div>
+                <div class="p-space-sm pt-0 flex items-center gap-space-xs">
+                  <button
+                    class="flex-1 bg-on-surface hover:bg-tertiary text-on-primary py-2 rounded-full font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1">
+                    <span class="material-symbols-outlined text-[15px]">shopping_bag</span> Add
+                  </button>
+                  <button aria-label="Compare"
+                    class="p-2 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-full transition-colors">
+                    <span class="material-symbols-outlined text-[16px]">compare_arrows</span>
+                  </button>
+                </div>
+              </div>
+              <!-- Item 6: SRS-XB100 Ultra-Portable -->
+              <div
+                class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col justify-between group">
+                <div class="p-space-sm flex flex-col">
+                  <div
+                    class="relative w-full aspect-square bg-surface-container rounded-lg overflow-hidden mb-space-sm">
+                    <div
+                      class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-300"
+                      data-alt="Sony SRS-XB100 compact portable wireless speaker in light grey with multiway strap on warm stone background."
+                      style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBtlpnsCxFiPVJvfQGTHPejTcLBS4VnRPzjCya3kl6vYaYTGYv1a9NSHMx0A9OU0bIzoOLZZBY7aeF1kGc_0HNTn8tTF0J3JTxzHLFhHDjFhmaVEI__ANzLXFMM-9QLTq0xB82UpSGijX2JG6jjXS8vZbQ5iU3psM1qc5iidDD5D4TRyQyYJ6XQyUp2OMPPEnTZq0NbaKB35WhxgkaEn_Xn87caRLup8UQnzeIUGA4')">
+                    </div>
+                    <span
+                      class="absolute top-2 left-2 bg-surface-container text-on-surface text-[10px] font-label-sm px-2 py-0.5 rounded-full font-bold">IP67
+                      WATER</span>
+                  </div>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">Travel • 16H Battery</span>
+                  <h4
+                    class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors line-clamp-1 mt-0.5">
+                    Sony SRS-XB100 Mini</h4>
+                  <p class="font-body-md text-label-md text-on-surface-variant">Sound Diffusion Processor</p>
+                  <div class="flex items-baseline gap-1 mt-space-sm">
+                    <span class="font-price-display text-price-display text-on-surface font-bold">৳7,900</span>
+                  </div>
+                </div>
+                <div class="p-space-sm pt-0 flex items-center gap-space-xs">
+                  <button
+                    class="flex-1 bg-on-surface hover:bg-tertiary text-on-primary py-2 rounded-full font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1">
+                    <span class="material-symbols-outlined text-[15px]">shopping_bag</span> Add
+                  </button>
+                  <button aria-label="Compare"
+                    class="p-2 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-full transition-colors">
+                    <span class="material-symbols-outlined text-[16px]">compare_arrows</span>
+                  </button>
+                </div>
+              </div>
+              <!-- Item 7: NW-WM1ZM2 Golden Walkman -->
+              <div
+                class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col justify-between group">
+                <div class="p-space-sm flex flex-col">
+                  <div
+                    class="relative w-full aspect-square bg-surface-container rounded-lg overflow-hidden mb-space-sm">
+                    <div
+                      class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-300"
+                      data-alt="Sony NW-WM1ZM2 Signature Series Walkman crafted from gold-plated oxygen-free copper on dark bespoke leather atelier backdrop."
+                      style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDSDBaD-nmnQMWxyerywwxccerrh2bO_XdGPa4qeqZ5h5iZoWn0eLwEtOf6zbtbrH7Z3xIKt9m0FeItGU7WMqFwc_vtlejxT-bZ1sMQ27pOrRkngLiu91L7bhj4nw7zuEWidnbrFR83XUwxVfoi69kGuUJFq-gUcM5nHINcxzDgRczFSrKghPRctbDr0yq02NX-0Nr-rn-m8D8b8uNmnOqgpofSmVQxiLvmabhaPS0')">
+                    </div>
+                    <span
+                      class="absolute top-2 left-2 bg-secondary-fixed text-on-secondary-fixed text-[10px] font-label-sm px-2 py-0.5 rounded-full font-bold">OFC
+                      GOLD CHASSIS</span>
+                  </div>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">Signature • 40H Native DSD</span>
+                  <h4
+                    class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors line-clamp-1 mt-0.5">
+                    NW-WM1ZM2 Walkman</h4>
+                  <p class="font-body-md text-label-md text-on-surface-variant">Pure Audio Alchemy</p>
+                  <div class="flex items-baseline gap-1 mt-space-sm">
+                    <span class="font-price-display text-price-display text-on-surface font-bold">৳380,000</span>
+                  </div>
+                </div>
+                <div class="p-space-sm pt-0 flex items-center gap-space-xs">
+                  <button
+                    class="flex-1 bg-on-surface hover:bg-tertiary text-on-primary py-2 rounded-full font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1">
+                    <span class="material-symbols-outlined text-[15px]">shopping_bag</span> Add
+                  </button>
+                  <button aria-label="Compare"
+                    class="p-2 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-full transition-colors">
+                    <span class="material-symbols-outlined text-[16px]">compare_arrows</span>
+                  </button>
+                </div>
+              </div>
+              <!-- Item 8: MUC-B20SB1 Kimber Kable -->
+              <div
+                class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 flex flex-col justify-between group">
+                <div class="p-space-sm flex flex-col">
+                  <div
+                    class="relative w-full aspect-square bg-surface-container rounded-lg overflow-hidden mb-space-sm">
+                    <div
+                      class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-300"
+                      data-alt="Sony MUC-B20SB1 8-wire braided Kimber Kable balanced headphone cable with gold-plated 4.4mm connector on ivory velvet."
+                      style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAa4HxyqKphQMkH_Qqo1c28-pPflmdYXM98uMa2PoBtbRCJXwY2_KryMy-DORmlJYEm6UpU9EFbzocwdWZMYWk2aJ9o6Rt8npDrSp7gF9nrHHbVYJNn3lLq2kOyaIRD81reGW6lIaYK2ZVjVzP6kBPtw9QIyCDE9sR6WiNXOWAWeI_vAEAHRQCP14Vfl7Bt470x20vH13Gf98W6CcT5Mss0l1QVlaKmQpn3gtodvzY')">
+                    </div>
+                    <span
+                      class="absolute top-2 left-2 bg-surface-container text-on-surface text-[10px] font-label-sm px-2 py-0.5 rounded-full font-bold">KIMBER
+                      KABLE</span>
+                  </div>
+                  <span class="text-on-surface-variant font-label-sm text-label-sm">Bespoke • 4.4mm Balanced</span>
+                  <h4
+                    class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors line-clamp-1 mt-0.5">
+                    Sony MUC-B20SB1 Cable</h4>
+                  <p class="font-body-md text-label-md text-on-surface-variant">Engineered with Kimber Kable</p>
+                  <div class="flex items-baseline gap-1 mt-space-sm">
+                    <span class="font-price-display text-price-display text-on-surface font-bold">৳27,500</span>
+                  </div>
+                </div>
+                <div class="p-space-sm pt-0 flex items-center gap-space-xs">
+                  <button
+                    class="flex-1 bg-on-surface hover:bg-tertiary text-on-primary py-2 rounded-full font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1">
+                    <span class="material-symbols-outlined text-[15px]">shopping_bag</span> Add
+                  </button>
+                  <button aria-label="Compare"
+                    class="p-2 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-full transition-colors">
+                    <span class="material-symbols-outlined text-[16px]">compare_arrows</span>
+                  </button>
+                </div>
+              </div>
+            </main>
+          </div>
+        </div>
+      </section>
+      <!-- 7. "Find Your Perfect Match" — Sony In-Brand Product Comparison Matrix -->
+      <section class="w-full bg-surface-container-low py-space-xl">
+        <div class="max-w-[1440px] mx-auto px-margin">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-space-lg gap-space-sm">
+            <div>
+              <span
+                class="font-label-sm text-label-sm text-primary-container uppercase tracking-widest font-bold">Decision
+                Studio</span>
+              <h2 class="font-headline-xl text-headline-xl text-on-surface">Find Your Perfect Match</h2>
+            </div>
+            <a class="font-label-lg text-label-lg font-semibold text-primary-container hover:text-primary flex items-center gap-1"
+              href="#">
+              <span>Open Full Atelier Comparison Studio</span>
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+            </a>
+          </div>
+          <!-- Side-by-Side Matrix -->
+          <div class="bg-surface-container-lowest rounded-2xl shadow-sm overflow-x-auto">
+            <table class="w-full text-left border-collapse min-w-[760px]">
+              <thead>
+                <tr class="bg-surface-container-high/60">
+                  <th
+                    class="p-space-md font-label-md text-label-md uppercase tracking-wider text-on-surface-variant w-1/4">
+                    Specification</th>
+                  <th class="p-space-md font-headline-sm text-headline-sm text-on-surface w-1/4 font-semibold">
+                    Sony WH-1000XM5
+                    <span class="block font-label-sm text-label-sm text-primary-container font-normal mt-0.5">৳39,900 •
+                      Over-Ear Flagship</span>
+                  </th>
+                  <th class="p-space-md font-headline-sm text-headline-sm text-on-surface w-1/4 font-semibold">
+                    Sony WH-1000XM4
+                    <span class="block font-label-sm text-label-sm text-on-surface-variant font-normal mt-0.5">৳31,500 •
+                      Classic Foldable</span>
+                  </th>
+                  <th class="p-space-md font-headline-sm text-headline-sm text-on-surface w-1/4 font-semibold">
+                    Sony WF-1000XM5
+                    <span class="block font-label-sm text-label-sm text-primary-container font-normal mt-0.5">৳28,500 •
+                      True Wireless Buds</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="divide-y-0 text-on-surface font-body-md text-body-md">
+                <tr class="hover:bg-surface-container-low transition-colors">
+                  <td class="p-space-md font-semibold text-on-surface-variant">Acoustic Driver</td>
+                  <td class="p-space-md">30mm Carbon Fiber Composite</td>
+                  <td class="p-space-md">40mm Liquid Crystal Polymer (LCP)</td>
+                  <td class="p-space-md">8.4mm Dynamic Driver X</td>
+                </tr>
+                <tr class="hover:bg-surface-container-low transition-colors bg-surface-container-low/40">
+                  <td class="p-space-md font-semibold text-on-surface-variant">Noise-Cancelling Processor</td>
+                  <td class="p-space-md font-semibold text-primary-container">Dual Processor: Integrated V1 + HD QN1
+                  </td>
+                  <td class="p-space-md">HD Noise Cancelling QN1</td>
+                  <td class="p-space-md">Integrated Processor V2 + HD QN2e</td>
+                </tr>
+                <tr class="hover:bg-surface-container-low transition-colors">
+                  <td class="p-space-md font-semibold text-on-surface-variant">Microphone Array</td>
+                  <td class="p-space-md">8 Mics (4 Beamforming with AI Noise Reduction)</td>
+                  <td class="p-space-md">5 Mics Array</td>
+                  <td class="p-space-md">6 Mics (Dual Feedback + Bone Conduction)</td>
+                </tr>
+                <tr class="hover:bg-surface-container-low transition-colors bg-surface-container-low/40">
+                  <td class="p-space-md font-semibold text-on-surface-variant">Battery Stamina (ANC On)</td>
+                  <td class="p-space-md font-bold text-on-surface">30 Hours (40H with ANC Off)</td>
+                  <td class="p-space-md">30 Hours (38H with ANC Off)</td>
+                  <td class="p-space-md">8 Hours (24H Total with Case)</td>
+                </tr>
+                <tr class="hover:bg-surface-container-low transition-colors">
+                  <td class="p-space-md font-semibold text-on-surface-variant">Quick Charge Ratio</td>
+                  <td class="p-space-md">3 mins = 3 hours playback</td>
+                  <td class="p-space-md">10 mins = 5 hours playback</td>
+                  <td class="p-space-md">3 mins = 60 mins playback</td>
+                </tr>
+                <tr class="hover:bg-surface-container-low transition-colors bg-surface-container-low/40">
+                  <td class="p-space-md font-semibold text-on-surface-variant">Weight &amp; Portability</td>
+                  <td class="p-space-md">250g (Stepless Slider, Lay-Flat Case)</td>
+                  <td class="p-space-md">254g (Foldable Hinges Swivel Case)</td>
+                  <td class="p-space-md font-semibold text-primary-container">5.9g per earbud (Pocket Slim Case)</td>
+                </tr>
+                <tr class="hover:bg-surface-container-low transition-colors">
+                  <td class="p-space-md font-semibold text-on-surface-variant">Dhaka VIP In-Home Trial</td>
+                  <td class="p-space-md">
+                    <span class="inline-flex items-center gap-1 text-primary-container font-semibold">
+                      <span class="material-symbols-outlined text-[16px]">check_circle</span> Yes • 48H Trial
+                    </span>
+                  </td>
+                  <td class="p-space-md">
+                    <span class="inline-flex items-center gap-1 text-primary-container font-semibold">
+                      <span class="material-symbols-outlined text-[16px]">check_circle</span> Yes • 48H Trial
+                    </span>
+                  </td>
+                  <td class="p-space-md">
+                    <span class="inline-flex items-center gap-1 text-on-surface-variant">
+                      <span class="material-symbols-outlined text-[16px]">storefront</span> In-Store Audition Only
+                    </span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="p-space-md"></td>
+                  <td class="p-space-md">
+                    <button
+                      class="w-full bg-on-surface hover:bg-tertiary text-on-primary py-2.5 rounded-full font-label-md text-label-md font-semibold transition-colors">Select
+                      XM5 Studio</button>
+                  </td>
+                  <td class="p-space-md">
+                    <button
+                      class="w-full bg-surface-container hover:bg-surface-container-high text-on-surface py-2.5 rounded-full font-label-md text-label-md font-semibold transition-colors">Select
+                      XM4 Icon</button>
+                  </td>
+                  <td class="p-space-md">
+                    <button
+                      class="w-full bg-surface-container hover:bg-surface-container-high text-on-surface py-2.5 rounded-full font-label-md text-label-md font-semibold transition-colors">Select
+                      WF-1000XM5</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      <!-- 8. "Find the Right Fit" — Sony Editorial Buying Guides -->
+      <section class="w-full bg-surface py-space-xl">
+        <div class="max-w-[1440px] mx-auto px-margin">
+          <div class="flex flex-col gap-space-xs mb-space-lg">
+            <span
+              class="font-label-sm text-label-sm text-primary-container uppercase tracking-widest font-bold">Editorial
+              Curation</span>
+            <h2 class="font-headline-xl text-headline-xl text-on-surface">Atelier Guidance &amp; Engineering
+              Perspectives</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+            <!-- Guide 1 -->
+            <article
+              class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col group">
+              <div class="relative w-full aspect-[16/10] bg-surface-container overflow-hidden">
+                <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Side by side editorial still of modern executive commuter wearing Sony WH-1000XM5 in executive lounge and athlete wearing WF-1000XM5 earbuds in rain with warm mood lighting."
+                  style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDZO0ni2rRI2KA0XTLvrT-Cbp0EkLGTC9G_jSrqRg24cxuNj9chkgB_hmXo6IIJQaRscRx7Nx1My8p78CU_EQBbewSd-icBWnKkK9oj-dzHNH8WybprndyL5PCGlJ_r-0gUErf5aTrTIcvllsfrjby-v_At5wQN6UBcTiriF9wqufhe8UBMxPiN2LvIT2B7JoBb1uWSZccSzERrElwWXNDibO3lLhw7d6XB9uPgz9s')">
+                </div>
+              </div>
+              <div class="p-space-lg flex flex-col flex-1 justify-between">
+                <div class="flex flex-col gap-space-xs">
+                  <span
+                    class="font-label-sm text-label-sm uppercase tracking-wider text-primary-container font-semibold">Guide
+                    01 • Form Factor</span>
+                  <h3
+                    class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors">
+                    Over-Ear vs. In-Ear: Which Fits Your Dhaka Work &amp; Commute Routine?</h3>
+                  <p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 mt-1">Analyzing passive seal
+                    against traffic clatter, long-session head-pressure comfort in corporate suites, and pocket
+                    portability for quick meetings.</p>
+                </div>
+                <a class="inline-flex items-center gap-1 font-label-md text-label-md font-semibold text-on-surface hover:text-primary-container transition-colors mt-space-md"
+                  href="#">
+                  <span>Read Journal Analysis</span>
+                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+            <!-- Guide 2 -->
+            <article
+              class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col group">
+              <div class="relative w-full aspect-[16/10] bg-surface-container overflow-hidden">
+                <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
+                  data-alt="High-resolution digital audio player display showing 24-bit 96kHz lossless flac indicator with gold interconnect jack in warm studio setting."
+                  style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBk3xF03Lv6EW_pCb8okSAyiX8KWzP6fIQJvMwz9CgOORRGrzCWN6XlSrS4JLOlecqTMpO2qGnCYPCynFgNf63d_63fOpXJCzuum6aT_NRaZgcS32sU-4LcbyYm_G2LVKhQu44Zz-HyAVbUA0AquLmxpTttA1IiGNRFpSxZw-aJlbjjAb-2ZoKFy-gSQG4PmT_CZGxNwFUr7T1YcK2gBanmUj5TbyAOnqjh9KarW6E')">
+                </div>
+              </div>
+              <div class="p-space-lg flex flex-col flex-1 justify-between">
+                <div class="flex flex-col gap-space-xs">
+                  <span
+                    class="font-label-sm text-label-sm uppercase tracking-wider text-primary-container font-semibold">Guide
+                    02 • Lossless Streaming</span>
+                  <h3
+                    class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors">
+                    LDAC &amp; Lossless Audio: Getting True Audiophile Sound from your Phone</h3>
+                  <p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 mt-1">A step-by-step
+                    masterclass on enabling Sony's 990kbps LDAC codec on Android flagships and bypassing Apple Bluetooth
+                    bit-depth constraints.</p>
+                </div>
+                <a class="inline-flex items-center gap-1 font-label-md text-label-md font-semibold text-on-surface hover:text-primary-container transition-colors mt-space-md"
+                  href="#">
+                  <span>Read Technical Guide</span>
+                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+            <!-- Guide 3 -->
+            <article
+              class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col group">
+              <div class="relative w-full aspect-[16/10] bg-surface-container overflow-hidden">
+                <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Precision electronics care kit with desiccant chambers and soft microfiber cloths beside Sony high end audio gear on a rainy monsoon Dhaka window ledge."
+                  style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAdif9qrlqwe0VMn5lOWc1Uj5cWgZAfLn0yGJfrlPAgMvb5wAR-I8surAd__l-UhZP70ky2zLUOFJZD8tNjfjJ-BqLxZSoctig3PtYktfp5i-vkMUxnRHSCxn0_0wZYTuwgcoxmtHOkmg7xmC3xC2mnkCz28UdajBmbZTnWYcMNuBfGlVGC--uZwT2OLupS6GiJ4K1BdVBjlQMsZDD1PB_K7u1lYdjyu0wwhAjiArM')">
+                </div>
+              </div>
+              <div class="p-space-lg flex flex-col flex-1 justify-between">
+                <div class="flex flex-col gap-space-xs">
+                  <span
+                    class="font-label-sm text-label-sm uppercase tracking-wider text-primary-container font-semibold">Guide
+                    03 • Care &amp; Longevity</span>
+                  <h3
+                    class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors">
+                    Protecting Electronics from Monsoon Humidity: Sony Climate Resilience</h3>
+                  <p class="font-body-md text-body-md text-on-surface-variant line-clamp-3 mt-1">Essential care
+                    instructions for ear cushion leatherettes, internal condenser protection, and official Bangladesh
+                    Service Center complimentary maintenance checkups.</p>
+                </div>
+                <a class="inline-flex items-center gap-1 font-label-md text-label-md font-semibold text-on-surface hover:text-primary-container transition-colors mt-space-md"
+                  href="#">
+                  <span>Read Care Protocols</span>
+                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- 9. "Not Sure Which Sony Fits You?" — AI Brand Shopping Advisor -->
+      <section class="w-full bg-surface-container-lowest py-space-xl relative overflow-hidden" id="ai-advisor">
+        <div class="max-w-[1440px] mx-auto px-margin relative z-10">
+          <div class="bg-surface-container-low p-space-xl rounded-3xl shadow-sm">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+              <div class="lg:col-span-5 flex flex-col gap-space-md">
+                <div
+                  class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm self-start font-semibold">
+                  <span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+                  Lumière AI Concierge for Sony
+                </div>
+                <h2 class="font-headline-xl text-headline-xl text-on-surface">Not Sure Which Sony Fits Your Listening
+                  Profile?</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant">
+                  Describe your daily routine, music preferences, or commute habits. Lumière AI synthesizes acoustic
+                  telemetry, ear ergonomics, and Bangladesh weather conditions to identify your exact match.
+                </p>
+                <div class="flex items-center gap-space-md pt-space-xs">
+                  <div class="flex items-center -space-x-2">
+                    <div
+                      class="w-8 h-8 rounded-full bg-primary-container text-on-primary font-bold text-xs flex items-center justify-center">
+                      AI</div>
+                    <div
+                      class="w-8 h-8 rounded-full bg-secondary text-on-secondary font-bold text-xs flex items-center justify-center">
+                      GK</div>
+                    <div
+                      class="w-8 h-8 rounded-full bg-tertiary text-on-tertiary font-bold text-xs flex items-center justify-center">
+                      AT</div>
+                  </div>
+                  <span class="font-label-sm text-label-sm text-on-surface-variant">Over 1,240 Dhaka audiophiles advised
+                    this month</span>
+                </div>
+              </div>
+              <!-- Interactive AI Module Right -->
+              <div class="lg:col-span-7 flex flex-col gap-space-md">
+                <!-- Simulated AI Dialogue Box -->
+                <div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col gap-space-md">
+                  <div class="flex items-start gap-space-sm">
+                    <div
+                      class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+                      <span class="material-symbols-outlined text-[18px]">arrow_back_ios_new</span>
+                    </div>
+                    <div class="flex flex-col gap-1 bg-surface-container p-space-md rounded-2xl rounded-tl-none">
+                      <span class="font-label-sm text-label-sm font-bold text-primary-container">Lumière AI
+                        Intelligence</span>
+                      <p class="font-body-md text-body-md text-on-surface">
+                        "If daily phone calls along Banani/Gulshan traffic are critical, the <strong
+                          class="text-primary-container">Sony WH-1000XM5</strong> offers 4 beamforming mics with AI
+                        precision voice pickup that isolates your voice completely. For gym workouts or humid monsoons,
+                        consider the <strong class="text-primary-container">WF-1000XM5</strong> with IPX4 splash
+                        resistance."
+                      </p>
+                    </div>
+                  </div>
+                  <!-- Fast Prompt Chips -->
+                  <div class="flex flex-wrap items-center gap-space-xs pt-space-xs">
+                    <span class="font-label-sm text-label-sm text-on-surface-variant mr-1">Frequent Inquiries:</span>
+                    <button
+                      class="bg-surface-container-low hover:bg-surface-container text-primary-container font-label-md text-label-md px-3 py-1.5 rounded-full transition-colors">
+                      "Which Sony has clearest mic in noisy traffic?"
+                    </button>
+                    <button
+                      class="bg-surface-container-low hover:bg-surface-container text-primary-container font-label-md text-label-md px-3 py-1.5 rounded-full transition-colors">
+                      "Is XM5 worth upgrade from XM4?"
+                    </button>
+                    <button
+                      class="bg-surface-container-low hover:bg-surface-container text-primary-container font-label-md text-label-md px-3 py-1.5 rounded-full transition-colors">
+                      "Best for gym &amp; monsoon sweat resistance"
+                    </button>
+                  </div>
+                  <!-- Input Prompt Bar -->
+                  <div
+                    class="relative flex items-center bg-surface-container-low rounded-full px-space-md py-space-xs mt-space-xs">
+                    <span
+                      class="material-symbols-outlined text-primary-container text-[20px] mr-space-sm">auto_awesome</span>
+                    <input
+                      class="w-full bg-transparent text-on-surface placeholder:text-on-surface-variant font-body-md text-body-md focus:outline-none"
+                      placeholder="Ask Lumière anything about Sony audio architecture..." type="text" />
+                    <button aria-label="Send query"
+                      class="w-9 h-9 rounded-full bg-primary-container hover:bg-primary text-on-primary flex items-center justify-center transition-colors">
+                      <span class="material-symbols-outlined text-[18px]">arrow_upward</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 10. Sony Authenticity, Warranty & Concierge Assurance -->
+      <section class="w-full bg-surface-container-high py-space-xl">
+        <div class="max-w-[1440px] mx-auto px-margin">
+          <!-- 4 Assurance Pillars -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg mb-space-xl">
+            <div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col gap-space-xs">
+              <span class="material-symbols-outlined text-primary-container text-[32px]">verified</span>
+              <h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-space-xs">Official BD
+                Warranty</h4>
+              <p class="font-body-md text-body-md text-on-surface-variant">2-Year Official Replacement &amp; Repair
+                Guarantee via authorized Bangladesh service centers.</p>
+            </div>
+            <div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col gap-space-xs">
+              <span class="material-symbols-outlined text-primary-container text-[32px]">bolt</span>
+              <h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-space-xs">3-Hour Dhaka VIP
+                Delivery</h4>
+              <p class="font-body-md text-body-md text-on-surface-variant">White-glove doorstep delivery across Gulshan,
+                Banani, Baridhara, and Dhanmondi.</p>
+            </div>
+            <div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col gap-space-xs">
+              <span class="material-symbols-outlined text-primary-container text-[32px]">headphones</span>
+              <h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-space-xs">Gulshan Concierge
+                Auditions</h4>
+              <p class="font-body-md text-body-md text-on-surface-variant">Audition any Sony flagship in our
+                acoustically treated private listening lounge at Gulshan 2.</p>
+            </div>
+            <div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col gap-space-xs">
+              <span class="material-symbols-outlined text-primary-container text-[32px]">support_agent</span>
+              <h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold mt-space-xs">Dedicated
+                Concierge</h4>
+              <p class="font-body-md text-body-md text-on-surface-variant">Direct phone line: <strong
+                  class="text-on-surface font-semibold">+880 9612 000 888</strong> for priority technical and dispatch
+                advisory.</p>
+            </div>
+          </div>
+          <!-- You May Also Explore: Related Audio Ateliers -->
+          <div
+            class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col md:flex-row items-center justify-between gap-space-md">
+            <div class="flex flex-col">
+              <span
+                class="font-label-sm text-label-sm uppercase tracking-wider text-primary-container font-semibold">Complementary
+                Ateliers</span>
+              <h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Explore Alternative Sound
+                Philosophies</h4>
+            </div>
+            <div class="flex flex-wrap items-center gap-space-md">
+              <a class="px-space-md py-2 bg-surface-container rounded-full font-label-md text-label-md text-on-surface hover:text-primary-container hover:bg-surface-container-high transition-colors font-semibold"
+                href="#">
+                Bang &amp; Olufsen
+              </a>
+              <a class="px-space-md py-2 bg-surface-container rounded-full font-label-md text-label-md text-on-surface hover:text-primary-container hover:bg-surface-container-high transition-colors font-semibold"
+                href="#">
+                Bowers &amp; Wilkins
+              </a>
+              <a class="px-space-md py-2 bg-surface-container rounded-full font-label-md text-label-md text-on-surface hover:text-primary-container hover:bg-surface-container-high transition-colors font-semibold"
+                href="#">
+                Sennheiser
+              </a>
+              <a class="px-space-md py-2 bg-surface-container rounded-full font-label-md text-label-md text-on-surface hover:text-primary-container hover:bg-surface-container-high transition-colors font-semibold"
+                href="#">
+                Audio-Technica
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <aside class="fixed bottom-6 right-6 z-40"><button
+      class="flex items-center gap-space-sm bg-primary-container text-on-primary px-space-md py-space-sm rounded-full shadow-[0_12px_32px_-4px_rgba(23,23,23,0.18)] hover:bg-primary transition-all duration-200 group"><span
+        class="material-symbols-outlined text-on-primary text-[20px]">auto_awesome</span><span
+        class="font-label-lg text-label-lg font-semibold tracking-wide">Ask Lumière AI</span><span
+        class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span></button></aside>
+  <footer class="w-full bg-inverse-surface text-inverse-on-surface">
+    <div class="max-w-[1440px] mx-auto px-margin pt-space-xl pb-space-lg">
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl pb-space-xl border-b border-tertiary-container/30">
+        <div class="lg:col-span-2 space-y-space-md pr-space-lg">
+          <div class="flex items-center gap-space-xs"><span
+              class="material-symbols-outlined text-inverse-primary text-[28px]">auto_awesome</span><span
+              class="font-headline-md text-headline-md tracking-tight text-on-primary font-semibold">ShopMind AI
+              Atelier</span></div>
+          <p class="font-body-md text-body-md text-on-tertiary-container max-w-sm">High-end editorial commerce uniting
+            Bengal heritage craftsmanship with anticipatory intelligence. Tailored discovery curated for Dhaka,
+            Chittagong, and the global diaspora.</p>
+          <div
+            class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-tertiary-container/60 border border-outline-variant/20 text-inverse-primary font-label-md text-label-md">
+            <span class="w-2 h-2 rounded-full bg-inverse-primary animate-ping"></span><span>24/7 AI Concierge Active
+              &amp; Ready</span></div>
+        </div>
+        <div>
+          <h4 class="font-label-lg text-label-lg text-on-primary uppercase tracking-wider mb-space-md font-semibold">
+            Boutique</h4>
+          <ul class="space-y-space-sm font-body-md text-body-md text-on-tertiary-container">
+            <li><a class="hover:text-on-primary transition-colors" href="#">Artisanal Living</a></li>
+            <li><a class="hover:text-on-primary transition-colors" href="#">Fine Fragrance</a></li>
+            <li><a class="hover:text-on-primary transition-colors" href="#">Ready-to-Wear Silk</a></li>
+            <li><a class="hover:text-on-primary transition-colors" href="#">Heritage Ateliers</a></li>
+            <li><a class="hover:text-on-primary transition-colors" href="#">Exclusive Drops</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-label-lg text-label-lg text-on-primary uppercase tracking-wider mb-space-md font-semibold">
+            Concierge</h4>
+          <ul class="space-y-space-sm font-body-md text-body-md text-on-tertiary-container">
+            <li><a class="hover:text-on-primary transition-colors" href="#">Express Checkout</a></li>
+            <li><a class="hover:text-on-primary transition-colors" href="#">Track Deliveries</a></li>
+            <li><a class="hover:text-on-primary transition-colors" href="#">Smart Sizing Guide</a></li>
+            <li><a class="hover:text-on-primary transition-colors" href="#">Dhaka Same-Day VIP</a></li>
+            <li><a class="hover:text-on-primary transition-colors" href="#">Client Care Desk</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-label-lg text-label-lg text-on-primary uppercase tracking-wider mb-space-md font-semibold">
+            Policies</h4>
+          <ul class="space-y-space-sm font-body-md text-body-md text-on-tertiary-container">
+            <li><a class="hover:text-on-primary transition-colors" href="#">Authenticity Guarantee</a></li>
+            <li><a class="hover:text-on-primary transition-colors" href="#">Seamless Returns</a></li>
+            <li><a class="hover:text-on-primary transition-colors" href="#">Customs &amp; Diaspora Duty</a></li>
+            <li><a class="hover:text-on-primary transition-colors" href="#">Privacy &amp; AI Terms</a></li>
+            <li><a class="hover:text-on-primary transition-colors" href="#">Security Standards</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md">
+        <div class="flex flex-wrap items-center gap-space-sm"><span
+            class="font-label-sm text-label-sm uppercase tracking-wider text-on-tertiary-container mr-space-xs">Trusted
+            Payment:</span><span
+            class="px-space-sm py-1 bg-surface-container-lowest/10 rounded font-label-md text-label-md text-on-primary font-bold">bKash</span><span
+            class="px-space-sm py-1 bg-surface-container-lowest/10 rounded font-label-md text-label-md text-on-primary font-bold">Nagad</span><span
+            class="px-space-sm py-1 bg-surface-container-lowest/10 rounded font-label-md text-label-md text-on-primary font-semibold">VISA</span><span
+            class="px-space-sm py-1 bg-surface-container-lowest/10 rounded font-label-md text-label-md text-on-primary font-semibold">Mastercard</span><span
+            class="px-space-sm py-1 bg-surface-container-lowest/10 rounded font-label-md text-label-md text-on-primary font-semibold">AMEX</span>
+        </div>
+        <div class="font-label-sm text-label-sm text-on-tertiary-container text-center md:text-right">© 2026 ShopMind AI
+          Technologies. All rights reserved. Curated for Bangladesh &amp; Global Connoisseurs.</div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

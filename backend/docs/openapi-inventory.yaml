@@ -1,0 +1,99 @@
+openapi: 3.0.3
+info:
+  title: ShopMind AI Inventory & Procurement API
+  version: 1.0.0
+  description: |
+    Phase 15 inventory engine. Staff-only. Stock truth is inventory_balances +
+    append-only inventory_movements. PO incoming is not sellable until GRN.
+servers:
+  - url: /api/v1
+tags:
+  - name: Inventory
+  - name: Procurement
+components:
+  securitySchemes:
+    sanctum:
+      type: apiKey
+      in: cookie
+      name: shopmind_session
+  schemas:
+    BalanceClassifications:
+      type: object
+      properties:
+        on_hand: { type: integer }
+        reserved: { type: integer }
+        damaged: { type: integer }
+        quarantine: { type: integer }
+        blocked: { type: integer }
+        incoming: { type: integer }
+        available_to_sell: { type: integer }
+paths:
+  /staff/inventory/balances:
+    get:
+      tags: [Inventory]
+      security: [{ sanctum: [] }]
+      summary: List SKU inventory balances
+      responses:
+        '200': { description: Balances with classifications }
+  /staff/inventory/reservations:
+    post:
+      tags: [Inventory]
+      security: [{ sanctum: [] }]
+      summary: Create stock reservation (row-locked, idempotent)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [warehouse_id, product_variant_id, quantity, owner_type, owner_id]
+              properties:
+                warehouse_id: { type: integer }
+                product_variant_id: { type: integer }
+                quantity: { type: integer, minimum: 1 }
+                owner_type: { type: string, enum: [cart, checkout, order] }
+                owner_id: { type: integer }
+                idempotency_key: { type: string }
+      responses:
+        '201': { description: Reservation created }
+        '422': { description: insufficient_stock }
+  /staff/inventory/purchase-orders:
+    post:
+      tags: [Procurement]
+      security: [{ sanctum: [] }]
+      summary: Create draft purchase order
+      responses:
+        '201': { description: PO created }
+  /staff/inventory/purchase-orders/{id}/submit:
+    post:
+      tags: [Procurement]
+      security: [{ sanctum: [] }]
+      summary: Submit PO (increases incoming only — not sellable)
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: { type: integer }
+      responses:
+        '200': { description: PO submitted }
+  /staff/inventory/goods-receipts:
+    post:
+      tags: [Procurement]
+      security: [{ sanctum: [] }]
+      summary: Post GRN — converts incoming to sellable on_hand
+      responses:
+        '201': { description: GRN posted }
+  /staff/inventory/transfers:
+    post:
+      tags: [Inventory]
+      security: [{ sanctum: [] }]
+      summary: Create inter-warehouse transfer
+      responses:
+        '201': { description: Transfer draft created }
+  /staff/inventory/replenishment-suggestions:
+    get:
+      tags: [Inventory]
+      security: [{ sanctum: [] }]
+      summary: Low-stock replenishment suggestions (incoming reduces need)
+      responses:
+        '200': { description: Suggestion list }

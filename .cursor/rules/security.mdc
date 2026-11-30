@@ -1,0 +1,14 @@
+---
+description: Security and permissions rules
+globs:
+alwaysApply: true
+---
+
+# Security
+
+- Secrets only in server env files; never `NEXT_PUBLIC_*` / `VITE_*` secrets.
+- CORS allowlist storefront + admin origins; credentials require explicit origins.
+- Enforce RBAC on the backend; UI hiding is not authorization.
+- Preserve CSRF/Sanctum protections for stateful SPA auth.
+- Do not disable auth, CSRF, or CORS “just to make local work”.
+- Audit sensitive admin actions in later phases.

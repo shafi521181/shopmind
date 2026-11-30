@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Track Your Order · ShopMind AI Lumière Atelier</title>
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+  <!-- Material Symbols Outlined -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <!-- Tailwind CSS v3 -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary": "#3e05c3",
+            "surface-container": "#efeeeb",
+            "inverse-surface": "#2f312f",
+            "on-secondary-fixed": "#341100",
+            "on-tertiary-fixed-variant": "#474746",
+            "outline": "#797587",
+            "on-secondary-container": "#5c2400",
+            "primary-fixed": "#e5deff",
+            "on-tertiary-container": "#cecbcb",
+            "outline-variant": "#c9c4d8",
+            "surface-container-high": "#e9e8e5",
+            "error": "#ba1a1a",
+            "surface-container-highest": "#e3e2e0",
+            "on-secondary": "#ffffff",
+            "surface-bright": "#faf9f6",
+            "on-surface-variant": "#484555",
+            "on-tertiary": "#ffffff",
+            "surface-tint": "#5e3ee1",
+            "secondary-fixed-dim": "#ffb690",
+            "surface-container-lowest": "#ffffff",
+            "surface-variant": "#e3e2e0",
+            "secondary": "#9d4300",
+            "on-tertiary-fixed": "#1c1b1b",
+            "on-primary-fixed": "#1b0063",
+            "on-error-container": "#93000a",
+            "on-secondary-fixed-variant": "#783200",
+            "tertiary-fixed": "#e5e2e1",
+            "tertiary-container": "#575656",
+            "inverse-on-surface": "#f2f1ee",
+            "primary-container": "#5634d9",
+            "on-primary-fixed-variant": "#451ac9",
+            "secondary-fixed": "#ffdbca",
+            "secondary-container": "#fd761a",
+            "surface-container-low": "#f4f3f1",
+            "primary-fixed-dim": "#c9bfff",
+            "tertiary": "#3f3f3f",
+            "on-surface": "#1a1c1a",
+            "on-background": "#1a1c1a",
+            "surface": "#faf9f6",
+            "surface-dim": "#dbdad7",
+            "error-container": "#ffdad6",
+            "inverse-primary": "#c9bfff",
+            "on-error": "#ffffff",
+            "on-primary": "#ffffff",
+            "background": "#faf9f6",
+            "tertiary-fixed-dim": "#c8c6c5",
+            "on-primary-container": "#cfc6ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "3rem",
+            "space-lg": "1.5rem",
+            "margin-sm": "1.25rem",
+            "gutter": "1.5rem",
+            "gutter-sm": "1rem",
+            "space-xs": "0.25rem",
+            "space-xl": "2.5rem",
+            "space-sm": "0.5rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["Playfair Display"],
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-md": ["Playfair Display"],
+            "headline-sm": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "body-xl": ["Plus Jakarta Sans"],
+            "headline-xl-mobile": ["Playfair Display"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "price-display": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-xl": ["Playfair Display"],
+            "headline-2xl": ["Playfair Display"],
+            "label-md": ["Plus Jakarta Sans"],
+            "headline-2xl-mobile": ["Playfair Display"]
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+
+    .custom-scroll::-webkit-scrollbar {
+      height: 4px;
+      width: 4px;
+    }
+
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #c9c4d8;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+
+<body
+  class="bg-background text-on-surface font-['Plus_Jakarta_Sans'] antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+  <!-- ================= IMMUTABLE SHARED TOPNAV COMPONENT ================= -->
+  <div class="relative flex h-auto w-full flex-col bg-[#f9f9fb] group/design-root overflow-x-hidden"
+    style='font-family: "Be Vietnam Pro", "Noto Sans", sans-serif;'>
+    <div class="layout-container flex h-full grow flex-col">
+      <div class="px-6 lg:px-40 flex flex-1 justify-center py-5">
+        <div class="layout-content-container flex flex-col max-w-[960px] xl:max-w-[1280px] flex-1">
+        
+          <div class="flex flex-wrap gap-2 p-4">
+            <a class="text-[#605492] text-base font-medium leading-normal" href="#">Atelier Hub</a>
+            <span class="text-[#605492] text-base font-medium leading-normal">/</span>
+            <a class="text-[#605492] text-base font-medium leading-normal" href="#">Private Orders</a>
+            <span class="text-[#605492] text-base font-medium leading-normal">/</span>
+            <span class="text-[#110f1a] text-base font-medium leading-normal">Tracking #SM-2026-001284</span>
+          </div>
+          <div class="flex flex-wrap justify-between gap-3 p-4">
+            <div class="flex min-w-72 flex-col gap-3">
+              <p class="text-[#110f1a] text-4xl font-black leading-tight tracking-[-0.033em]">Track Your Order</p>
+              <p class="text-[#605492] text-base font-normal leading-normal">
+                Follow every tactile milestone of order SM-2026-001284, from artisan packaging in Dhaka to white-glove
+                doorstep handover.
+              </p>
+            </div>
+            <button
+              class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#eae8f2] text-[#110f1a] text-sm font-bold leading-normal tracking-[0.015em]">
+              <span class="truncate">Copy Order ID</span>
+            </button>
+          </div>
+          <div class="flex gap-3 p-3 overflow-x-hidden">
+            <div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#eae8f2] pl-2 pr-4">
+              <div class="text-[#110f1a]" data-icon="Barcode" data-size="20px" data-weight="regular">
+                <svg fill="currentColor" height="20px" viewbox="0 0 256 256" width="20px"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M232,48V88a8,8,0,0,1-16,0V56H184a8,8,0,0,1,0-16h40A8,8,0,0,1,232,48ZM72,200H40V168a8,8,0,0,0-16,0v40a8,8,0,0,0,8,8H72a8,8,0,0,0,0-16Zm152-40a8,8,0,0,0-8,8v32H184a8,8,0,0,0,0,16h40a8,8,0,0,0,8-8V168A8,8,0,0,0,224,160ZM32,96a8,8,0,0,0,8-8V56H72a8,8,0,0,0,0-16H32a8,8,0,0,0-8,8V88A8,8,0,0,0,32,96ZM80,80a8,8,0,0,0-8,8v80a8,8,0,0,0,16,0V88A8,8,0,0,0,80,80Zm104,88V88a8,8,0,0,0-16,0v80a8,8,0,0,0,16,0ZM144,80a8,8,0,0,0-8,8v80a8,8,0,0,0,16,0V88A8,8,0,0,0,144,80Zm-32,0a8,8,0,0,0-8,8v80a8,8,0,0,0,16,0V88A8,8,0,0,0,112,80Z">
+                  </path>
+                </svg>
+              </div>
+              <p class="text-[#110f1a] text-sm font-medium leading-normal">Ref: SM-2026-001284</p>
+            </div>
+            <div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#eae8f2] pl-2 pr-4">
+              <div class="text-[#110f1a]" data-icon="Package" data-size="20px" data-weight="regular">
+                <svg fill="currentColor" height="20px" viewbox="0 0 256 256" width="20px"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M223.68,66.15,135.68,18a15.88,15.88,0,0,0-15.36,0l-88,48.17a16,16,0,0,0-8.32,14v95.64a16,16,0,0,0,8.32,14l88,48.17a15.88,15.88,0,0,0,15.36,0l88-48.17a16,16,0,0,0,8.32-14V80.18A16,16,0,0,0,223.68,66.15ZM128,32l80.34,44-29.77,16.3-80.35-44ZM128,120,47.66,76l33.9-18.56,80.34,44ZM40,90l80,43.78v85.79L40,175.82Zm176,85.78h0l-80,43.79V133.82l32-17.51V152a8,8,0,0,0,16,0V107.55L216,90v85.77Z">
+                  </path>
+                </svg>
+              </div>
+              <p class="text-[#110f1a] text-sm font-medium leading-normal">Status: Packing in Atelier</p>
+            </div>
+            <div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#eae8f2] pl-2 pr-4">
+              <div class="text-[#110f1a]" data-icon="CurrencyCircleDollar" data-size="20px" data-weight="regular">
+                <svg fill="currentColor" height="20px" viewbox="0 0 256 256" width="20px"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm40-68a28,28,0,0,1-28,28h-4v8a8,8,0,0,1-16,0v-8H104a8,8,0,0,1,0-16h36a12,12,0,0,0,0-24H116a28,28,0,0,1,0-56h4V72a8,8,0,0,1,16,0v8h16a8,8,0,0,1,0,16H116a12,12,0,0,0,0,24h24A28,28,0,0,1,168,148Z">
+                  </path>
+                </svg>
+              </div>
+              <p class="text-[#110f1a] text-sm font-medium leading-normal">Payment: Cash/POS on Delivery (৳49,360)</p>
+            </div>
+            <div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-[#eae8f2] pl-2 pr-4">
+              <div class="text-[#110f1a]" data-icon="Clock" data-size="20px" data-weight="regular">
+                <svg fill="currentColor" height="20px" viewbox="0 0 256 256" width="20px"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z">
+                  </path>
+                </svg>
+              </div>
+              <p class="text-[#110f1a] text-sm font-medium leading-normal">Est. Delivery: Today by 5:30 PM</p>
+            </div>
+          </div>
+          <div class="flex flex-col gap-3 p-4">
+            <div class="flex gap-6 justify-between">
+              <p class="text-[#110f1a] text-base font-medium leading-normal">Atelier Fulfillment Progress</p>
+              <p class="text-[#110f1a] text-sm font-normal leading-normal">42%</p>
+            </div>
+            <div class="rounded bg-[#d6d2e5]">
+              <div class="h-2 rounded bg-[#5534d9]" style="width: 42%;"></div>
+            </div>
+            <p class="text-[#605492] text-sm font-normal leading-normal">Current Stage: Precision Packing &amp; Tamper
+              Sealing (Gulshan Hub)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ================= END SHARED TOPNAV COMPONENT ================= -->
+  <!-- ================= HIGH-FIDELITY DETAILED TRACKING EXPERIENCE ================= -->
+  <main class="w-full max-w-[1360px] mx-auto px-6 lg:px-12 pb-24 pt-2">
+    <!-- Overview Bar & Telemetry HUD Strip -->
+    <div class="mb-8 rounded-xl bg-surface-container-lowest border border-outline-variant/50 p-6 shadow-sm">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-surface-container pb-5">
+        <div class="flex items-center gap-3">
+          <span class="inline-flex size-3 rounded-full bg-emerald-500 animate-ping"></span>
+          <span class="text-xs uppercase tracking-widest font-semibold text-primary">Real-Time Atelier Fulfillment
+            Telemetry</span>
+          <span class="text-xs text-on-surface-variant">• Server Sync: 12 seconds ago</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-xs font-semibold px-2.5 py-1 rounded bg-surface-container text-tertiary">Dhaka Gulshan Hub
+            Alpha</span>
+          <span class="text-xs font-semibold px-2.5 py-1 rounded bg-primary-fixed text-on-primary-fixed">Tier 1 Bespoke
+            Dispatch</span>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 pt-5">
+        <div>
+          <p class="text-xs font-medium text-on-surface-variant uppercase tracking-wider">Order Reference</p>
+          <div class="flex items-center gap-1.5 mt-1">
+            <span class="font-bold text-sm text-on-surface">SM-2026-001284</span>
+            <button class="text-primary hover:text-primary-container"
+              onclick="navigator.clipboard.writeText('SM-2026-001284')" title="Copy ID">
+              <span class="material-symbols-outlined text-[16px]">content_copy</span>
+            </button>
+          </div>
+        </div>
+        <div>
+          <p class="text-xs font-medium text-on-surface-variant uppercase tracking-wider">Order Placed</p>
+          <p class="font-semibold text-sm text-on-surface mt-1">11 Nov 2026, 11:24 AM</p>
+        </div>
+        <div>
+          <p class="text-xs font-medium text-on-surface-variant uppercase tracking-wider">Fulfillment State</p>
+          <div
+            class="inline-flex items-center gap-1.5 mt-1 px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-xs font-semibold border border-emerald-200">
+            <span class="size-1.5 rounded-full bg-emerald-600"></span>
+            Packing in Atelier
+          </div>
+        </div>
+        <div>
+          <p class="text-xs font-medium text-on-surface-variant uppercase tracking-wider">Payment Method</p>
+          <div
+            class="inline-flex items-center gap-1.5 mt-1 px-2 py-0.5 rounded-full bg-amber-50 text-amber-900 text-xs font-semibold border border-amber-200">
+            <span>৳49,360 Due on Door</span>
+          </div>
+        </div>
+        <div class="lg:col-span-2">
+          <p class="text-xs font-medium text-on-surface-variant uppercase tracking-wider">Guaranteed Window</p>
+          <div class="flex items-center gap-2 mt-1">
+            <span class="material-symbols-outlined text-primary text-[20px]">electric_moped</span>
+            <p class="font-bold text-sm text-on-surface">Today, by 5:30 PM <span
+                class="text-xs font-normal text-on-surface-variant">(Gulshan 3H VIP)</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- MAIN TWO COLUMN SPLIT (65% Left / 35% Right) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- ================= LEFT COLUMN: 65% (8 OF 12 COLS) ================= -->
+      <div class="lg:col-span-8 space-y-8">
+        <!-- Interactive Visual Fulfillment Timeline Centerpiece -->
+        <section class="rounded-xl bg-surface-container-lowest border border-outline-variant/60 p-6 md:p-8 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-6 pb-4 border-b border-surface-container">
+            <div>
+              <h3 class="font-['Playfair_Display'] text-2xl font-bold text-on-surface">Artisan Telemetry Lifecycle</h3>
+              <p class="text-sm text-on-surface-variant mt-0.5">End-to-end custody audit from our Gulshan Flagship to
+                your doorstep.</p>
+            </div>
+            <span
+              class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full bg-primary-fixed/60 text-on-primary-fixed border border-primary-fixed-dim">
+              <span class="material-symbols-outlined text-[16px] text-primary">verified</span>
+              Cryptographic Seal Active
+            </span>
+          </div>
+          <div
+            class="relative pl-3 md:pl-6 space-y-8 before:absolute before:left-[19px] md:before:left-[31px] before:top-3 before:bottom-3 before:w-[2px] before:bg-surface-container-high">
+            <!-- Milestone 01: Completed -->
+            <div class="relative flex items-start gap-4 md:gap-6 group">
+              <div
+                class="relative z-10 flex size-8 md:size-10 shrink-0 items-center justify-center rounded-full bg-emerald-600 text-white shadow-sm ring-4 ring-surface-container-lowest">
+                <span class="material-symbols-outlined text-base md:text-lg">check</span>
+              </div>
+              <div class="flex-1 pt-1">
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h4 class="text-sm md:text-base font-bold text-on-surface">Milestone 01: Order Placed &amp;
+                    Authenticated</h4>
+                  <span class="text-xs font-medium text-on-surface-variant">11 Nov · 11:24 AM</span>
+                </div>
+                <p class="text-xs md:text-sm text-on-surface-variant mt-1">Transaction recorded and verified against
+                  Dhaka reserve inventory under VIP priority reservation.</p>
+              </div>
+            </div>
+            <!-- Milestone 02: Completed -->
+            <div class="relative flex items-start gap-4 md:gap-6 group">
+              <div
+                class="relative z-10 flex size-8 md:size-10 shrink-0 items-center justify-center rounded-full bg-emerald-600 text-white shadow-sm ring-4 ring-surface-container-lowest">
+                <span class="material-symbols-outlined text-base md:text-lg">verified_user</span>
+              </div>
+              <div class="flex-1 pt-1">
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h4 class="text-sm md:text-base font-bold text-on-surface">Milestone 02: Atelier Curatorial Inspection
+                  </h4>
+                  <span class="text-xs font-medium text-on-surface-variant">11 Nov · 11:45 AM</span>
+                </div>
+                <p class="text-xs md:text-sm text-on-surface-variant mt-1">
+                  Serial numbers verified for Sony WH-1000XM5 (<span
+                    class="font-mono text-tertiary">#XM5-BD-89021</span>) and full tactile leather patina check passed
+                  for Tannery 1952 Daypack.
+                </p>
+              </div>
+            </div>
+            <!-- Milestone 03: ACTIVE CURRENT STEP -->
+            <div class="relative flex items-start gap-4 md:gap-6">
+              <div
+                class="relative z-10 flex size-8 md:size-10 shrink-0 items-center justify-center rounded-full bg-primary-container text-white shadow-md ring-4 ring-primary-fixed">
+                <span class="material-symbols-outlined text-base md:text-lg animate-spin"
+                  style="animation-duration: 4s;">settings</span>
+              </div>
+              <div class="flex-1 p-4 rounded-xl bg-surface-container-low border border-primary-fixed-dim/60 shadow-sm">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span
+                      class="px-2 py-0.5 rounded text-[10px] uppercase font-bold tracking-wider bg-primary text-white">Active
+                      Milestone</span>
+                    <h4 class="text-sm md:text-base font-bold text-on-surface">Milestone 03: Precision Packing &amp;
+                      Tamper Sealing</h4>
+                  </div>
+                  <span class="text-xs font-bold text-primary">In Progress · 12:15 PM</span>
+                </div>
+                <p class="text-xs md:text-sm text-on-surface mt-2 leading-relaxed">
+                  Handcrafted protective linen wrapping in progress at Gulshan Hub. Climate buffer pads and wax
+                  micro-seal placed on internal casing.
+                </p>
+                <!-- Live Visual Progress Sub-card -->
+                <div class="mt-4 pt-3 border-t border-outline-variant/40 flex items-center justify-between">
+                  <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-primary text-[18px]">inventory_2</span>
+                    <span class="text-xs text-on-surface-variant font-medium">Box 1 of 1 · Tamper Strip #TS-99201</span>
+                  </div>
+                  <span class="text-xs font-semibold text-primary">Est. Completion: 12:45 PM</span>
+                </div>
+              </div>
+            </div>
+            <!-- Milestone 04: Upcoming -->
+            <div class="relative flex items-start gap-4 md:gap-6 opacity-75">
+              <div
+                class="relative z-10 flex size-8 md:size-10 shrink-0 items-center justify-center rounded-full bg-surface-container-high text-on-surface-variant ring-4 ring-surface-container-lowest">
+                <span class="material-symbols-outlined text-base md:text-lg">front_hand</span>
+              </div>
+              <div class="flex-1 pt-1">
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h4 class="text-sm md:text-base font-semibold text-on-surface">Milestone 04: Handover to White-Glove
+                    VIP Courier</h4>
+                  <span class="text-xs font-medium text-on-surface-variant">Est. 2:00 PM</span>
+                </div>
+                <p class="text-xs md:text-sm text-on-surface-variant mt-0.5">Assigned to courier concierge Farhan Kabir
+                  for individual vehicle compartment locking.</p>
+              </div>
+            </div>
+            <!-- Milestone 05: Upcoming -->
+            <div class="relative flex items-start gap-4 md:gap-6 opacity-70">
+              <div
+                class="relative z-10 flex size-8 md:size-10 shrink-0 items-center justify-center rounded-full bg-surface-container-high text-on-surface-variant ring-4 ring-surface-container-lowest">
+                <span class="material-symbols-outlined text-base md:text-lg">local_shipping</span>
+              </div>
+              <div class="flex-1 pt-1">
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h4 class="text-sm md:text-base font-semibold text-on-surface">Milestone 05: Transit via
+                    Climate-Controlled Vehicle</h4>
+                  <span class="text-xs font-medium text-on-surface-variant">Est. 3:15 PM</span>
+                </div>
+                <p class="text-xs md:text-sm text-on-surface-variant mt-0.5">Stabilized 22°C ambient environment for
+                  electronics and artisanal ceramic integrity.</p>
+              </div>
+            </div>
+            <!-- Milestone 06: Upcoming -->
+            <div class="relative flex items-start gap-4 md:gap-6 opacity-60">
+              <div
+                class="relative z-10 flex size-8 md:size-10 shrink-0 items-center justify-center rounded-full bg-surface-container-high text-on-surface-variant ring-4 ring-surface-container-lowest">
+                <span class="material-symbols-outlined text-base md:text-lg">near_me</span>
+              </div>
+              <div class="flex-1 pt-1">
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h4 class="text-sm md:text-base font-semibold text-on-surface">Milestone 06: Out for Doorstep Delivery
+                    (Gulshan-2)</h4>
+                  <span class="text-xs font-medium text-on-surface-variant">Est. 4:45 PM</span>
+                </div>
+                <p class="text-xs md:text-sm text-on-surface-variant mt-0.5">Entering Diplomatic Enclave zone. Automated
+                  arrival call dispatched to recipient.</p>
+              </div>
+            </div>
+            <!-- Milestone 07: Upcoming Handover -->
+            <div class="relative flex items-start gap-4 md:gap-6 opacity-50">
+              <div
+                class="relative z-10 flex size-8 md:size-10 shrink-0 items-center justify-center rounded-full bg-surface-container-high text-on-surface-variant ring-4 ring-surface-container-lowest">
+                <span class="material-symbols-outlined text-base md:text-lg">how_to_reg</span>
+              </div>
+              <div class="flex-1 pt-1">
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h4 class="text-sm md:text-base font-semibold text-on-surface">Milestone 07: Doorstep Verification
+                    &amp; Handover</h4>
+                  <span class="text-xs font-medium text-on-surface-variant">Est. 5:30 PM</span>
+                </div>
+                <p class="text-xs md:text-sm text-on-surface-variant mt-0.5">Security PIN exchange and POS card/cash
+                  settlement at Apt 6-A.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Courier & Dedicated Transit Telemetry Card -->
+        <section class="rounded-xl bg-surface-container-lowest border border-outline-variant/60 p-6 md:p-8 shadow-sm">
+          <div class="flex items-center justify-between pb-4 mb-6 border-b border-surface-container">
+            <div>
+              <h3 class="font-['Playfair_Display'] text-xl font-bold text-on-surface">Shipment &amp; Courier Vehicle
+                Details</h3>
+              <p class="text-xs text-on-surface-variant mt-0.5">Assigned white-glove executive and climate transit
+                telemetry.</p>
+            </div>
+            <span class="px-2.5 py-1 text-xs font-semibold rounded bg-surface-container text-tertiary">Fleet Unit
+              04</span>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Courier Profile Card -->
+            <div
+              class="p-4 rounded-xl bg-surface-container-low border border-outline-variant/40 flex items-start gap-4">
+              <div class="size-16 rounded-full overflow-hidden shrink-0 border-2 border-primary-fixed">
+                <img class="w-full h-full object-cover"
+                  data-alt="A distinguished South Asian delivery concierge professional in crisp minimalist atelier attire, smiling warmly against a clean modern neutral studio backdrop with soft natural lighting and sophisticated luxury tones."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiQrYne3_tXQOrVKREiy-w72pYsiut5Um1fo5hipm2INy3YRmzilzYjlgYXmy_yLof3fek5wIXYN_kOEVEIvirYpQXSBxrO4dbuP3jz72DHgk3EpE_dUPtkWUcwWZmvcfA5yc-vC5UKR3tQR4X7iINeLq_-ko46VwELmIOvoaqE3l03Qb0B7EYdBNzGdUaM75vepH8T_YWSWJ-Z2W9JmD1hEPvNlMAMj9eKrNv5jM" />
+              </div>
+              <div class="space-y-1">
+                <div class="flex items-center gap-1.5">
+                  <h4 class="font-bold text-sm text-on-surface">Farhan Kabir</h4>
+                  <span class="material-symbols-outlined text-[16px] text-primary"
+                    title="Certified Diplomatic Delivery Driver">verified</span>
+                </div>
+                <p class="text-xs text-on-surface-variant font-mono">Courier ID: BD-GUL-8821</p>
+                <div class="flex items-center gap-1 text-xs text-tertiary">
+                  <span class="material-symbols-outlined text-[14px] text-amber-600">star</span>
+                  <span class="font-semibold text-on-surface">4.98</span>
+                  <span>(1,420+ Luxury Handled)</span>
+                </div>
+                <div class="pt-2 flex items-center gap-2">
+                  <button
+                    class="inline-flex items-center gap-1 px-3 py-1 rounded-lg bg-primary-container text-white text-xs font-semibold hover:bg-primary transition-colors">
+                    <span class="material-symbols-outlined text-[14px]">phone_in_talk</span>
+                    Direct Call
+                  </button>
+                  <button
+                    class="inline-flex items-center gap-1 px-3 py-1 rounded-lg bg-surface-container text-on-surface text-xs font-medium hover:bg-surface-container-high transition-colors">
+                    <span class="material-symbols-outlined text-[14px]">chat</span>
+                    Direct SMS
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- Vehicle & Security PIN Box -->
+            <div
+              class="p-4 rounded-xl bg-surface-container-low border border-outline-variant/40 flex flex-col justify-between space-y-4">
+              <div>
+                <p class="text-xs uppercase font-semibold text-on-surface-variant tracking-wider">Assigned Vehicle</p>
+                <p class="font-bold text-sm text-on-surface mt-1">Climate-Controlled Electric Transit Van</p>
+                <p class="text-xs text-on-surface-variant font-mono mt-0.5">Reg: Dhaka Metro-Cha 11-4092</p>
+              </div>
+              <div
+                class="p-3 rounded-lg bg-surface-container-lowest border border-outline-variant/60 flex items-center justify-between">
+                <div>
+                  <span
+                    class="text-[11px] font-semibold text-on-surface-variant uppercase tracking-wider block">Handover
+                    Safety PIN</span>
+                  <span class="font-mono text-lg font-bold tracking-widest text-primary">8491</span>
+                </div>
+                <div class="text-right">
+                  <span class="inline-block text-[11px] text-tertiary bg-surface-container px-2 py-0.5 rounded">Present
+                    at Gate</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Telemetry Specs Bar -->
+          <div class="mt-4 pt-4 border-t border-surface-container grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+            <div class="p-2 rounded bg-surface-bright border border-surface-container">
+              <span class="text-[11px] text-on-surface-variant block">Compartment Temp</span>
+              <span class="text-xs font-bold text-on-surface">21.8°C (Optimal)</span>
+            </div>
+            <div class="p-2 rounded bg-surface-bright border border-surface-container">
+              <span class="text-[11px] text-on-surface-variant block">Relative Humidity</span>
+              <span class="text-xs font-bold text-on-surface">46% (Preservation)</span>
+            </div>
+            <div class="p-2 rounded bg-surface-bright border border-surface-container">
+              <span class="text-[11px] text-on-surface-variant block">Shock Sensor Delta</span>
+              <span class="text-xs font-bold text-emerald-700">0.02G (Smooth)</span>
+            </div>
+            <div class="p-2 rounded bg-surface-bright border border-surface-container">
+              <span class="text-[11px] text-on-surface-variant block">Tamper Protocol</span>
+              <span class="text-xs font-bold text-primary">Biometric Latch</span>
+            </div>
+          </div>
+        </section>
+        <!-- Detailed Activity Feed ('Latest Updates') -->
+        <section class="rounded-xl bg-surface-container-lowest border border-outline-variant/60 p-6 md:p-8 shadow-sm">
+          <div class="flex items-center justify-between pb-4 mb-4 border-b border-surface-container">
+            <h3 class="font-['Playfair_Display'] text-xl font-bold text-on-surface">Atelier Telemetry Feed</h3>
+            <span class="text-xs text-on-surface-variant font-mono">FEED SYNC · 11 NOV 2026</span>
+          </div>
+          <div class="space-y-4">
+            <div class="flex items-start gap-4 pb-3 border-b border-surface-container-high/40">
+              <span class="font-mono text-xs font-bold text-primary shrink-0 w-16 pt-0.5">12:15 PM</span>
+              <div class="space-y-0.5">
+                <p class="text-xs font-bold text-on-surface">Gulshan Atelier Packaging Station</p>
+                <p class="text-xs text-on-surface-variant">Temperature-controlled air-bubble and custom linen wrapping
+                  applied to Studio Dhaka Ceramic Lamps &amp; Sony WH-1000XM5.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 pb-3 border-b border-surface-container-high/40">
+              <span class="font-mono text-xs font-bold text-tertiary shrink-0 w-16 pt-0.5">11:45 AM</span>
+              <div class="space-y-0.5">
+                <p class="text-xs font-bold text-on-surface">Curatorial QC Desk (Dhaka Central)</p>
+                <p class="text-xs text-on-surface-variant">Serial #XM5-BD-89021 logged into warranty ledger. Tannery
+                  1952 full-grain bridle leather waxed and moisture-sealed.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <span class="font-mono text-xs font-bold text-tertiary shrink-0 w-16 pt-0.5">11:24 AM</span>
+              <div class="space-y-0.5">
+                <p class="text-xs font-bold text-on-surface">ShopMind AI Order Ledger</p>
+                <p class="text-xs text-on-surface-variant">Order authenticated under guest profile Tanvir Ahmed
+                  Chowdhury with Gulshan 3-Hour VIP delivery route pre-reserved.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Contextual Order Actions Grid -->
+        <section class="rounded-xl bg-surface-container-lowest border border-outline-variant/60 p-6 shadow-sm">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-on-surface-variant mb-4">Contextual Order Controls
+          </h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <button
+              class="flex items-center justify-between p-3.5 rounded-lg border border-outline-variant/60 bg-surface-container-low hover:bg-surface-container transition text-left group">
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-tertiary group-hover:text-primary">receipt_long</span>
+                <div>
+                  <p class="text-xs font-bold text-on-surface">Download VAT Invoice</p>
+                  <p class="text-[11px] text-on-surface-variant">Digital PDF with NBR Mushak-6.3</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-outline">arrow_forward</span>
+            </button>
+            <button
+              class="flex items-center justify-between p-3.5 rounded-lg border border-outline-variant/60 bg-surface-container-low hover:bg-surface-container transition text-left group">
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-tertiary group-hover:text-primary">edit_note</span>
+                <div>
+                  <p class="text-xs font-bold text-on-surface">Gate Instructions</p>
+                  <p class="text-[11px] text-on-surface-variant">Update security intercom code</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-outline">arrow_forward</span>
+            </button>
+            <button
+              class="flex items-center justify-between p-3.5 rounded-lg border border-outline-variant/60 bg-surface-container-low hover:bg-surface-container transition text-left group">
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-tertiary group-hover:text-primary">schedule</span>
+                <div>
+                  <p class="text-xs font-bold text-on-surface">Reschedule Delivery</p>
+                  <p class="text-[11px] text-on-surface-variant">Shift slot or adjust recipient name</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-outline">arrow_forward</span>
+            </button>
+            <button
+              class="flex items-center justify-between p-3.5 rounded-lg border border-error/30 bg-red-50/50 hover:bg-red-50 transition text-left group">
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-error">cancel</span>
+                <div>
+                  <p class="text-xs font-bold text-error">Cancel Order</p>
+                  <p class="text-[11px] text-error/80">Available prior to dispatch (42m left)</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-error">arrow_forward</span>
+            </button>
+          </div>
+        </section>
+      </div>
+      <!-- ================= RIGHT COLUMN: 35% (4 OF 12 COLS) ================= -->
+      <div class="lg:col-span-4 space-y-6">
+        <!-- Doorstep Payment Reminder Card (Hero Notice) -->
+        <div
+          class="rounded-xl bg-gradient-to-br from-amber-50 to-orange-50/50 border border-amber-200/80 p-6 shadow-sm">
+          <div class="flex items-start justify-between">
+            <span
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-amber-200/60 text-amber-900 text-xs font-bold uppercase tracking-wider">
+              <span class="material-symbols-outlined text-[16px]">payments</span>
+              Payment on Delivery
+            </span>
+            <span class="text-xs text-amber-900/70 font-semibold">Unpaid</span>
+          </div>
+          <div class="mt-4">
+            <span class="text-xs text-on-surface-variant block font-medium">Total Amount Due to Courier</span>
+            <div class="flex items-baseline gap-1 mt-0.5">
+              <span
+                class="font-['Plus_Jakarta_Sans'] text-3xl font-extrabold text-on-surface tracking-tight">৳49,360</span>
+              <span class="text-xs text-on-surface-variant">BDT (Inc. All VAT &amp; Duties)</span>
+            </div>
+          </div>
+          <div class="mt-4 pt-4 border-t border-amber-200/60 space-y-2">
+            <p class="text-xs font-semibold text-on-surface">Supported Doorstep Settlement Options:</p>
+            <div class="grid grid-cols-3 gap-2 text-center text-xs">
+              <div
+                class="p-2 rounded bg-white/80 border border-amber-200/60 font-medium text-on-surface flex flex-col items-center gap-1">
+                <span class="material-symbols-outlined text-[18px] text-tertiary">local_atm</span>
+                Exact Cash
+              </div>
+              <div
+                class="p-2 rounded bg-white/80 border border-amber-200/60 font-medium text-on-surface flex flex-col items-center gap-1">
+                <span class="material-symbols-outlined text-[18px] text-tertiary">qr_code_2</span>
+                bKash / Nagad
+              </div>
+              <div
+                class="p-2 rounded bg-white/80 border border-amber-200/60 font-medium text-on-surface flex flex-col items-center gap-1">
+                <span class="material-symbols-outlined text-[18px] text-tertiary">credit_card</span>
+                POS Card Tap
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Package Contents Summary -->
+        <section class="rounded-xl bg-surface-container-lowest border border-outline-variant/60 p-6 shadow-sm">
+          <div class="flex items-center justify-between pb-3 mb-4 border-b border-surface-container">
+            <div>
+              <h4 class="font-['Playfair_Display'] text-lg font-bold text-on-surface">Curated Package Contents</h4>
+              <p class="text-xs text-on-surface-variant">3 distinct items (4 units total)</p>
+            </div>
+            <span class="text-xs font-mono font-bold text-primary">#SM-PKG-01</span>
+          </div>
+          <div class="space-y-4">
+            <!-- Item 1 -->
+            <div class="flex items-center gap-3">
+              <div
+                class="size-14 rounded-lg overflow-hidden shrink-0 bg-surface-container border border-outline-variant/40">
+                <img class="w-full h-full object-cover"
+                  data-alt="Close up product photography of sleek matte black Sony WH-1000XM5 wireless premium noise-cancelling headphones resting on an organic sandstone pedestal with subtle ambient shadows in a high-end luxury editorial aesthetic."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTshdu4SC2skUeLRWxKxceLw-_GSzTa5VJWTp48oJr1r0U4aoQB4sUn65B3FOa36r4fLNCaVlQjfSIBjel8h1fKu4V8cq6RIjbOh506WlqBJpJiIuIiCRHJ1QDfYWEFbplEcwV-vy5Xn2R9lucPiOQUN53zMvIEUUp4vP0WvEJBeJHm7aDvcpfBwltqH4u0wzMSEF3R4lgXQAL--kYJk634e4JmMh5DZEcmktI0Xs" />
+              </div>
+              <div class="flex-1 min-w-0">
+                <h5 class="text-xs font-bold text-on-surface truncate">Sony WH-1000XM5 Wireless</h5>
+                <p class="text-[11px] text-on-surface-variant">Color: Midnight Black · 1 Year Warranty</p>
+                <p class="text-xs font-bold text-on-surface mt-0.5">৳36,500 <span
+                    class="text-xs font-normal text-on-surface-variant">× 1 unit</span></p>
+              </div>
+            </div>
+            <!-- Item 2 -->
+            <div class="flex items-center gap-3">
+              <div
+                class="size-14 rounded-lg overflow-hidden shrink-0 bg-surface-container border border-outline-variant/40">
+                <img class="w-full h-full object-cover"
+                  data-alt="Studio catalog shot of handcrafted full-grain caramel brown leather daypack bag with refined brass hardware, placed against an ivory architectural textured plaster background in natural warm studio illumination."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaZePFKvFgkFA1eS_G1yFYRpPHJtQ0om5Zk183-ewisDzKxdycQYh1kMujIVU-cblFjiuiOZcVGIV1jh6cGCm-TwJ0EU9aEEbbFiKiaU_KiYxkpwnRD5xXW2_96MyKuJ2SiCPX4DxmAk0wgtQ9UZAWPEOKSrdzzrTpHQcrNxS2Z5n4wFLlTpT_9NL9Ss4pv8AfVfSY544cp8t77lCE0VmlSYuEiQh3d6SNT3U6PS0" />
+              </div>
+              <div class="flex-1 min-w-0">
+                <h5 class="text-xs font-bold text-on-surface truncate">Tannery 1952 Heritage Daypack</h5>
+                <p class="text-[11px] text-on-surface-variant">Color: Cognac Hide · Artisan Hand-stitched</p>
+                <p class="text-xs font-bold text-on-surface mt-0.5">৳8,460 <span
+                    class="text-xs font-normal text-on-surface-variant">× 1 unit</span></p>
+              </div>
+            </div>
+            <!-- Item 3 -->
+            <div class="flex items-center gap-3">
+              <div
+                class="size-14 rounded-lg overflow-hidden shrink-0 bg-surface-container border border-outline-variant/40">
+                <img class="w-full h-full object-cover"
+                  data-alt="Minimalist artisanal ceramic table lamp featuring a tactile textured raw terracotta base and warm linen shade, emitting a soft calming ambient light in a luxury Scandinavian interior setting."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTCbyLOpPpfr3Fmm_ssZNiByC2pRdYy_M7OsFKIq2hsTgLnOfFiQPlA8psRKRniD96RyQxMQ_rtaWArLQGRVLeypSElU68CwHFVzUrgxBhNELPLkOt0qpCOX-afIjYDXuaRG1jPTaUNIeRIRJsQaRTNGJra2orhHLDV85XTIQ_JeY1cx0EIHOzI3pvcQnRY0By8AVhMk79sOAGPj2KFeb3gmqB-mve3nZJhaXKBOI" />
+              </div>
+              <div class="flex-1 min-w-0">
+                <h5 class="text-xs font-bold text-on-surface truncate">Studio Dhaka Raw Ceramic Lamp</h5>
+                <p class="text-[11px] text-on-surface-variant">Hand-thrown Terracotta · Warm White</p>
+                <p class="text-xs font-bold text-on-surface mt-0.5">৳4,400 <span
+                    class="text-xs font-normal text-on-surface-variant">× 2 units (৳2,200 ea)</span></p>
+              </div>
+            </div>
+          </div>
+          <!-- Total Calculation breakdown -->
+          <div class="mt-4 pt-4 border-t border-surface-container space-y-1.5 text-xs text-on-surface-variant">
+            <div class="flex justify-between">
+              <span>Items Subtotal</span>
+              <span class="text-on-surface font-medium">৳49,360</span>
+            </div>
+            <div class="flex justify-between">
+              <span>VIP Courier Freight (Gulshan-2)</span>
+              <span class="text-emerald-700 font-bold">Complimentary</span>
+            </div>
+            <div class="flex justify-between font-bold text-on-surface pt-1 border-t border-surface-container text-sm">
+              <span>Payable on Arrival</span>
+              <span>৳49,360</span>
+            </div>
+          </div>
+        </section>
+        <!-- Delivery Destination & Security Protocols -->
+        <section class="rounded-xl bg-surface-container-lowest border border-outline-variant/60 p-6 shadow-sm">
+          <div class="flex items-center gap-2 pb-3 mb-3 border-b border-surface-container">
+            <span class="material-symbols-outlined text-primary text-[20px]">location_on</span>
+            <h4 class="font-['Playfair_Display'] text-base font-bold text-on-surface">Delivery Destination</h4>
+          </div>
+          <div class="space-y-3 text-xs">
+            <div>
+              <p class="font-bold text-sm text-on-surface">Tanvir Ahmed Chowdhury</p>
+              <p class="text-on-surface-variant mt-0.5">Apt 6-A, Lumière Heights</p>
+              <p class="text-on-surface-variant">House 14/B, Road 79, Gulshan-2</p>
+              <p class="text-on-surface-variant font-mono">Dhaka 1212, Bangladesh</p>
+            </div>
+            <!-- Gate Protocol Highlight -->
+            <div class="p-3 rounded-lg bg-surface-container-low border border-outline-variant/40 space-y-1">
+              <span class="font-semibold text-on-surface flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-[16px] text-tertiary">lock</span>
+                Security Gate Protocol:
+              </span>
+              <p class="text-on-surface-variant italic">
+                "Call upon arrival at security gate. Tell guard Captain Rafiq that delivery is for 6-A Lumière Atelier."
+              </p>
+            </div>
+          </div>
+        </section>
+        <!-- Real-Time Notification Preferences -->
+        <section class="rounded-xl bg-surface-container-lowest border border-outline-variant/60 p-6 shadow-sm">
+          <div class="flex items-center justify-between pb-3 mb-3 border-b border-surface-container">
+            <h4 class="font-['Playfair_Display'] text-base font-bold text-on-surface">Notification Channels</h4>
+            <span class="text-xs text-emerald-700 font-semibold">Active</span>
+          </div>
+          <div class="space-y-3">
+            <label class="flex items-center justify-between text-xs cursor-pointer">
+              <div class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-tertiary text-[18px]">sms</span>
+                <div>
+                  <p class="font-semibold text-on-surface">SMS Telemetry Dispatch</p>
+                  <p class="text-[11px] text-on-surface-variant">+880 01712 345678</p>
+                </div>
+              </div>
+              <input checked="" class="rounded border-outline text-primary focus:ring-primary size-4" type="checkbox" />
+            </label>
+            <label class="flex items-center justify-between text-xs cursor-pointer">
+              <div class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-emerald-600 text-[18px]">chat</span>
+                <div>
+                  <p class="font-semibold text-on-surface">WhatsApp Milestone Updates</p>
+                  <p class="text-[11px] text-on-surface-variant">Direct ping on courier approach</p>
+                </div>
+              </div>
+              <input checked="" class="rounded border-outline text-primary focus:ring-primary size-4" type="checkbox" />
+            </label>
+            <label class="flex items-center justify-between text-xs cursor-pointer">
+              <div class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-tertiary text-[18px]">mail</span>
+                <div>
+                  <p class="font-semibold text-on-surface">Digital Archive Receipt</p>
+                  <p class="text-[11px] text-on-surface-variant">tanvir.chowdhury@atelier.io</p>
+                </div>
+              </div>
+              <input checked="" class="rounded border-outline text-primary focus:ring-primary size-4" type="checkbox" />
+            </label>
+          </div>
+        </section>
+        <!-- VIP Concierge Support Card -->
+        <div class="rounded-xl bg-surface-container-high border border-outline-variant/60 p-5 shadow-sm text-center">
+          <div class="inline-flex size-10 items-center justify-center rounded-full bg-primary-fixed text-primary mb-2">
+            <span class="material-symbols-outlined text-[20px]">support_agent</span>
+          </div>
+          <h5 class="font-['Playfair_Display'] font-bold text-sm text-on-surface">Need Urgent Concierge Assistance?</h5>
+          <p class="text-xs text-on-surface-variant mt-1 mb-4 leading-relaxed">
+            Our atelier client liaisons are on standby for your bespoke delivery routing or special access clearances.
+          </p>
+          <div class="space-y-2">
+            <a class="flex items-center justify-center gap-2 w-full py-2.5 rounded-lg bg-on-surface text-surface text-xs font-bold hover:bg-tertiary transition-colors"
+              href="tel:+8809612000888">
+              <span class="material-symbols-outlined text-[16px]">call</span>
+              +880 9612 000 888 (Toll Free)
+            </a>
+            <button
+              class="flex items-center justify-center gap-2 w-full py-2.5 rounded-lg border border-outline-variant/80 bg-surface-container-lowest text-on-surface text-xs font-semibold hover:bg-surface transition-colors">
+              <span class="material-symbols-outlined text-[16px]">forum</span>
+              Initiate Concierge Live Chat
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <!-- Editorial Page Footer -->
+  <footer
+    class="border-t border-surface-container-high bg-surface-container-lowest py-8 text-center text-xs text-on-surface-variant">
+    <div class="max-w-[1360px] mx-auto px-6 flex flex-wrap items-center justify-between gap-4">
+      <p>© 2026 ShopMind AI · Lumière Atelier Bengal. All Rights Reserved. Cryptographic Telemetry Node #BD-DAC-01.</p>
+      <div class="flex items-center gap-6">
+        <a class="hover:text-primary" href="#">Fulfillment Policy</a>
+        <a class="hover:text-primary" href="#">Tamper Guarantee</a>
+        <a class="hover:text-primary" href="#">NBR Mushak Verification</a>
+        <a class="hover:text-primary" href="#">Client Concierge</a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

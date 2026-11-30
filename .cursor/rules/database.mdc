@@ -1,0 +1,13 @@
+---
+description: Database conventions for ShopMind AI
+globs: backend/database/**/*,backend/app/Models/**/*
+alwaysApply: false
+---
+
+# Database
+
+- MySQL 8.4 is the authoritative transactional store.
+- Use migrations for all schema changes; no manual prod schema edits.
+- Prefer explicit foreign keys, indexes for lookup/filter columns, and soft deletes only when domain requires.
+- Do not store authoritative stock or payment status only in frontend state.
+- COD delivery status must remain distinct from COD payment collection status.

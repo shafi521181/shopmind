@@ -1,0 +1,12 @@
+---
+description: Git and documentation conventions
+globs:
+alwaysApply: true
+---
+
+# Git & documentation
+
+- Do not commit `.env`, keys, `node_modules`, `vendor`, `.next`, or `dist`.
+- Update architecture docs when structure, ports, or conventions change.
+- Keep `/Design` untouched in commits unless the user explicitly requests Design changes (default: never).
+- Commit only when the user asks.

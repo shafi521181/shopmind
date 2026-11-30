@@ -1,0 +1,73 @@
+openapi: 3.0.3
+info:
+  title: ShopMind AI — B2B & POS (Phase 21)
+  version: 1.0.0
+servers:
+  - url: /api/v1
+paths:
+  /staff/b2b/companies:
+    get:
+      summary: List corporate accounts
+      security: [{ sanctum: [] }]
+      responses:
+        '200': { description: OK }
+    post:
+      summary: Create corporate account
+      security: [{ sanctum: [] }]
+      responses:
+        '201': { description: Created }
+  /staff/b2b/rfqs:
+    post:
+      summary: Submit RFQ (buyer_po_reference is buyer PO, not supplier procurement)
+      security: [{ sanctum: [] }]
+      responses:
+        '201': { description: Created }
+  /staff/b2b/rfqs/{rfq}/quotations:
+    post:
+      summary: Build quotation from RFQ
+      security: [{ sanctum: [] }]
+      responses:
+        '201': { description: Created }
+  /staff/b2b/quotations/{quotation}/approve:
+    post:
+      summary: Approve quotation
+      security: [{ sanctum: [] }]
+      responses:
+        '200': { description: OK }
+  /staff/b2b/quotations/{quotation}/convert:
+    post:
+      summary: Idempotent quotation-to-order conversion with credit-limit check
+      security: [{ sanctum: [] }]
+      responses:
+        '201': { description: Created }
+        '422': { description: Credit limit or workflow error }
+  /staff/finance/companies/{company}/credit-limit:
+    post:
+      summary: Set corporate credit limit
+      security: [{ sanctum: [] }]
+      responses:
+        '200': { description: OK }
+  /staff/pos/registers:
+    post:
+      summary: Create POS register
+      security: [{ sanctum: [] }]
+      responses:
+        '201': { description: Created }
+  /staff/pos/carts/{cart}/checkout:
+    post:
+      summary: POS checkout with shared inventory + payment recording
+      security: [{ sanctum: [] }]
+      responses:
+        '201': { description: Created }
+  /staff/pos/offline/sync:
+    post:
+      summary: Sync offline event (rejects if inventory/payment revalidation fails)
+      security: [{ sanctum: [] }]
+      responses:
+        '201': { description: Applied }
+        '422': { description: Rejected with reason }
+components:
+  securitySchemes:
+    sanctum:
+      type: http
+      scheme: bearer

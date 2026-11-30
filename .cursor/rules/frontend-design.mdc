@@ -1,0 +1,14 @@
+---
+description: Storefront and admin design fidelity rules
+globs: storefront/**/*.{ts,tsx,css},admin/**/*.{ts,tsx,css}
+alwaysApply: false
+---
+
+# Frontend design fidelity
+
+- Canonical brand: **ShopMind AI**. Do not introduce Lumière Atelier as a legal entity unless configured.
+- Approved colors: Warm Ivory `#FAF9F6`, White `#FFFFFF`, Soft Cream `#F3F0E9`, Charcoal `#171717`, Gray `#666666`, Border `#E8E6E1`, AI Violet `#5634D9`, Soft Violet `#F2EFFF`, Promo Orange `#F97316`, Success `#16835D`, Error `#C83B3B`.
+- Typography: Manrope (UI) + DM Serif Display (editorial) + Bangla fallbacks.
+- Follow Phase 00 audits and `docs/architecture/frontend-implementation-blueprint.md`.
+- Accessible semantic HTML; real `alt` text; visible focus; no `user-scalable=no`.
+- Do not ship Tailwind CDN or remote Stitch hotlinked images in production.

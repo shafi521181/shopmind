@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="web_standard" name="shell-type" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <style>
+    @layer base {
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        overscroll-behavior: none;
+      }
+
+      main>:first-child {
+        margin-top: 0 !important;
+      }
+
+      main>:last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script
+    id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "inverse-primary": "#c9bfff", "background": "#faf9f6", "on-primary-container": "#cfc6ff", "secondary-container": "#fd761a", "on-secondary": "#ffffff", "on-tertiary": "#ffffff", "tertiary-fixed-dim": "#c8c6c5", "on-error": "#ffffff", "secondary-fixed-dim": "#ffb690", "on-error-container": "#93000a", "surface-dim": "#dbdad7", "tertiary-fixed": "#e5e2e1", "secondary-fixed": "#ffdbca", "error-container": "#ffdad6", "on-surface-variant": "#484555", "on-primary": "#ffffff", "on-surface": "#1a1c1a", "on-tertiary-container": "#cecbcb", "on-secondary-fixed-variant": "#783200", "tertiary-container": "#575656", "primary": "#3e05c3", "surface-bright": "#faf9f6", "tertiary": "#3f3f3f", "on-primary-fixed": "#1b0063", "on-secondary-container": "#5c2400", "surface-variant": "#e3e2e0", "surface-container-highest": "#e3e2e0", "primary-fixed": "#e5deff", "secondary": "#9d4300", "outline": "#797587", "error": "#ba1a1a", "surface-tint": "#5e3ee1", "surface-container": "#efeeeb", "on-secondary-fixed": "#341100", "surface-container-lowest": "#ffffff", "on-tertiary-fixed-variant": "#474746", "primary-container": "#5634d9", "surface-container-low": "#f4f3f1", "surface-container-high": "#e9e8e5", "outline-variant": "#c9c4d8", "surface": "#faf9f6", "on-tertiary-fixed": "#1c1b1b", "inverse-surface": "#2f312f", "on-primary-fixed-variant": "#451ac9", "primary-fixed-dim": "#c9bfff", "inverse-on-surface": "#f2f1ee", "on-background": "#1a1c1a" }, borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" }, spacing: { "margin-sm": "1.25rem", "space-lg": "1.5rem", "space-sm": "0.5rem", "space-xs": "0.25rem", gutter: "1.5rem", "gutter-sm": "1rem", "space-md": "1rem", margin: "3rem", "space-xl": "2.5rem" }, fontFamily: { "headline-xl": ["Playfair Display"], "headline-sm": ["Playfair Display"], "body-xl": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-lg": ["Playfair Display"], "headline-2xl": ["Playfair Display"], "headline-xl-mobile": ["Playfair Display"], "price-display": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-md": ["Playfair Display"], "label-sm": ["Plus Jakarta Sans"], "headline-2xl-mobile": ["Playfair Display"], "headline-lg-mobile": ["Playfair Display"], "label-md": ["Plus Jakarta Sans"] }, fontSize: { "headline-xl": ["40px", { lineHeight: "48px", letterSpacing: "-0.015em", fontWeight: "600" }], "headline-sm": ["20px", { lineHeight: "28px", letterSpacing: "0em", fontWeight: "600" }], "body-xl": ["18px", { lineHeight: "28px", letterSpacing: "-0.005em", fontWeight: "400" }], "body-lg": ["16px", { lineHeight: "24px", letterSpacing: "0em", fontWeight: "400" }], "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }], "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.01em", fontWeight: "500" }], "headline-2xl": ["56px", { lineHeight: "64px", letterSpacing: "-0.02em", fontWeight: "600" }], "headline-xl-mobile": ["28px", { lineHeight: "36px", letterSpacing: "-0.01em", fontWeight: "600" }], "price-display": ["20px", { lineHeight: "24px", letterSpacing: "-0.01em", fontWeight: "700" }], "body-md": ["14px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "400" }], "headline-md": ["24px", { lineHeight: "32px", letterSpacing: "0em", fontWeight: "500" }], "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.04em", fontWeight: "600" }], "headline-2xl-mobile": ["36px", { lineHeight: "44px", letterSpacing: "-0.01em", fontWeight: "600" }], "headline-lg-mobile": ["24px", { lineHeight: "32px", letterSpacing: "0em", fontWeight: "500" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "500" }] } } } }</script>
+</head>
+
+<body
+  class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+  <header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+    <div class="h-20 w-full px-margin flex items-center justify-between gap-space-lg">
+      <div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm group" data-path="storefront"
+          href="#">
+          <div
+            class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center shadow-[0_0_16px_rgba(86,52,217,0.45)]">
+            <span class="material-symbols-outlined text-on-primary text-[20px]">auto_awesome</span></div>
+          <div class="flex flex-col"><span
+              class="font-headline-sm text-headline-sm tracking-tight text-on-surface">ShopMind<span
+                class="text-primary font-headline-sm italic text-headline-sm ml-1">AI</span></span></div>
+        </a>
+        <div
+          class="hidden xl:flex items-center gap-space-xs pl-space-md py-1 bg-surface-container-low rounded-full px-space-md">
+          <span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span><span
+            class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">ShopMind AI Concierge
+            · Conversational Studio</span></div>
+      </div>
+      <nav class="hidden lg:flex items-center gap-space-xs p-1 bg-surface-container rounded-full"
+        data-active-classes="bg-primary-container text-on-primary font-label-md rounded-full shadow-[0_2px_12px_rgba(86,52,217,0.25)]">
+        <a class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all"
+          data-path="storefront" href="#">Storefront</a><a
+          class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all"
+          data-path="collections" href="#">Collections</a><a
+          class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all"
+          data-path="catalog" href="#">Catalog</a><a aria-current="page"
+          class="px-space-md py-1.5 transition-all bg-primary-container text-on-primary font-label-md rounded-full shadow-[0_2px_12px_rgba(86,52,217,0.25)]"
+          data-path="ai-shopping-studio" href="#">AI Shopping Studio</a><a
+          class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all"
+          data-path="wishlist" href="#">Wishlist</a><a
+          class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all flex items-center gap-space-xs"
+          data-path="bag" href="#">Bag (3)</a></nav>
+      <div class="flex items-center gap-space-md">
+        <div
+          class="hidden md:flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-container-low text-on-surface">
+          <span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span><span
+            class="font-label-sm text-label-sm tracking-wide text-on-surface-variant">Ayesha Rahman · Patron</span>
+        </div>
+        <div class="flex items-center bg-surface-container rounded-full p-0.5 text-on-surface-variant"><span
+            class="px-space-sm py-1 font-label-sm text-label-sm text-on-surface font-bold">EN</span><span
+            class="text-outline-variant font-label-sm text-label-sm">|</span><span
+            class="px-space-sm py-1 font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface cursor-pointer">বাংলা</span>
+        </div>
+        <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span
+            class="material-symbols-outlined text-on-primary text-[18px]">person</span></div>
+      </div>
+    </div>
+    <div
+      class="w-full bg-surface-container-high/60 backdrop-blur-md px-margin py-1.5 flex items-center justify-between">
+      <div class="flex items-center gap-space-sm"><span
+          class="material-symbols-outlined text-primary text-[14px]">bolt</span><span
+          class="font-label-sm text-label-sm tracking-wider uppercase text-on-surface-variant">Lumière Neural Commerce
+          Engine v4.2 · Real-Time Atelier Inventory &amp; Direct Provenance Synchronized</span></div>
+      <div class="hidden sm:flex items-center gap-space-md text-on-surface-variant"><span
+          class="font-label-sm text-label-sm">Lat: 28ms</span><span
+          class="w-1 h-1 rounded-full bg-outline-variant"></span><span
+          class="font-label-sm text-label-sm text-secondary">Dhaka Hub Active</span></div>
+    </div>
+  </header>
+  <main class="w-full pt-20 bg-surface min-h-screen">
+    <div class="flex flex-col w-full relative">
+      <div
+        class="w-full flex flex-col pointer-events-none select-none filter blur-[2px] opacity-75 transition-all duration-300">
+        <div class="w-full px-margin pt-space-md pb-space-lg flex items-center justify-between">
+          <div class="flex items-center gap-space-md">
+            <span
+              class="px-space-md py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm uppercase tracking-widest">Dhaka
+              Atelier Edit</span>
+            <span class="text-on-surface-variant font-label-md">Curated for <strong>Ayesha Rahman</strong> ·
+              Gulshan-2</span>
+          </div>
+          <div class="flex items-center gap-space-lg">
+            <span class="font-label-sm text-secondary uppercase tracking-widest flex items-center gap-space-xs">
+              <span class="w-2 h-2 rounded-full bg-secondary-container"></span> Same-Day Courier Active
+            </span>
+            <span class="text-on-surface-variant font-label-sm">Bespoke Concierge Reserve</span>
+          </div>
+        </div>
+        <div class="w-full px-margin pb-space-xl">
+          <div class="w-full rounded-xl bg-surface-container-lowest shadow-md overflow-hidden relative">
+            <div class="grid grid-cols-12 min-h-[460px]">
+              <div class="col-span-7 p-space-xl flex flex-col justify-between z-10">
+                <div class="flex flex-col gap-space-xs">
+                  <div class="flex items-center gap-space-xs">
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+                    <span class="font-label-sm uppercase tracking-widest text-primary">Acoustic Engineering &amp;
+                      Artisanal Living</span>
+                  </div>
+                  <h1 class="font-headline-2xl text-headline-2xl text-on-surface leading-none mt-space-sm">
+                    Better Finds.<br /><span class="italic font-headline-2xl text-primary">Better Prices.</span>
+                  </h1>
+                  <p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mt-space-sm">
+                    Fine studio listening paired with vegetable-tanned artisanal leather goods. Sourced directly from
+                    bespoke international ateliers and verified Dhaka guilds.
+                  </p>
+                </div>
+                <div class="flex items-center gap-space-md pt-space-lg">
+                  <div
+                    class="px-space-lg py-2.5 rounded-full bg-inverse-surface text-inverse-on-surface font-label-md flex items-center gap-space-sm">
+                    <span>Explore Acoustic Suite</span>
+                    <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                  </div>
+                  <div class="px-space-lg py-2.5 rounded-full bg-surface-container text-on-surface font-label-md">
+                    Artisanal Leather Guild
+                  </div>
+                </div>
+              </div>
+              <div
+                class="col-span-5 relative bg-surface-container-low overflow-hidden flex items-center justify-center p-space-lg">
+                <img class="w-full h-full object-cover rounded-lg shadow-sm"
+                  data-alt="High-end editorial studio product shot of Sony WH-1000XM5 wireless headphones in sleek silver platinum finish, resting gracefully on a hand-stitched deep tobacco vegetable-tanned full-grain leather desk mat. Minimalist luxury styling, warm ambient daylight casting soft natural shadows, South Asian architectural touches in the blurred ivory backdrop."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQfQ4d0JdggWldUfscvKocbB_uM3C7woXVwA4TXKpiaB1-a6BJ6H71dPefCx8cSNf3g_vGUfF4nB8OmPWy3ZTbRwWraYfId8yE9HC5iHmEIGFbPfzXqkV4PzIlXwL0OF_5_5IruFPk0gYIz5-MXhABdQk46zyQ1MaJBAkQpMklnGwHJwxAm9_hDJJxuYcSIAIwKCjZGmF1s4KAsm4wtHvV1dsDgE1Oud_CH8NBaoI" />
+                <div
+                  class="absolute bottom-space-md left-space-md bg-surface/90 backdrop-blur-md px-space-md py-1.5 rounded-full shadow-sm flex items-center gap-space-xs">
+                  <span class="material-symbols-outlined text-secondary text-[16px]">verified</span>
+                  <span class="font-label-sm text-on-surface font-medium">Sony WH-1000XM5 Platinum Edition · In
+                    Stock</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="w-full px-margin pb-space-xl">
+          <div class="flex items-center justify-between pb-space-md">
+            <div>
+              <span class="font-label-sm uppercase tracking-widest text-on-surface-variant">Recommended for your
+                Residence</span>
+              <h2 class="font-headline-lg text-headline-lg text-on-surface">Curated Guild Masterpieces</h2>
+            </div>
+            <div class="flex items-center gap-space-sm text-on-surface-variant font-label-md">
+              <span>View 48 Curations</span>
+              <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-4 gap-space-lg">
+            <div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+              <div class="w-full h-48 rounded-lg bg-surface-container overflow-hidden">
+                <img class="w-full h-full object-cover"
+                  data-alt="Bowers and Wilkins Px7 S2e premium over-ear wireless headphones in warm anthracite finish with subtle gold metallic detailing, captured from a dramatic editorial angle on a raw limestone block."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCivVdC2kp1KfCOQwnE8h_fFW2Ucvb8hfrBymF-KHsPb1KgBkBm3kQ1rY5-d-bdlvXR1JCKlX3TT2emsKNbKh5DgKQQuV6WTLtbyyIkeQnnVtSxXVd6PYZXh-_cGUiSdXVshwKxKu3FKSq5zzQ0Nz-_Lmrohs-A9bLFCH2f2tvI7ovM_brAnGDyRU8A27a4CYnB-99y7OiVGT70ktWS4eil0hXLbnJH7sFo_MUJPr0" />
+              </div>
+              <span class="font-label-sm text-primary uppercase tracking-wide">High-Fidelity Guild</span>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface">B&amp;W Px7 S2e</h3>
+              <span class="font-price-display text-price-display text-on-surface">৳46,500</span>
+            </div>
+            <div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+              <div class="w-full h-48 rounded-lg bg-surface-container overflow-hidden">
+                <img class="w-full h-full object-cover"
+                  data-alt="Artisanal hand-tooled calfskin passport folio and headphone traveling case in caramel brown with brass magnetic hardware, shot in warm diffused atelier sunlight."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_vTGqE9_jXd6hJQYjkQeASbWk4VuqXsPaN7jxC9b9TXDEIRLkQjnpfVPCpldWRTufuNvGdSrybvyT6rI1roLi7cGF9bpWbu0b9RhrwO85y-L9RxI7ZZTFXE5HGEMkKwjF8e7pO1jS8zYQRa7mKRipTsScgr2IS1qXnmfBAOrcTovFq6UGt1aCme-p5nCNnReffGXtMAly4wId9SdhpIZb_FvfGBnK-jxN1H2SRPc" />
+              </div>
+              <span class="font-label-sm text-secondary uppercase tracking-wide">Heritage Leather</span>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface">Atelier Travel Caddy</h3>
+              <span class="font-price-display text-price-display text-on-surface">৳14,200</span>
+            </div>
+            <div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+              <div class="w-full h-48 rounded-lg bg-surface-container overflow-hidden">
+                <img class="w-full h-full object-cover"
+                  data-alt="Modern sculptural ceramic desk ambient diffuser in matte off-white chalk finish with delicate steam vapor rising subtly against a soft linen background."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg1zo4z1whvcp0Zl0L7y_3CVROq-nNHYvp8f4tMMGaq9GiQMgf6j1VgdEoNJL87FyLIM3HGPRhxbJKQTdKHD-Ri557bn0RgcvVD-qwuiQEUQc8Jfgh3RR4F8iJ_eV1QKVhVcFjhehR7KG2mcv91OmUTxK-_Q76S-gCPGIL7t4ZxffjZLgjN5RLtA0v8pPyzKSvMMXQGedHdJwhmDC31hxJlvO3CLOnLJf7gj_tzUw" />
+              </div>
+              <span class="font-label-sm text-on-surface-variant uppercase tracking-wide">Sensory Living</span>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface">Chittagong Clay Diffuser</h3>
+              <span class="font-price-display text-price-display text-on-surface">৳6,800</span>
+            </div>
+            <div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+              <div class="w-full h-48 rounded-lg bg-surface-container overflow-hidden">
+                <img class="w-full h-full object-cover"
+                  data-alt="Devialet Mania portable high-fidelity smart speaker in opulent deep forest green with gold trim, standing on a polished dark teak wood dining surface."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKNBynYK-vhHURtjoiXCQSMTOobBE6uGgEPOE2DdrIkAEuN_ApFa7d3rOrRbTYtV_uc1izps0v-wT48YAiKeQ3nWlajaXfgskALT0uTuygmykjg36q90Hi_QAR6rF8l0P-uao9HaMSZMNn8nm52KH2JsPDW5UgutwHlLi9dmWzOSss8MtzIIBVu5Gb8u4jjVU9JYhZVIhv92qI8hCf4tOjGkyxXYjvP064x9-gOOc" />
+              </div>
+              <span class="font-label-sm text-primary uppercase tracking-wide">Autonomous Sound</span>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface">Devialet Mania Emerald</h3>
+              <span class="font-price-display text-price-display text-on-surface">৳112,000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="fixed inset-0 bg-inverse-surface/20 backdrop-blur-[2px] z-40 transition-opacity pointer-events-auto">
+      </div>
+      <aside
+        class="fixed bottom-6 right-8 z-50 w-[440px] max-w-[calc(100vw-2rem)] h-[720px] max-h-[calc(100vh-5rem)] bg-surface-container-lowest rounded-xl shadow-2xl flex flex-col overflow-hidden"
+        style="box-shadow: 0 24px 60px -12px rgba(26, 28, 26, 0.25), 0 0 0 1px rgba(86, 52, 217, 0.12);">
+        <div class="px-space-md py-space-sm bg-surface-container-low flex items-center justify-between select-none">
+          <div class="flex items-center gap-space-sm">
+            <div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center shadow-md">
+              <span class="material-symbols-outlined text-on-primary text-[18px]">auto_awesome</span>
+            </div>
+            <div class="flex flex-col">
+              <div class="flex items-center gap-space-xs">
+                <span class="font-headline-sm text-headline-sm text-on-surface leading-tight">ShopMind AI</span>
+                <span
+                  class="px-1.5 py-0.2 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm uppercase tracking-tighter">Concierge</span>
+              </div>
+              <span class="font-label-sm text-label-sm text-on-surface-variant truncate">Autonomous Shopping Advisor ·
+                Dhaka Hub</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-space-xs">
+            <button
+              class="w-7 h-7 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-variant transition-colors"
+              title="Minimize Drawer" type="button">
+              <span class="material-symbols-outlined text-[18px]">remove</span>
+            </button>
+            <a class="px-space-sm py-1 rounded-full bg-primary-fixed text-on-primary-fixed hover:bg-primary-fixed-dim text-label-sm font-label-sm flex items-center gap-0.5 transition-colors"
+              data-path="ai-shopping-studio" href="#" title="Open Full Screen Studio">
+              <span>Studio</span>
+              <span class="material-symbols-outlined text-[14px]">north_east</span>
+            </a>
+            <button
+              class="w-7 h-7 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-variant transition-colors ml-0.5"
+              title="Close Concierge" type="button">
+              <span class="material-symbols-outlined text-[18px]">close</span>
+            </button>
+          </div>
+        </div>
+        <div class="px-space-md py-1.5 bg-surface-container flex items-center justify-between">
+          <div class="flex items-center gap-space-xs truncate">
+            <span class="material-symbols-outlined text-primary text-[15px]">sensors</span>
+            <span class="font-label-sm text-label-sm text-on-surface truncate">Browsing: <strong>Audio &amp;
+                High-Fidelity Acoustics</strong></span>
+          </div>
+          <span class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap pl-space-xs">Gulshan-2
+            Sync</span>
+        </div>
+        <div class="flex-1 p-space-md overflow-y-auto flex flex-col gap-space-md bg-surface/50">
+          <div class="flex gap-space-sm items-start">
+            <div class="w-6 h-6 rounded-full bg-primary-container shrink-0 flex items-center justify-center mt-1">
+              <span class="material-symbols-outlined text-on-primary text-[14px]">auto_awesome</span>
+            </div>
+            <div class="flex flex-col gap-space-xs max-w-[88%]">
+              <div class="p-space-md rounded-xl rounded-tl-sm bg-surface-container-low text-on-surface shadow-sm">
+                <p class="font-body-md text-body-md leading-relaxed">
+                  Good afternoon, <span class="font-semibold">Ayesha</span>. How may I assist your curation today? I can
+                  evaluate acoustic performance, compare atelier craftsmanship, or check real-time stock across Greater
+                  Dhaka.
+                </p>
+              </div>
+              <span class="font-label-sm text-on-surface-variant px-1">Lumière Engine · 14:02</span>
+            </div>
+          </div>
+          <div class="flex flex-col gap-1.5 pl-8">
+            <span class="font-label-sm uppercase tracking-wider text-on-surface-variant text-[10px]">Contextual
+              Discovery Prompts</span>
+            <div class="flex flex-col gap-1.5">
+              <button
+                class="text-left px-space-md py-1.5 rounded-lg bg-surface-container-lowest text-primary hover:bg-primary-fixed/30 font-label-md text-label-md shadow-sm transition-all flex items-center justify-between group"
+                type="button">
+                <span class="truncate">What is the difference between XM5 and XM4?</span>
+                <span
+                  class="material-symbols-outlined text-[14px] text-outline group-hover:text-primary shrink-0 ml-1">arrow_forward</span>
+              </button>
+              <button
+                class="text-left px-space-md py-1.5 rounded-lg bg-surface-container-lowest text-primary hover:bg-primary-fixed/30 font-label-md text-label-md shadow-sm transition-all flex items-center justify-between group"
+                type="button">
+                <span class="truncate">Show wireless headphones under ৳20,000</span>
+                <span
+                  class="material-symbols-outlined text-[14px] text-outline group-hover:text-primary shrink-0 ml-1">arrow_forward</span>
+              </button>
+              <button
+                class="text-left px-space-md py-1.5 rounded-lg bg-surface-container-lowest text-primary hover:bg-primary-fixed/30 font-label-md text-label-md shadow-sm transition-all flex items-center justify-between group"
+                type="button">
+                <span class="truncate">আজকের সেরা ফ্ল্যাশ সেল অফারগুলো কী?</span>
+                <span
+                  class="material-symbols-outlined text-[14px] text-outline group-hover:text-primary shrink-0 ml-1">arrow_forward</span>
+              </button>
+              <button
+                class="text-left px-space-md py-1.5 rounded-lg bg-surface-container-lowest text-primary hover:bg-primary-fixed/30 font-label-md text-label-md shadow-sm transition-all flex items-center justify-between group"
+                type="button">
+                <span class="truncate">Check status of Order #SM-2026-001284</span>
+                <span
+                  class="material-symbols-outlined text-[14px] text-outline group-hover:text-primary shrink-0 ml-1">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+          <div class="flex justify-end gap-space-sm items-start">
+            <div class="flex flex-col gap-space-xs max-w-[85%] items-end">
+              <div class="p-space-md rounded-xl rounded-tr-sm bg-inverse-surface text-inverse-on-surface shadow-sm">
+                <p class="font-body-md text-body-md leading-relaxed">
+                  Which headphones are best for high humidity during Dhaka monsoon?
+                </p>
+              </div>
+              <span class="font-label-sm text-on-surface-variant px-1">You · 14:04</span>
+            </div>
+            <div class="w-6 h-6 rounded-full bg-primary shrink-0 flex items-center justify-center mt-1">
+              <span class="material-symbols-outlined text-on-primary text-[13px]">person</span>
+            </div>
+          </div>
+          <div class="flex gap-space-sm items-start">
+            <div class="w-6 h-6 rounded-full bg-primary-container shrink-0 flex items-center justify-center mt-1">
+              <span class="material-symbols-outlined text-on-primary text-[14px]">auto_awesome</span>
+            </div>
+            <div class="flex flex-col gap-space-sm max-w-[90%]">
+              <div
+                class="p-space-md rounded-xl rounded-tl-sm bg-surface-container-low text-on-surface shadow-sm flex flex-col gap-space-sm">
+                <p class="font-body-md text-body-md leading-relaxed">
+                  For Dhaka’s monsoon humidity (80%+ RH), synthetic protein leather and sweat-resistant acoustic mesh
+                  survive significantly better than natural untreated sheepskin.
+                </p>
+                <div class="p-space-xs rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs">
+                  <div class="flex gap-space-sm p-space-xs">
+                    <div class="w-20 h-20 rounded-md bg-surface-container shrink-0 overflow-hidden relative">
+                      <img class="w-full h-full object-cover"
+                        data-alt="Detailed close-up studio shot of Sony WH-1000XM5 wireless headphones in sleek platinum silver, showing ergonomic soft-fit synthetic protein earcups and clean headband geometry."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEywUOam33bFdb9C-GpuYM5cq-61MgOSAkWzWDkuy0KMz8qi3tvFUxbLaQMSGoj5bz8cb4lNdpCEx0816jf0ZUnyoiFSMatvbXtSylZqHXzriToRW1o49NwNrFWvz-62-yap_84XVgfeHNRHT4DfVuTcF2ozemY1ge5lvowL8QRc11Vgg-LIBqylLmZbw9Yqh_KlGsR4S1AWyYrVN7kvtD-KxCeT92WYegSYp-7KI" />
+                      <span
+                        class="absolute top-1 left-1 px-1 py-0.5 rounded bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-[9px] uppercase tracking-wider">Top
+                        Match</span>
+                    </div>
+                    <div class="flex flex-col justify-between flex-1 min-w-0">
+                      <div>
+                        <span class="font-label-sm text-primary text-[10px] uppercase font-bold tracking-wider">Acoustic
+                          Benchmark</span>
+                        <h4 class="font-headline-sm text-headline-sm text-on-surface truncate text-base leading-snug">
+                          Sony WH-1000XM5 Studio</h4>
+                        <div class="flex items-baseline gap-space-xs mt-0.5">
+                          <span class="font-price-display text-price-display text-on-surface text-base">৳39,900</span>
+                          <span class="font-label-sm text-on-surface-variant line-through text-[11px]">৳42,500</span>
+                          <span
+                            class="px-1.5 py-0.2 rounded bg-secondary-container/20 text-secondary font-label-sm text-[10px] font-semibold">Save
+                            ৳2,600</span>
+                        </div>
+                      </div>
+                      <div class="flex items-center gap-space-xs mt-1">
+                        <span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                        <span class="font-label-sm text-secondary text-[11px] font-medium truncate">Monsoon Humidity
+                          Tested · Synthetic Soft-Fit</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-2 gap-space-xs pt-1 border-t-0">
+                    <button
+                      class="py-2 px-space-sm rounded-md bg-inverse-surface text-inverse-on-surface hover:bg-surface-variant hover:text-on-surface font-label-sm text-label-sm flex items-center justify-center gap-1 transition-colors shadow-sm"
+                      type="button">
+                      <span class="material-symbols-outlined text-[14px]">shopping_bag</span>
+                      <span>Add to Bag</span>
+                    </button>
+                    <button
+                      class="py-2 px-space-sm rounded-md bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm flex items-center justify-center gap-1 transition-colors"
+                      type="button">
+                      <span class="material-symbols-outlined text-[14px]">compare_arrows</span>
+                      <span>Compare</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between pt-1">
+                  <button
+                    class="text-primary hover:text-primary-container font-label-sm text-label-sm flex items-center gap-1 transition-colors"
+                    type="button">
+                    <span class="material-symbols-outlined text-[14px]">balance</span>
+                    <span>Compare against B&amp;W Px7 S2e</span>
+                  </button>
+                  <span class="font-label-sm text-[10px] text-on-surface-variant">Available in Banani Vault</span>
+                </div>
+              </div>
+              <span class="font-label-sm text-on-surface-variant px-1">Lumière Engine · Verified Dhaka Climate
+                Guide</span>
+            </div>
+          </div>
+        </div>
+        <div
+          class="p-space-md bg-surface-container-lowest shadow-[0_-4px_20px_rgba(0,0,0,0.03)] flex flex-col gap-space-xs">
+          <div
+            class="flex items-center gap-space-xs bg-surface-container-low rounded-xl px-space-sm py-1.5 focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+            <button
+              class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors"
+              title="Visual Image Search" type="button">
+              <span class="material-symbols-outlined text-[18px]">photo_camera</span>
+            </button>
+            <button
+              class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors"
+              title="Voice Search" type="button">
+              <span class="material-symbols-outlined text-[18px]">mic</span>
+            </button>
+            <input
+              class="flex-1 bg-transparent border-0 outline-none text-on-surface font-body-md text-body-md placeholder:text-outline-variant px-space-xs"
+              placeholder="Ask Lumière AI anything or attach image..." type="text" value="" />
+            <button
+              class="w-8 h-8 rounded-lg bg-primary-container text-on-primary flex items-center justify-center hover:opacity-90 shadow-sm transition-opacity"
+              type="button">
+              <span class="material-symbols-outlined text-[16px]">arrow_upward</span>
+            </button>
+          </div>
+          <div
+            class="flex items-center justify-between px-space-xs pt-1 text-[11px] text-on-surface-variant font-label-sm">
+            <span class="flex items-center gap-1">
+              <span class="material-symbols-outlined text-[13px] text-primary">lock</span>
+              <span>Encrypted &amp; Authorized Post-Purchase Sync</span>
+            </span>
+            <span class="text-secondary font-medium">Bespoke Protocol v4.2</span>
+          </div>
+        </div>
+      </aside>
+      <button
+        class="fixed bottom-6 right-8 z-30 hidden w-14 h-14 rounded-full bg-primary-container text-on-primary shadow-xl items-center justify-center hover:scale-105 transition-transform"
+        id="reopen-assistant-btn" type="button">
+        <span class="material-symbols-outlined text-[24px]">auto_awesome</span>
+      </button>
+    </div>
+  </main>
+  <footer class="w-full bg-inverse-surface text-inverse-on-surface pt-space-xl pb-space-lg">
+    <div class="w-full px-margin">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-space-xl pb-space-xl">
+        <div class="flex flex-col gap-space-md md:col-span-1">
+          <div class="flex items-center gap-space-sm">
+            <div class="w-7 h-7 rounded-full bg-primary-container flex items-center justify-center"><span
+                class="material-symbols-outlined text-on-primary text-[16px]">auto_awesome</span></div><span
+              class="font-headline-sm text-headline-sm text-inverse-on-surface">ShopMind AI</span>
+          </div>
+          <p class="font-body-md text-body-md text-on-tertiary-container">Editorial haute couture and artisanal living
+            curated through anticipatory machine intelligence. Serving Dhaka, Chittagong, and the global South Asian
+            diaspora.</p>
+          <div class="flex items-center gap-space-sm pt-space-xs"><span
+              class="font-label-sm text-label-sm uppercase tracking-widest text-inverse-primary">Neural Studio
+              Mode</span></div>
+        </div>
+        <div class="flex flex-col gap-space-sm"><span
+            class="font-label-lg text-label-lg uppercase tracking-wider text-inverse-on-surface">Atelier Ethics</span><a
+            class="font-body-md text-body-md text-on-tertiary-container hover:text-inverse-on-surface transition-colors"
+            href="#">Artisanal Lineage</a><a
+            class="font-body-md text-body-md text-on-tertiary-container hover:text-inverse-on-surface transition-colors"
+            href="#">Ethical Silk &amp; Jamdani Guilds</a><a
+            class="font-body-md text-body-md text-on-tertiary-container hover:text-inverse-on-surface transition-colors"
+            href="#">Verified Provenance Ledger</a><a
+            class="font-body-md text-body-md text-on-tertiary-container hover:text-inverse-on-surface transition-colors"
+            href="#">Sustainable Curation</a></div>
+        <div class="flex flex-col gap-space-sm"><span
+            class="font-label-lg text-label-lg uppercase tracking-wider text-inverse-on-surface">Client Concierge
+            Desk</span>
+          <p class="font-headline-sm text-headline-sm text-inverse-on-surface">+880 9612 000 888</p>
+          <p class="font-body-md text-body-md text-on-tertiary-container">Dedicated Atelier Assistant · 24/7 Priority
+            Support</p>
+          <p class="font-label-md text-label-md text-primary-fixed-dim">concierge@shopmind.ai</p>
+          <p class="font-label-sm text-label-sm text-on-tertiary-container">Gulshan-2 Diplomatic Zone, Dhaka 1212</p>
+        </div>
+        <div class="flex flex-col gap-space-sm"><span
+            class="font-label-lg text-label-lg uppercase tracking-wider text-inverse-on-surface">Verified Settlement
+            Protocols</span>
+          <p class="font-body-md text-body-md text-on-tertiary-container">Instant tokenized settlement via high-trust
+            local &amp; global payment gateways.</p>
+          <div class="flex flex-wrap gap-space-sm pt-space-xs"><span
+              class="px-space-md py-1 rounded bg-tertiary-container text-on-tertiary font-label-md text-label-md tracking-wider">bKash</span><span
+              class="px-space-md py-1 rounded bg-tertiary-container text-on-tertiary font-label-md text-label-md tracking-wider">Nagad</span><span
+              class="px-space-md py-1 rounded bg-tertiary-container text-on-tertiary font-label-md text-label-md tracking-wider">Visa</span><span
+              class="px-space-md py-1 rounded bg-tertiary-container text-on-tertiary font-label-md text-label-md tracking-wider">Mastercard</span><span
+              class="px-space-md py-1 rounded bg-tertiary-container text-on-tertiary font-label-md text-label-md tracking-wider">AMEX</span>
+          </div><span class="font-label-sm text-label-sm text-on-tertiary-container pt-space-xs">256-Bit Encrypted
+            Atelier Vault</span>
+        </div>
+      </div>
+      <div class="flex flex-col sm:flex-row items-center justify-between pt-space-lg gap-space-md bg-inverse-surface">
+        <p class="font-body-md text-body-md text-on-tertiary-container">© 2025 ShopMind AI Inc. All Rights Reserved.
+          Artisanal Living &amp; Neural Commerce Suite.</p>
+        <div class="flex items-center gap-space-lg text-on-tertiary-container font-label-md text-label-md"><a
+            class="hover:text-inverse-on-surface transition-colors" href="#">Privacy Charter</a><a
+            class="hover:text-inverse-on-surface transition-colors" href="#">Provenance Integrity</a><a
+            class="hover:text-inverse-on-surface transition-colors" href="#">Concierge Terms</a></div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

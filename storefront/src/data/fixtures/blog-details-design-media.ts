@@ -1,0 +1,52 @@
+/**
+ * Design/Blog Details.html imagery — merchandising preview only.
+ */
+const g = (id: string) => `https://lh3.googleusercontent.com/aida-public/${id}`;
+
+export const blogDetailsDesignMedia = {
+  authorThumb: g(
+    "AB6AXuCGBlIn97Fmu-pDBQ34IGku2L6jAyfUxf-MgeyRRdPjiMCn3LyZlVsRKdtz46w_2TTV7o8NeCwjmo37mq1-eGHdok1g64HEGC8CyQWqdb875NgwgFrdNvsX4O6g9LmBIqEEx6KQDT3-3tlJhnJwyltsyLjORuMUxKRBok-V10j8_iMjxC9dV6IxfwlFgaD8lUSDkN7awM9BT86AIH9xuPWyZFfMO2mpMZ6Tjg22YvY",
+  ),
+  hero: g(
+    "AB6AXuCzQGjH4nCyzBgbUY3H99qUrnYReuHuzd_8lwGYhYOpffv_u71XG7EzEKY8I9_UX-07Y939ecEQiGwtk8hnlZ1DxFQqw5okguRePZvt7xr1kWNLt2Jm4pms5J5gyyEYke618-gLyUp7LIVnfuo9Mt7AZUwQ0Kud-hDIQ51BoDVtr1NGtIBQf_HosQfAPBhJUhkehdaSXFy60d8bZDRHAuepsUUb8fyQvjZNgu3WmLY",
+  ),
+  splitTeak: g(
+    "AB6AXuDJtKplpW9gSjwdFGc6ldGVOptug3uT8hNSDMqcY5GTUV13gwxDTaZhIo2KHS9xBs7GqeI8XHQLml2x8NnB2jaMHKB1iOPprlXm2w30jz0r2nfVCSg2XDFQRjndEhujlTPGFxQxygf1f5rLfpvGXK08MkuDKputkhnzTJs-W2jU_Z5ESLoG46Hn_Tf_y6p7WYbl7RGLrN6REE9kJ4imr_fQ4WuAqwUZPnevEa47BNE",
+  ),
+  splitHeadphones: g(
+    "AB6AXuCcA-Qa3HRve7gQ4cuuVcYrvY2l74x_G8d3wWdy7bv7a6Qyr2pNZdvwy_xwUt7k-0_YlOmHQ5ffyYDe0zSoSPfrXpyj5gIg7WqY0hvpjM8_RO1bTMeHbWUkkwBqJqfUS46wtXU8TluMDfUlCUajWQ97ssozdFmpzVtnCjFCq3ST84h2gHccf6jlGL0JSxYbUQPuRgdBnb8VFhjSrOqxuNNRhGDkMee9u_hcWNyYyxs",
+  ),
+  shopSony: g(
+    "AB6AXuBSWcWiGwyVHgI87ljh6bfLdjQfePMrNw08J7OY-GeB7qxs8px2nwQie23zOMypWGlpupFwmh6gWwBYqxCGGtqOlRydCj37A7k5rwIvwpXuEFKWL0pbYYNn8zlmproAd0RRh1H3BhL1hNNzOOBYUeQvjccSKwdupMMT02tHrFc8OAA6AIwVYrrXqPqpCuLSbG-poJtw7rWKh06IDB7zgt2hV4rX_QfVnAFUCMMSLic",
+  ),
+  shopLamp: g(
+    "AB6AXuCX47AOzw42LPeAq6rrnsK5x_4P5nD69xEUf04zVIVVFWnVEft0mmnblDhrY54G6rjjcv-dkflxAo8i1gPqw2UNaA_2tSQBHl1mtBlgsn8y5ut0X6bEZtITfu0LaiRpJs6YZnNXKD1V4IVpvWmTAjNmIf1f3ywA8qQWD6symNROP9x3ZFCmQaF5jl8tj8Mz323s63o2aMHBd_aQC3DCCf-h9KXsAY99FpgaTHqU4-E",
+  ),
+  shopPerch: g(
+    "AB6AXuAE1jE68awBhPIeDs1SEeXmnMYEFlOWy6SgObzL0yFMJDeYwZKsaIFtj9oz93zEZp988A-6XV0x7V-_s1SQ_wTP182f3dx-EXcOmEYzGdShkHU2p7E3Z5w0livebMNLC8Y4Kp94Obr_ShAJPlAaKwC2t56n1Lsd9w7Ae6mRgBgFV0EMOv_CLxubRb2aypsD3p3_mWxu0iwRPOKfd3JLrjc409_4gtVC6IUxFcnFf6A",
+  ),
+  shelfSony: g(
+    "AB6AXuB3kCAe9Uvn1WqBPUWgypJfip8yv7EAXMGEMrJcZjN3FJVmX_sFebKoFzSmGI31lVC8RlwTUQp6gl2eJnBHlEisEQQCf6tuBn4GR8gE-HkIkjn2YBpjbKxYKEg83Xbn1q9tXPxt0oZJ86GOoKzrRpzm0HPxM4dkYbq061vGyHfEgew6k9p5J6hBW6DtlsKOseAF22hGYSl854idhvv5h8O1Za9XqLYaY-Jv4ggPdcs",
+  ),
+  shelfLamp: g(
+    "AB6AXuBbIWKtU6k0J3TwyLwuf5S1nPvW_e-UE7FCGUgWzs2E1mf2WF95cFX6G11I0PaB22GGSu9fT_pIbYp_d639yOw4LbFgcvDY0oyLC33TAkk5yzpXCxpHS0wllrBQvww1WqhkSIXxjylZi0vHf_mQRF6Y8EHJAulbPP7-6BVKPR18mV7j92CF96xM0OPzrcVSiQNy0ERYUJgU_mMraPdkvsh_RjvipazdQUTeHMH6rlU",
+  ),
+  shelfPerch: g(
+    "AB6AXuAbSrIF2v_qH375sin1zjHnLhiD628i-XWXwmsJp58RJgxScr_hgRyg-B3moZLksm9p7fK53lnNUwOqAo3h9bjsyR7A_ORcy2qShVnSKsPBzWAUZwBTyQYq4gGuE9tJDIA0K2xbpPbQtLY5MoHROwOm2OlPjqc0Ws1efZDLUKdj4ZoqxXB3heDaK5ZePDwAWRxUL0UomtZQxCf-7rYQ9UDRUM-F_n0dozpcDDnHC-A",
+  ),
+  shelfJute: g(
+    "AB6AXuAzRV6KFGs2pHhHDsgxvEwd5UxMwBldw-mqT7WXRN9MdlnPCRmk_d1FsJyau6AmJ6naTgxvCN1n_Tr2rAg7iMBASW4UuuCDJosp3fyhabmiwXPhwQUdnqo2bgjhK88VPNRoEnrENXa4ODFzTOrypyVzgv-Bl8cknpy1f0STVKz3G85HxcXTa5i5sXed0rEB1Ph9oRtq7fSyQMhNqzTtohRx71wAbAdZ2lxgHnk0jHU",
+  ),
+  authorBio: g(
+    "AB6AXuCPTclaoY6aRUqMvBg_YVPein6x453QaJ1hKgsUFEjciFsD1VqKXxZKWD9TDdKCEnAUwv10vxJt8f2a6QnGCmrBJQYUvuoKVFAnASVZjAZqCae46dVUjopTgv0oSYKjUlGDBuKa0SYkjSIoYLkFkLOk8H-DRW4TcoVyuKuC0tsw4YkRVG6WvZPRtGQ6DdKX2acQOnQTyYQWJB0c3ab5cG0yhD7LMAI4ObpgtKtYS9U",
+  ),
+  relatedMonsoon: g(
+    "AB6AXuAwj_eFj7khXVIeOwOA8sM_nos9PX9pefVg6LqRez52ZzrUetNx2U2Z8QVLWrtod0oX6hlcHnIg85V1VGOxML7vINtM5EsM-fV-jPoJmFX8P_1xDf5SY2qji06w97czLaKfFuOQdwoH0ZmJpPi7mk0pnubC_cZ3T0vGwngS9I6CLs5D6r5orM2otzb2hgVGx31ABQNO-SQBcDyuDCgbQ_5bH4QvpibH-svYn5m2ZpM",
+  ),
+  relatedJamdani: g(
+    "AB6AXuAhICIcyPXmLKyoUZz2ru6DysE_Iphb7jl8POOk2EKSrYn1nUDcd0GyWYSHidHCzcW5efFtFKq3SNmcbuR8vM3awn3J11-D1LYBMDgYE_BD0AIwWVE6cw7uMW3zxIymfXlGLvv22RpaEOVNanYAz9yD69ZV-5atubMKo4RC0OtF3fjOlolzxaBis3DpP7QRQ-dv7nVfxK0c1z1Blc0gb0p-eBB2tS4c8JC-uoDa3so",
+  ),
+  relatedKeyboard: g(
+    "AB6AXuCQLiNspiYrUB8ruKBg9dBs2TXT41bBin4EkVAg29L_Qa6NK6Ge3YzSJ-6VlhGINGDf0bx3XODxSnsUfo_PF2Y88GPwWgJBtva5yCrKIdHyqjDL4_8AzY9cdZgLdHgLjgj34lHdzm-b4faAobRC42Ib4f8xCO6fow4Xu7dvvNDE9cagTKXFgJSPU_xlrrr5VqTmjXoVPLG4b5GkwiqHZ4z5fmoqRgXVCNM1DaaNBK8",
+  ),
+} as const;

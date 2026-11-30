@@ -1,0 +1,54 @@
+openapi: 3.0.3
+info:
+  title: ShopMind AI Intelligence Engine API
+  version: 1.0.0
+  description: |
+    Phase 19. Server-side orchestration only. Catalog facts grounded in MySQL.
+    Never invents products/prices/stock/warranties. Never places orders/payments.
+    Relevance scores are not calibrated confidence.
+servers:
+  - url: /api/v1
+tags:
+  - name: AI
+paths:
+  /ai/sessions:
+    post:
+      tags: [AI]
+      summary: Start AI shopping session
+      responses:
+        '201': { description: Session token + sandbox flags }
+  /ai/sessions/{sessionToken}/chat:
+    post:
+      tags: [AI]
+      summary: Chat turn with grounded structured payload
+      responses:
+        '200': { description: Intent + message + structured catalog results }
+  /ai/search:
+    get:
+      tags: [AI]
+      summary: Natural-language search with classic SQL fallback
+      parameters:
+        - in: query
+          name: q
+          required: true
+          schema: { type: string }
+      responses:
+        '200': { description: Grounded products }
+  /ai/compare:
+    post:
+      tags: [AI]
+      summary: Compare published products by verified attributes
+      responses:
+        '200': { description: Attribute matrix }
+  /ai/recommend:
+    post:
+      tags: [AI]
+      summary: Recommendations with rationale (not calibrated confidence)
+      responses:
+        '200': { description: Verified recommendations }
+  /staff/ai/evaluations:
+    post:
+      tags: [AI]
+      summary: Run grounding/retrieval evaluation dataset
+      responses:
+        '200': { description: Pass rates }

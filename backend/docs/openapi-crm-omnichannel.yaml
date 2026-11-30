@@ -1,0 +1,88 @@
+openapi: 3.0.3
+info:
+  title: ShopMind AI CRM & Omnichannel API
+  version: 1.0.0
+  description: |
+    Phase 18. Consent-gated messaging. Website chat records locally.
+    Live channels (WhatsApp/Messenger/Instagram) refuse until credentials + adapters exist.
+    Never claim message delivered without provider confirmation.
+    AI modes: automatic | approval_required | human_only.
+servers:
+  - url: /api/v1
+tags:
+  - name: CRM
+  - name: Tickets
+  - name: Conversations
+  - name: KnowledgeBase
+paths:
+  /webhooks/channels/{channel}:
+    post:
+      tags: [Conversations]
+      summary: Channel webhook (signature + idempotent)
+      parameters:
+        - in: path
+          name: channel
+          required: true
+          schema: { type: string, enum: [website, whatsapp, messenger, instagram] }
+      responses:
+        '200': { description: Processed or duplicate }
+        '401': { description: Invalid signature }
+        '503': { description: Channel unavailable }
+  /tickets:
+    post:
+      tags: [Tickets]
+      security: [{ sanctum: [] }]
+      summary: Create support ticket
+      responses:
+        '201': { description: Ticket created }
+  /conversations:
+    post:
+      tags: [Conversations]
+      security: [{ sanctum: [] }]
+      summary: Start conversation (website or available channel)
+      responses:
+        '201': { description: Conversation started }
+  /conversations/{conversation}/messages:
+    post:
+      tags: [Conversations]
+      security: [{ sanctum: [] }]
+      summary: Send message; may return pending AI suggestion
+      responses:
+        '201': { description: Message + optional AI suggestion }
+  /staff/crm/customers/{user}/360:
+    get:
+      tags: [CRM]
+      security: [{ sanctum: [] }]
+      summary: Customer 360 aggregation
+      responses:
+        '200': { description: Profile, orders, tickets, consents, segments }
+  /staff/ai-suggestions/{suggestion}/approve:
+    post:
+      tags: [Conversations]
+      security: [{ sanctum: [] }]
+      summary: Approve AI reply (approval_required mode)
+      responses:
+        '200': { description: Outbound message sent/recorded }
+  /staff/conversations/{conversation}/handoff:
+    post:
+      tags: [Conversations]
+      security: [{ sanctum: [] }]
+      summary: Agent handoff — forces human_only
+      responses:
+        '200': { description: Conversation handed off }
+  /kb/search:
+    get:
+      tags: [KnowledgeBase]
+      summary: Search published KB articles
+      parameters:
+        - in: query
+          name: q
+          schema: { type: string }
+      responses:
+        '200': { description: Matching articles }
+components:
+  securitySchemes:
+    sanctum:
+      type: apiKey
+      in: cookie
+      name: shopmind_session

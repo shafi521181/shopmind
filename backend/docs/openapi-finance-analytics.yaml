@@ -1,0 +1,67 @@
+openapi: 3.0.3
+info:
+  title: ShopMind AI — Finance & Analytics (Phase 22)
+  version: 1.0.0
+servers:
+  - url: /api/v1
+paths:
+  /staff/finance/reports/payments:
+    get:
+      summary: Payment vs settlement vs recognized revenue report
+      security: [{ sanctum: [] }]
+      parameters:
+        - in: query
+          name: from
+          schema: { type: string, format: date }
+        - in: query
+          name: to
+          schema: { type: string, format: date }
+      responses:
+        '200': { description: OK }
+  /staff/finance/settlements/import:
+    post:
+      summary: Idempotent gateway settlement import
+      security: [{ sanctum: [] }]
+      responses:
+        '201': { description: Created }
+  /staff/finance/bank-statements/import:
+    post:
+      summary: Bank statement import (masked account)
+      security: [{ sanctum: [] }]
+      responses:
+        '201': { description: Created }
+  /staff/finance/exceptions/{exception}/resolve:
+    post:
+      summary: Resolve reconciliation exception
+      security: [{ sanctum: [] }]
+      responses:
+        '200': { description: OK }
+  /staff/finance/exports:
+    post:
+      summary: Permission-gated masked finance export
+      security: [{ sanctum: [] }]
+      responses:
+        '201': { description: Created }
+  /staff/analytics/definitions:
+    get:
+      summary: Metric definition registry
+      security: [{ sanctum: [] }]
+      responses:
+        '200': { description: OK }
+  /staff/analytics/dashboard:
+    get:
+      summary: Business analytics dashboard
+      security: [{ sanctum: [] }]
+      responses:
+        '200': { description: OK }
+  /staff/analytics/rollups/run:
+    post:
+      summary: Run daily analytics rollup job
+      security: [{ sanctum: [] }]
+      responses:
+        '201': { description: Created }
+components:
+  securitySchemes:
+    sanctum:
+      type: http
+      scheme: bearer

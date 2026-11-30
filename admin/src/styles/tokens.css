@@ -1,0 +1,133 @@
+:root {
+  /* ——— M2 Enterprise design tokens ——— */
+  --color-primary: #5634d9;
+  --color-primary-hover: #4626be;
+  --color-canvas: #f7f7f9;
+  --color-surface-white: #ffffff;
+  --color-text-primary: #171717;
+  --color-text-secondary: #666666;
+  --color-border: #e8e6e1;
+  --color-success: #16835d;
+  --color-warning: #d97706;
+  --color-danger: #c83b3b;
+
+  /* Soft companions */
+  --color-primary-soft: #f0ebff;
+  --color-success-soft: #e6f6ef;
+  --color-warning-soft: #fff4e5;
+  --color-danger-soft: #fde8e8;
+  --color-sidebar: #f0f0f3;
+  --color-surface-low: #efeff3;
+  --color-surface-container: #e9e9ee;
+  --color-surface-high: #e0e0e6;
+  --color-outline: #5f6574;
+
+  /* Backward-compatible aliases (existing modules) */
+  --color-ai-violet: var(--color-primary);
+  --color-soft-violet: var(--color-primary-soft);
+  --color-white: var(--color-surface-white);
+  --color-charcoal: var(--color-text-primary);
+  --color-gray: var(--color-text-secondary);
+  --color-warm-ivory: var(--color-canvas);
+  --color-soft-cream: var(--color-surface-low);
+  --color-surface: var(--color-canvas);
+  --color-promo-orange: #f97316;
+  --color-error: var(--color-danger);
+  --color-error-soft: var(--color-danger-soft);
+  --color-warn: var(--color-warning);
+  --color-warn-soft: var(--color-warning-soft);
+  --color-primary-fg: #ffffff;
+
+  /* Typography */
+  --font-ui: "Manrope", "Noto Sans Bengali", "Hind Siliguri", system-ui, sans-serif;
+  --font-editorial: "DM Serif Display", "Noto Serif Bengali", Georgia, serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-md: 0.9375rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.625rem;
+  --text-3xl: 1.875rem;
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Spacing scale (4px base) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* Radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1rem;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgb(23 23 23 / 0.05);
+  --shadow-md: 0 8px 24px rgb(23 23 23 / 0.08);
+  --shadow-lg: 0 16px 40px rgb(23 23 23 / 0.1);
+  --shadow-float: 0 12px 40px rgb(86 52 217 / 0.16);
+  --shadow-bulk: 0 10px 32px rgb(23 23 23 / 0.14);
+
+  /* Layout */
+  --sidebar-width: 17rem;
+  --sidebar-collapsed: 4.5rem;
+  --topnav-height: 3.75rem;
+  --content-max: 1440px;
+
+  /* Tables */
+  --table-density-comfortable: 0.85rem;
+  --table-density-compact: 0.5rem;
+  --table-row-pad: var(--table-density-comfortable);
+  --table-header-size: 0.6875rem;
+
+  /* Breakpoints (documentation; CSS uses media queries) */
+  --bp-mobile: 390px;
+  --bp-tablet: 768px;
+  --bp-laptop: 1024px;
+  --bp-desktop: 1280px;
+  --bp-wide: 1440px;
+
+  /* Z-index */
+  --z-drawer: 40;
+  --z-modal: 50;
+  --z-toast: 60;
+  --z-command: 70;
+  --z-bulk: 35;
+  --z-sidebar-mobile: 45;
+  --z-nav-tooltip: 65;
+
+  /* Focus */
+  --focus-ring: 2px solid var(--color-primary);
+  --focus-offset: 2px;
+
+  /* Motion */
+  --motion-fast: 120ms;
+  --motion-normal: 200ms;
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+[data-density="compact"] {
+  --table-row-pad: var(--table-density-compact);
+}
+
+[data-env="development"] .env-banner {
+  display: block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-fast: 0ms;
+    --motion-normal: 0ms;
+  }
+}

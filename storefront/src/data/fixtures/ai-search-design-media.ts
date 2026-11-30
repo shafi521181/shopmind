@@ -1,0 +1,52 @@
+/**
+ * Design/09. AI Search Results.html imagery — merchandising preview only.
+ */
+const g = (id: string) => `https://lh3.googleusercontent.com/aida-public/${id}`;
+
+export const aiSearchDesignMedia = {
+  accentum: g(
+    "AB6AXuDXqR8tk3MaoXgtzFSZZl1lW9j5OxrSIXFLBFUfdL-Bdhd8fIuphtngYfD25Buyx22DWKVLcyMpM4QuUPnAo8YO2AK-Xbsp-aMIm_OhlqxbN5wVs1mKREJn-WQK-tiDxq54yzwk4e9ebRhx8nztD9Q4SU-yZSpjNkIvkE2fesRaBqzfdUA0xkGP1NZDwD8wb101dQEoH5sGGLJG6STiIf9aBgi_a8A9sEQXljxLiXc",
+  ),
+  spaceOne: g(
+    "AB6AXuDOF8RdcJcoD3eKbL3RD1S0IFEspHKSMD3sCgDJKenaEq_fUcrAojERN-hrUjJ4TMTkyTMPXKvjYGNWxzVu8h3EQks3A_OOyVA7cS2cL3Q254TCnV9Pp_bnQgv3eDdorEvCPcSt6aglUSXj87I3SLq_oNt_LkCrdVeRZyf0GUE6vPBmIOSKEWQt0nkqXMX9V51YAFcSS-Mt4IcrjeGx4SHhgdwpYOb2BdV_j110QEM",
+  ),
+  sonyCh720: g(
+    "AB6AXuCgn4K4BRP3kJBxdEPUNAx4uH_VIIs3g8S5dxNSNVik1Yr2mqIC1vf5hQ8XLJtang61PMX8DFqjtBRpsvZoLhrPQ9xEPRXQSBFswE7kIUNbowfOlxdZPK9AbnCcpR45AC9DtOUanwim_PjifGqg4d_bNz6TWD6v4coB5mnDP8NfIdB92vXNgnYkOSYSgXUlxf4rk06Lbft58elLpyOvnoKoYqf6QpwPZ2rRQKmAbZE",
+  ),
+  athM20x: g(
+    "AB6AXuAwp5Q0BN5rdpsOsyVOaiGQl1ETRLjXGH1BDk13Sfr6UF9Az-aRAxhHSW4xX4j1ATG_NzTehsHZGbgqUeuS-x-qI9TQzvyGvBJQQp5cDBZrRb8TQeEcPbj8i8x1_1slECantqT4_hVuYzK2hgOsb6c2cWqsA_bYvDddR2MdNo9Nk959bsJVjU9GyH-LVx87b1qz2F-QvNx-ZG4VvhwSepcMKYvb0EpnWNGXQXnfCXY",
+  ),
+  jblLive670: g(
+    "AB6AXuDSCh1oCyYjr_aZCQfcOB3f-xuLIobcBC1pdKxAzQcohgsRRhUuEjH7lyxUUNbW9_RxvLLLFvoUIq1eCYbxyyfmEbcgdvkcuevSprMEXd5RPQIlBxsRLShZMOO7_1I8N4i1AH52mzlDZyB7wRbCTwT0F_PP2CH6w0HzJ682NEe4NQ8iaKLWqETJ4rqpooGeySxPN9rEaoFBn86d322B5rON2AFXPYVboruUyEt11GE",
+  ),
+  edifierW820: g(
+    "AB6AXuAoorQmk21x1DRJdR6FeVdzzaGrei3HZx1mKWSMl5zaUXnAYi26A3Tmx0dMJLTROjXQHNGcE5mHNMQKxsOYyRyPP0ddhhTsk7bq-Aj_a5LCFFg3Hu5aTop4x9BQLV3VXKZ3ui0sMUkpXj9rm95PwbQ2DijpC2t0ZQTKSyeMXYPEa12IMvlFx6FrM1STRGa_jME0kQxr96Qv5f6bZ3Uc9i0SubH8BiVQOP_0iNXDbko",
+  ),
+  sennHd350: g(
+    "AB6AXuAjFibxgEj-rY_a5v3kZBdvJadIwPpy6T3QmUxAfUBKR2GZdJqUZPdxek2JVGpQYndSoO0TXib9b7v_7atidO-b-93kQsZqxylskmF-jUHwDFImgzg5Un06SkoNi3lU7Jdb94F7NNLa4DGolnQWiZQYahADqrGXyjDzBejjj-DOCFfdBHtdBd7tv-SC3_az_oOu7hLXiWgi8P4ddVrUbGK-FT6vfje5iy8Nn37bIj8",
+  ),
+  sonyWfC700: g(
+    "AB6AXuCYRf-XJrVNkshs67tSNgIyztP3JH16rcEcwP7TNMmKrLTuViRPwgLDN57lZx0eBT71CtEl-My5k6ujeE8IVLd09BX2cpJ0Xm-zh8oQdDD7zOHzcfebpoHR1U08KfrTFNhP1wAADfjW_50So__vWV6f71Q2FmXl-t-vLUMgSUbZvuj1DG5fgs12oSZTa7oF5n0m7FnLckWqyh-OnZcTBNNFfw0vlOy333kuJtKJQtg",
+  ),
+  sonoFlow: g(
+    "AB6AXuCrN50W3lQSy4qfnc2vOo1vdjvjtMhrNe0TJXMtKmexI6rK7-2t6DQBQMW3jwiuNp5c6KnZYQ73o78YShbcmibX3e5a7kl3-LRYUqGWZMxFeRsBazsYCfAT7rN4o1o3K9roSDhSjthJ1xsvk-EbQfolrzf07Kk0lWt8vut2RsJ8GKCDswRWmhcgfDbj8vV9FizzeU39A-QBiPo3SRpo-eJa_NVOn97jnH06sF2SuM4",
+  ),
+  catErgo: g(
+    "AB6AXuCopQGSnvZIj5UFWRZUjSRI47e4j9LsWRG2GIM2QkedIcUHQxQEN7WswkjguBvNTwpbudUpCSfuienAmvCTBFN1t254QgzafqWcaLd4hXYCOELUoVDSQoCP0iJRoUgdJYfM9ukKQqLxfl2kB1ghHEDhNZv8oC99f3wKUUsKy18Yr45Er6LFI9gO6bpMlNe8sVGRpyAWubLoGVvsYoVF2zaltUQMfkyMIJOjc0RnSUo",
+  ),
+  catMic: g(
+    "AB6AXuCRBngRewGb64xUGbGCW6M15y1wtVpKM5sel_HjWmS-dTCcmmCJIUUHwqJAl-0jfsMoGzzGP3wAJsxLQx4tGUyO7N84YRggkKEWfZLWPInUQ5uNtXR3HI8b23W6qee1WoWJtHCnKA0w6x60VJxttU9B7RaiSEPyu9tdTMbWTglEAqbZYJhNfWpBUWjicfuk5EtiaTnMd_yFdrWRwRAkUpC1JH9wxohsgstBnVGwG9k",
+  ),
+  catStand: g(
+    "AB6AXuArPI4clrdzdxR2ADxpAnUFm_L0dxkJLRo4BbLmuIyjKLA6vgvY51dJhr8Ggs8z4lLKQCb4bmfSe1RTeCWAe9FgLnPIponAqgf8wpTHDuEQqDx_KU1zonzmHl8EZ4GrykKmtzXuWimn4ILmuI4567Lc9PpYus6pSPttL2ofr3Tew9x8grdaA7UMx-o8o7OljSwZFk7FQPNfKfTzjGDM9qaVaeUDkEB4GhNTok_aSbo",
+  ),
+  catTws: g(
+    "AB6AXuAg7tD2kKIGSZonGNQXkRsxbacNwv3ZnPNXUJTSFVZZaRptRq3w8ugjqpMHTQ6ftPQFG3qsELFUgtRdnM7TzAxlNHD_Ik-mNXfUo7giyHDxDC2PsLSIuSlE0dvfzFoKsPstU1NFKiNSx9QcJX5F-E4n2V5VxOcpxuiMPtJkA2HbHi50Z0PcBCT_pRQx4YqGOg1h0U4DiFx4fUsWgcqMTOT-DJRqIPeMebVz5BKDO4g",
+  ),
+  compareAccentum: g(
+    "AB6AXuCBKQQNDf2X6pLkMsVT7ek2bDaAWf4CAUubX0CkRmoIxsTqjjDVmzeb0oLvVXLEDYf_K7j-qZo383ydb13IqpzACl4_CQ29rBMl9zIacm8oGof-UfmSX85H8DwZlNiCm8IJg2rw166ykTQKZJM5NkcgCEAM1OhkKCq6NdXd9k4XvE66vvMOP39Xyu5jmWWglNtJ-rJp7KPst9gDqFDOHNlEbHCU7EmteJnkcvOrgaw",
+  ),
+  compareSpaceOne: g(
+    "AB6AXuBR0inJgdQttZcccCnorsjMLdNNvzxafqlihOY6JVrnRliqvLqlDrFwiJju6Kyz78g52eblN8aCWE4zuxrt0f81vWLAsPmwwxveCmO3cy07mUB5m50UF7AShSqI9GsZ9GA4aEjVE2sI1Wx_ZaLJv9-M6JkP_OmPPjDPGLCTBQtdVzsraTV2APEHtTrh2EUsdQaHO25Bc3wJeG6Ax5pINq1epddZ2n0iW6eKfk4zn4s",
+  ),
+} as const;

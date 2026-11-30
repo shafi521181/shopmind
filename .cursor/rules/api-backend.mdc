@@ -1,0 +1,15 @@
+---
+description: Laravel API and backend conventions
+globs: backend/**/*.php
+alwaysApply: false
+---
+
+# API / backend
+
+- Version public HTTP APIs under `/api/v1`.
+- Validate with Form Requests; authorize with Policies/Gates.
+- Return API Resources / consistent JSON envelopes.
+- Keep controllers thin; put business logic in Services/Actions.
+- Queue and cache via config — Redis when available, database/file acceptable locally.
+- Payments and inventory are server-authoritative with idempotency where required.
+- Never expose OpenAI, payment, or storage secrets to frontends.

@@ -1,0 +1,12 @@
+---
+description: Testing and verification expectations
+globs:
+alwaysApply: true
+---
+
+# Testing & verification
+
+- After foundation or feature work: run relevant lint/build/boot checks.
+- Do not claim success if a command failed.
+- Prefer feature tests for API mutations; component/unit tests for critical UI logic.
+- Manual verification steps must be concrete (URL, command, expected result).

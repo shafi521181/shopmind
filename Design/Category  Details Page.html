@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-container-highest":"#e3e2e0","on-error":"#ffffff","on-secondary-fixed-variant":"#783200","on-surface-variant":"#484555","tertiary":"#3f3f3f","primary-fixed":"#e5deff","surface":"#faf9f6","outline-variant":"#c9c4d8","on-secondary-fixed":"#341100","outline":"#797587","tertiary-fixed-dim":"#c8c6c5","surface-container-high":"#e9e8e5","on-surface":"#1a1c1a","on-error-container":"#93000a","primary-fixed-dim":"#c9bfff","on-background":"#1a1c1a","background":"#faf9f6","on-tertiary":"#ffffff","surface-dim":"#dbdad7","secondary-fixed-dim":"#ffb690","surface-container":"#efeeeb","on-tertiary-fixed":"#1c1b1b","primary-container":"#5634d9","error":"#ba1a1a","on-secondary-container":"#5c2400","on-tertiary-container":"#cecbcb","on-primary-fixed":"#1b0063","secondary":"#9d4300","secondary-fixed":"#ffdbca","on-tertiary-fixed-variant":"#474746","on-primary-container":"#cfc6ff","surface-variant":"#e3e2e0","on-secondary":"#ffffff","on-primary":"#ffffff","inverse-surface":"#2f312f","on-primary-fixed-variant":"#451ac9","surface-container-lowest":"#ffffff","tertiary-fixed":"#e5e2e1","surface-container-low":"#f4f3f1","surface-tint":"#5e3ee1","tertiary-container":"#575656","secondary-container":"#fd761a","surface-bright":"#faf9f6","error-container":"#ffdad6","inverse-primary":"#c9bfff","inverse-on-surface":"#f2f1ee","primary":"#3e05c3"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1.5rem","margin":"3rem","space-sm":"0.5rem","gutter-sm":"1rem","space-lg":"1.5rem","space-xs":"0.25rem","space-md":"1rem","margin-sm":"1.25rem","space-xl":"2.5rem"},"fontFamily":{"headline-2xl-mobile":["Playfair Display"],"headline-xl-mobile":["Playfair Display"],"label-md":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-md":["Playfair Display"],"body-xl":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"headline-xl":["Playfair Display"],"label-lg":["Plus Jakarta Sans"],"price-display":["Plus Jakarta Sans"],"headline-sm":["Playfair Display"],"headline-2xl":["Playfair Display"],"headline-lg":["Playfair Display"],"headline-lg-mobile":["Playfair Display"]},"fontSize":{"headline-2xl-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"0em","fontWeight":"500"}],"body-xl":["18px",{"lineHeight":"28px","letterSpacing":"-0.005em","fontWeight":"400"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"price-display":["20px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"600"}],"headline-2xl":["56px",{"lineHeight":"64px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"500"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"0em","fontWeight":"500"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="bg-inverse-surface text-inverse-on-surface text-label-sm font-label-sm"><div class="max-w-[1440px] mx-auto px-margin flex items-center justify-between h-9"><span>Complimentary express delivery across Bangladesh on orders over ৳5,000</span><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-xs"><button class="text-inverse-on-surface font-semibold" type="button">EN</button><span class="opacity-40">/</span><button class="opacity-70 hover:opacity-100 transition-opacity" type="button">বাংলা</button></div><div class="h-3 w-px bg-white/20"></div><div class="flex items-center gap-1 cursor-pointer"><span>BDT (৳)</span><span class="material-symbols-outlined text-[14px]">expand_more</span></div></div></div></div><div class="max-w-[1440px] mx-auto px-margin h-20 flex items-center justify-between gap-space-xl"><div class="flex items-center gap-space-xl"><a class="flex items-center gap-space-xs group" data-path="shop" href="#"><span class="font-headline-md text-headline-md tracking-tight text-on-surface">ShopMind</span><span class="px-1.5 py-0.5 rounded-full bg-primary-container text-on-primary-container text-label-sm font-label-sm tracking-wider uppercase flex items-center gap-0.5"><span class="material-symbols-outlined text-[11px]">auto_awesome</span>AI</span></a><nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="text-on-surface font-semibold"><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="shop" href="#">Shop</a><a aria-current="page" class="transition-colors flex items-center gap-1.5 text-on-surface font-semibold" data-path="categories" href="#">Categories <span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span></a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="new-arrivals" href="#">New Arrivals</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="best-sellers" href="#">Best Sellers</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="deals" href="#">Deals</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="brands" href="#">Brands</a></nav></div><div class="flex-1 max-w-md"><div class="relative flex items-center w-full bg-surface-container-lowest rounded-full shadow-[0px_4px_20px_-2px_rgba(23,23,23,0.03)] px-space-md py-2 gap-space-sm"><span class="material-symbols-outlined text-primary-container text-[20px]">auto_awesome</span><input class="w-full bg-transparent border-0 text-on-surface placeholder:text-outline font-body-md text-body-md focus:outline-none" placeholder="Ask Lumière or describe aesthetic..." type="text"/><button class="text-outline hover:text-on-surface transition-colors p-1 rounded-full flex items-center" type="button"><span class="material-symbols-outlined text-[18px]">photo_camera</span></button><button class="text-outline hover:text-on-surface transition-colors p-1 rounded-full flex items-center" type="button"><span class="material-symbols-outlined text-[20px]">search</span></button></div></div><div class="flex items-center gap-space-lg"><a class="relative text-on-surface hover:text-primary transition-colors flex items-center" data-path="wishlist" href="#"><span class="material-symbols-outlined text-[24px]">favorite</span><span class="absolute -top-1 -right-1.5 w-4 h-4 rounded-full bg-inverse-surface text-inverse-on-surface text-[10px] font-bold flex items-center justify-center">3</span></a><a class="relative text-on-surface hover:text-primary transition-colors flex items-center" data-path="cart" href="#"><span class="material-symbols-outlined text-[24px]">shopping_bag</span><span class="absolute -top-1 -right-1.5 w-4 h-4 rounded-full bg-primary-container text-on-primary text-[10px] font-bold flex items-center justify-center">2</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-28 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- 1. BREADCRUMB -->
+<section class="max-w-[1440px] w-full mx-auto px-margin pt-6 pb-4">
+<nav class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant">
+<a class="hover:text-on-surface transition-colors" data-path="home" href="#">Home</a>
+<span class="opacity-40">/</span>
+<a class="hover:text-on-surface transition-colors" data-path="shop" href="#">Shop</a>
+<span class="opacity-40">/</span>
+<span class="text-on-surface font-semibold">Electronics</span>
+</nav>
+</section>
+<!-- 2. SIGNATURE CATEGORY EDITORIAL HERO -->
+<section class="max-w-[1440px] w-full mx-auto px-margin pb-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center bg-surface-container-low rounded-xl p-space-lg lg:p-space-xl">
+<!-- Left: 42% text column -->
+<div class="lg:col-span-5 flex flex-col justify-center space-y-space-md pr-0 lg:pr-space-md">
+<div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+<span>The Electronics Edit • 64 Curated Devices</span>
+</div>
+<h1 class="font-headline-2xl text-headline-2xl text-on-surface tracking-tight">
+          Technology for the Way You Live.
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+          Discover thoughtfully selected devices, intelligent essentials, and everyday technology designed to make more possible in modern Dhaka and beyond.
+        </p>
+<div class="flex flex-wrap items-center gap-space-sm pt-2">
+<button class="px-space-lg py-3 rounded-full bg-inverse-surface text-inverse-on-surface font-label-lg text-label-lg hover:opacity-90 transition-opacity" type="button">
+            Explore Electronics
+          </button>
+<button class="px-space-lg py-3 rounded-full bg-surface-container-lowest text-on-surface font-label-lg text-label-lg hover:bg-surface-container transition-colors shadow-sm" type="button">
+            Shop New Arrivals
+          </button>
+</div>
+<!-- Quick Stats -->
+<div class="grid grid-cols-3 gap-space-sm pt-6 mt-4 bg-surface-container-lowest/60 rounded-lg p-3">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Provenance</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">100% Genuine</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Warranty</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">2-Year Official</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Delivery</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Dhaka Same-Day</span>
+</div>
+</div>
+</div>
+<!-- Right: 58% Visual -->
+<div class="lg:col-span-7">
+<div class="relative w-full h-[460px] rounded-xl overflow-hidden shadow-md">
+<img class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" data-alt="Sophisticated minimalist modern desk and study workspace in a Dhaka duplex penthouse. Natural warm sunlight filters through expansive floor-to-ceiling linen curtains. An architectural aluminum unibody laptop rests beside a handcrafted walnut acoustic sound speaker, matte black sculptural noise-cancelling headphones resting on a marble block, and a small ceramic matcha cup. Muted ivory, warm oak, and brushed titanium tones, captured on medium format Hasselblad editorial aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMdHYgxAX_CpBEeZzAA8D_24PQVmeUqJn-JsAlx3WjUrAi2fR7MWNe-qFeIQXCGOC5UQGpy_DxZ_anPNg2Rn4Bujy8E_zULbyijnTbtuF80o5ZppX41BKC2dUfRwVhmbnD3vlVqF9VRagxXENJvHNuxpG6lshMM-Da_HEyktRAg9YRhLTWb1HSqUjauLKEsFlfVnCOGDldpbZNApGF1sbr2feXF5jLYo10TmkHdEQ"/>
+<div class="absolute bottom-4 left-4 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1.5 rounded-full flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary-container">verified</span>
+<span class="font-label-sm text-label-sm text-on-surface">Curated by Dhaka Atelier Tech Salon</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. VISUAL SUBCATEGORY DISCOVERY -->
+<section class="max-w-[1440px] w-full mx-auto px-margin pb-space-xl">
+<div class="flex items-end justify-between mb-space-md">
+<div>
+<p class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-semibold mb-1">Explore by Interest</p>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Find Your Kind of Technology.</h2>
+</div>
+<div class="hidden md:flex items-center gap-2">
+<button aria-label="Scroll left" class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+</button>
+<button aria-label="Scroll right" class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- 8 Curated Subcategory Cards -->
+<div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-gutter-sm">
+<!-- 1. Smartphones -->
+<a class="group flex flex-col bg-surface-container-lowest p-2.5 rounded-xl hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md" href="#">
+<div class="w-full aspect-square rounded-lg overflow-hidden mb-2 bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="Flagship minimalist flagship smartphone with flat glass matte titanium edges resting horizontally on a rough gray travertine slab, dramatic soft directional lighting, luxury editorial catalog styling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfgErYiQEevT5uoDj-MPq2TmrQygiHg1jC9X_CF1n3_G5Cs9s1I0tnOOvKkJ_LweBXKXDu6rLRyFM9B56o0X0bnSqViGU0koGbK8POx9v9napFq9GRuZ-Zw363dTXtl-PnGnPrzTep64hLGEro09ZHkqmMG6eOmgtUobF_dVhFwSCD-XmUuSREh6iS3Gus-clxOrYZETlitcg6gug1EiErPKdEsalRSkhU1BXJPW0"/>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:text-primary transition-colors truncate">Smartphones</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">14 models</span>
+</a>
+<!-- 2. Laptops & Computers -->
+<a class="group flex flex-col bg-surface-container-lowest p-2.5 rounded-xl hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md" href="#">
+<div class="w-full aspect-square rounded-lg overflow-hidden mb-2 bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="Sleek ultra-thin brushed aluminum laptop slightly opened showing high resolution screen on a warm Scandinavian oak wooden desk surface, warm golden studio morning light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3PGmd8Y_qttTEhexob1fM-WOiMhO_XOpSzIC0GhwOolGzMgWvIydh_azCyRav3eRMCjcvVImT4e7jzVc9pvqG6uuoTnS4NYqJECxbQZ_T1NO_fN6XBbpWtoiskYrONVj_03T0G7sIN7BNrTu9Or5enkTb53Pq1KiIbtqBJw1V3zGq0buYtYN7Abg5Y1cLS-OnGKu8ULWfKHLmH4D5d-VPOHnOkGfW2hmF0D-KIoA"/>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:text-primary transition-colors truncate">Laptops</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">12 models</span>
+</a>
+<!-- 3. Headphones & Audio -->
+<a class="group flex flex-col bg-surface-container-lowest p-2.5 rounded-xl hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md" href="#">
+<div class="w-full aspect-square rounded-lg overflow-hidden mb-2 bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="Sculptural over-ear active noise cancelling headphones with memory foam cushions and brushed champagne metal chassis on an ivory display plinth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2ZkmFqWyn1xXbVqVPH11_t9s8P9K38eZdXyjYqt7kcN6LEDuC4KtpYHktDCT_DE0iVN010JjnEl31zwX0hYs7-nDAS5YgRci3gtOJC1NXOy3m7vt8jUqBT43VuVJBYBIIVMlNMmNTQ7vfw_l1Qo4vtXSCHVs_qLEXSdfO_xBvKclmXdm57nGF-MG9Ho1Omk7fOSGRa2HqaHqnmj9sMo63_ol5cupCRuAAKdFRi8Q"/>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:text-primary transition-colors truncate">Headphones</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">18 models</span>
+</a>
+<!-- 4. Smartwatches & Wearables -->
+<a class="group flex flex-col bg-surface-container-lowest p-2.5 rounded-xl hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md" href="#">
+<div class="w-full aspect-square rounded-lg overflow-hidden mb-2 bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="Minimalist titanium digital smartwatch with top grain caramel Italian leather strap displayed against a neutral warm grey plaster backdrop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNcs9SOrqZrRewpHgXlY0n8oTivrSVIIYM-Ejc7vT0KChYRZ9L5Yjp5ee8zumHIRiPJ2lssOdlUAe3gthrsfp3sTdxqBcJyyrlhIF8rvWUYRD4VqSaVngnskUp1aCr-Bp8QyQOkTMBvf6trnvQgeOyLXMrQGCMh7myrogzgIOmJMr-DRWSkJNxsw8RrDXqmREiTA_ye9WkyQfnwWX8oPstvnwnFwjsSP13fEfe9dg"/>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:text-primary transition-colors truncate">Wearables</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">9 models</span>
+</a>
+<!-- 5. Cameras & Photography -->
+<a class="group flex flex-col bg-surface-container-lowest p-2.5 rounded-xl hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md" href="#">
+<div class="w-full aspect-square rounded-lg overflow-hidden mb-2 bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="Vintage-modern mirrorless rangefinder camera with precision knurled brass control dials, tactile grip and pancake prime lens on dark polished slate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADoo5gA2FffXZ2Fx8cosu8MHMTQjaRWAKYf7ef84N1KGH6NLKcLkeXCGiFYsF8PMHrZEyT8LUCwquNKn5SOqk3p9peL2N5lOIPP46r-eFUKgF4ZvPH60DY6cn_W45MifMldNmy-KNE0NQRnbD0QUAwbeSRtRt0FHQkmWKZ5UsK8GxGb69OXxxvp1OpNGRmbF3nKoePxj275BzMx2rSggVuWUlyQdDtcKPHC_XYy-U"/>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:text-primary transition-colors truncate">Cameras</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">6 models</span>
+</a>
+<!-- 6. Gaming & Accessories -->
+<a class="group flex flex-col bg-surface-container-lowest p-2.5 rounded-xl hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md" href="#">
+<div class="w-full aspect-square rounded-lg overflow-hidden mb-2 bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="Custom anodized aluminum mechanical keyboard with muted retro keycaps and an ergonomic wireless precision dark metal mouse on wool felt pad." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsHZasAZyqOZ6ZWAnJ5ncwThJymaMUQ652xDGW6_gqsGbf8dD2IvrpGbIuwZjXADdAJTQ6408o4O_YftltIyhYWpunjMn8DzDx8yoqxS-RyF1rQgXFYsdgxH_su_hx6EELzXPWVrWUq04WaKx0aUk31V0sDM1uGJWVvm2aqsDH2ln1M5XxhA6e9MdF7oiO-7k4k7NcFld3VLBE99mbq0ubx5YbOyEeJcTA4yu76KI"/>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:text-primary transition-colors truncate">Gaming Gear</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">11 models</span>
+</a>
+<!-- 7. Smart Home -->
+<a class="group flex flex-col bg-surface-container-lowest p-2.5 rounded-xl hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md" href="#">
+<div class="w-full aspect-square rounded-lg overflow-hidden mb-2 bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="Modern indoor ambient air quality monitor cylinder and soft atmospheric architectural ring lamp in a contemporary living space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDWoj9P0gG4ptTVQXO3P-VoIM2A_8CB4GhAki6M7lcU8VXNpAqvp48MK_T0Kq1ZPkNeALYXOYgfDkXuz3mNsBT2ynmRSxZxqxfh-7oNd6D_Q4ylKgJ5XA8aJg-k0EIB0hvlH5IXS0aAdRFy3T-al92_xTM7A04jcbBXX0adv0pYg0Cb5hZVrakl42-CU9A6fyw4o-2bzlMrW5TKUXxRvCEHc8hgscqMdkTEQqcjKw"/>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:text-primary transition-colors truncate">Smart Home</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">5 models</span>
+</a>
+<!-- 8. Power & Charging -->
+<a class="group flex flex-col bg-surface-container-lowest p-2.5 rounded-xl hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md" href="#">
+<div class="w-full aspect-square rounded-lg overflow-hidden mb-2 bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="Sculptural multi-device fast wireless charging dock carved from solid American walnut and matte ceramic stoneware with braided fabric cable." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsBplobwmyQSjEVrxwsGl1eITCGjkU3ywQ0pzJMpbVvf5fK3g_NzWvwISvExCIukkx4Cj7YLrVM2v78sxVHOyCuCraCLVGzrqdzCMcBysod8utCmqOc-CD3ZNR5valbFRvu-U4GEzGXcmxE8GYy8paSK2Q1b1NA5a831eTvKpS3Bl0Winvu868WX21iDeHZl-vfied2oD0-e-B4_xzhSckaxB7zVerZrNR-z3lkNU"/>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:text-primary transition-colors truncate">Power &amp; Hubs</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">8 models</span>
+</a>
+</div>
+</section>
+<!-- 4. FEATURED CATEGORY COLLECTIONS -->
+<section class="max-w-[1440px] w-full mx-auto px-margin pb-space-xl">
+<div class="mb-space-md">
+<p class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-semibold mb-1">Curated for Every Moment</p>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Thematic Ensembles</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-10 gap-gutter">
+<!-- Dominant Left Card (60% / 6 cols) -->
+<div class="lg:col-span-6 relative rounded-xl overflow-hidden min-h-[480px] flex flex-col justify-end p-space-xl text-on-tertiary group shadow-md">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A curated high-productivity workspace setup featuring an ultrawide curved monitor displaying clean software, a minimalist brass task lamp, mechanical custom keyboard, matte wool felt desk protector, and a discreet studio subwoofer in an upscale creative office." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC3zkg1PIHs7scf5N8C7LIiiGas2sLJrDVAxbodJ6iw32YE2RgKFFoG-trDIwS4gsPjjEce5iQITTY_TVq9Hc9Y8-SVcq4evwFeP22fO9naiLehhHI3LjWj_QmdlT4DUMChfnoZUylTPytTVIlY2RFXWHxn4vkxP1VDMo8jxiwtqLIwpTWfCTSOQywZ9etQH9ofeMhkGmYyL8RgJsQGAKMWeyjSr4ngqh-V3PdvPDY')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-inverse-surface/40 to-transparent"></div>
+<div class="relative z-10 space-y-space-xs max-w-lg">
+<span class="px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-md text-white font-label-sm text-label-sm uppercase tracking-wider inline-block">Atelier Productivity</span>
+<h3 class="font-headline-xl text-headline-xl text-white">Work Smarter</h3>
+<p class="font-body-md text-body-md text-tertiary-fixed max-w-md">Curated for architects, executives, and creators in Dhaka who demand focus, speed, and tactile sensory clarity.</p>
+<div class="pt-2">
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-white font-semibold hover:underline" href="#">
+              Explore Collection <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Right 2 Stacked Cards (40% / 4 cols) -->
+<div class="lg:col-span-4 flex flex-col gap-gutter">
+<!-- Top Right Card -->
+<div class="relative rounded-xl overflow-hidden flex-1 min-h-[224px] flex flex-col justify-end p-space-lg text-on-tertiary group shadow-md">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="An audiophile sanctuary with brushed metal precision headphones on a walnut block, an ambient warm vacuum tube audio amplifier giving off orange glow, and an artisanal tabletop speaker on a terrazzo shelf." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAR78QwCQzMHXNRQ-A9d_s0-tmGLieZ7keNjfoxiVQheAIABtNytHglVoU6HaSwr60hZYhBY9vzpwwfBW8GN8SBdUaWTjiCtQZJf93_Wj68UdYMIFueGAduYb74dSD84KRFeYJzTxZtFr_XuRFpvbJx_VCL_oUPvcD0iZe8BbdfFhDTXwOm9GY8FWh_bj-bRPs7z4iI7fu3UU8pkm7QpXEc-QPEcA1M_3_mgKOcFZ0')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-inverse-surface/40 to-transparent"></div>
+<div class="relative z-10 space-y-1">
+<span class="px-2 py-0.5 rounded-full bg-white/20 backdrop-blur-md text-white font-label-sm text-label-sm uppercase tracking-wider inline-block">Acoustic Purity</span>
+<h3 class="font-headline-md text-headline-md text-white">Sound, Perfected</h3>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-white font-semibold hover:underline" href="#">
+              Explore Audio <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Bottom Right Card -->
+<div class="relative rounded-xl overflow-hidden flex-1 min-h-[224px] flex flex-col justify-end p-space-lg text-on-tertiary group shadow-md">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Modern smart home living setting with subtle ambient architectural cove lighting, an ultra sleek biometric keypad entry lock, and a sculptural air purifier seamlessly integrated into modern Dhaka interior design." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAJQkE5TaM4A9hh_Xuviyb7hoGrmjqRQRsuGxxtMflBMpm1JCoqCK579pmJ2nu9p2_5vxJa2AxJ5olWdfXdhYcrzNNSEkfSvWNdbuaVkHde_ilvcx765Qp35d8USEO3smsnOMabweVw2BYgObphzOpR-6xFE5iJrZarIOPWimaEu3Vr7C1bcC9eQioJipgmXEEKsBZR9dOetASgkwtr0U1cjIVu43JO3omxtrSnGx0')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-inverse-surface/40 to-transparent"></div>
+<div class="relative z-10 space-y-1">
+<span class="px-2 py-0.5 rounded-full bg-white/20 backdrop-blur-md text-white font-label-sm text-label-sm uppercase tracking-wider inline-block">Ambient Systems</span>
+<h3 class="font-headline-md text-headline-md text-white">Connected Living</h3>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-white font-semibold hover:underline" href="#">
+              Explore Smart Living <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. AI CATEGORY DISCOVERY BAR -->
+<section class="max-w-[1440px] w-full mx-auto px-margin pb-space-xl">
+<div class="bg-surface-container-low rounded-xl p-space-lg lg:p-space-xl relative overflow-hidden shadow-sm">
+<!-- AI Glow Backdrop Accent -->
+<div class="absolute -right-20 -top-20 w-80 h-80 rounded-full bg-primary-container/10 blur-3xl pointer-events-none"></div>
+<div class="max-w-3xl mx-auto text-center space-y-2 mb-space-md">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm uppercase tracking-wider">
+<span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+<span>Shop Smarter with AI</span>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-on-surface">Tell Us What You Need.</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Describe your ideal device, compare options across technical specifications, or discover matching systems within your BDT budget.</p>
+</div>
+<!-- AI Prompt Bar -->
+<div class="max-w-2xl mx-auto">
+<div class="flex items-center bg-surface-container-lowest rounded-full p-2 shadow-md">
+<span class="material-symbols-outlined text-primary-container ml-3 text-[22px]">arrow_back_ios_new</span>
+<input class="flex-1 bg-transparent border-0 px-space-sm font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none" placeholder="Find a lightweight laptop under ৳80,000 for everyday remote work..." type="text"/>
+<button aria-label="Visual camera search" class="p-2 text-outline hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">photo_camera</span>
+</button>
+<button aria-label="Voice search" class="p-2 text-outline hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">mic</span>
+</button>
+<button class="flex items-center gap-1.5 px-space-lg py-2.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md font-semibold hover:opacity-95 transition-opacity ml-1" type="button">
+<span>Ask ShopMind AI</span>
+</button>
+</div>
+<!-- Prompt Chips -->
+<div class="flex flex-wrap items-center justify-center gap-2 mt-4">
+<button class="px-3 py-1.5 rounded-full bg-surface-container-lowest hover:bg-primary-fixed text-on-surface text-label-sm font-label-sm transition-colors shadow-sm" type="button">
+            🎧 Best headphones for office calls in Gulshan
+          </button>
+<button class="px-3 py-1.5 rounded-full bg-surface-container-lowest hover:bg-primary-fixed text-on-surface text-label-sm font-label-sm transition-colors shadow-sm" type="button">
+            📱 Compare smartphones under ৳50,000
+          </button>
+<button class="px-3 py-1.5 rounded-full bg-surface-container-lowest hover:bg-primary-fixed text-on-surface text-label-sm font-label-sm transition-colors shadow-sm" type="button">
+            💻 Laptop for Figma &amp; graphic design
+          </button>
+<button class="px-3 py-1.5 rounded-full bg-surface-container-lowest hover:bg-primary-fixed text-on-surface text-label-sm font-label-sm transition-colors shadow-sm" type="button">
+            ⌚ Smartwatch with 7-day battery life
+          </button>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. CATEGORY PRODUCT LISTING INTRO & TOOLBAR -->
+<section class="max-w-[1440px] w-full mx-auto px-margin pb-space-md">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm pb-space-sm">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Explore All Electronics</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">64 devices selected for uncompromising performance, provenance, and aesthetic grace.</p>
+</div>
+<!-- Controls Toolbar -->
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-label-md text-label-md text-on-surface-variant mr-2">Showing 1–12 of 64 pieces</span>
+<div class="flex items-center gap-1 bg-surface-container-lowest px-3 py-2 rounded-lg shadow-sm text-on-surface font-label-md text-label-md cursor-pointer">
+<span>Sort: Curated Recommended</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</div>
+<!-- Grid View Density -->
+<div class="hidden sm:flex items-center bg-surface-container-lowest p-1 rounded-lg shadow-sm">
+<button aria-label="4 column layout" class="p-1 rounded bg-surface-container text-on-surface" type="button">
+<span class="material-symbols-outlined text-[18px]">grid_view</span>
+</button>
+<button aria-label="3 column layout" class="p-1 rounded text-on-surface-variant hover:text-on-surface" type="button">
+<span class="material-symbols-outlined text-[18px]">view_column</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Active Filters Row -->
+<div class="flex flex-wrap items-center gap-2 pt-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mr-1">Active:</span>
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">
+        Category: Electronics <button aria-label="Remove filter" class="hover:text-error" type="button">✕</button>
+</span>
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">
+        Subcategory: Audio <button aria-label="Remove filter" class="hover:text-error" type="button">✕</button>
+</span>
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">
+        Price: ৳15,000 – ৳60,000 <button aria-label="Remove filter" class="hover:text-error" type="button">✕</button>
+</span>
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">
+        In Stock (Dhaka Hub) <button aria-label="Remove filter" class="hover:text-error" type="button">✕</button>
+</span>
+<button class="text-primary font-label-sm text-label-sm font-semibold hover:underline ml-2" type="button">Clear All</button>
+</div>
+</section>
+<!-- 7. SPLIT CATALOG: SIDEBAR (260px) + PRODUCT GRID (4 COLUMNS) -->
+<section class="max-w-[1440px] w-full mx-auto px-margin pb-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Dynamic Electronics Filter Sidebar (approx 260px / 3 cols) -->
+<aside class="lg:col-span-3 bg-surface-container-lowest p-space-md rounded-xl space-y-space-md shadow-sm">
+<div class="flex items-center justify-between pb-2">
+<span class="font-label-lg text-label-lg text-on-surface font-bold uppercase tracking-wider">Refine By</span>
+<button class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface" type="button">Reset</button>
+</div>
+<!-- Facet: Subcategories -->
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Subcategories</span>
+<div class="space-y-1.5 font-body-md text-body-md">
+<label class="flex items-center justify-between cursor-pointer text-on-surface hover:text-primary">
+<span class="flex items-center gap-2">
+<input class="rounded accent-primary-container" type="checkbox"/>
+<span>Smartphones</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">14</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer text-on-surface hover:text-primary">
+<span class="flex items-center gap-2">
+<input class="rounded accent-primary-container" type="checkbox"/>
+<span>Laptops</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">12</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer text-on-surface hover:text-primary font-semibold">
+<span class="flex items-center gap-2">
+<input checked="" class="rounded accent-primary-container" type="checkbox"/>
+<span>Audio &amp; Sound</span>
+</span>
+<span class="font-label-sm text-label-sm text-primary">18</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer text-on-surface hover:text-primary">
+<span class="flex items-center gap-2">
+<input class="rounded accent-primary-container" type="checkbox"/>
+<span>Wearables</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">9</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer text-on-surface hover:text-primary">
+<span class="flex items-center gap-2">
+<input class="rounded accent-primary-container" type="checkbox"/>
+<span>Cameras</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">6</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer text-on-surface hover:text-primary">
+<span class="flex items-center gap-2">
+<input class="rounded accent-primary-container" type="checkbox"/>
+<span>Smart Home</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">5</span>
+</label>
+</div>
+</div>
+<!-- Facet: Price Range -->
+<div class="space-y-2 pt-2">
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Price Range (BDT)</span>
+<div class="flex items-center gap-2">
+<div class="bg-surface-container px-2 py-1 rounded text-label-md font-label-md text-on-surface flex-1">
+              ৳15,000
+            </div>
+<span class="text-on-surface-variant">—</span>
+<div class="bg-surface-container px-2 py-1 rounded text-label-md font-label-md text-on-surface flex-1">
+              ৳60,000
+            </div>
+</div>
+<!-- Price Track Mockup -->
+<div class="w-full bg-surface-container h-1.5 rounded-full relative mt-2">
+<div class="absolute left-1/6 right-1/3 bg-primary-container h-full rounded-full"></div>
+<div class="absolute left-1/6 -top-1 w-3.5 h-3.5 rounded-full bg-surface-container-lowest shadow border border-outline-variant"></div>
+<div class="absolute right-1/3 -top-1 w-3.5 h-3.5 rounded-full bg-surface-container-lowest shadow border border-outline-variant"></div>
+</div>
+</div>
+<!-- Facet: Brands -->
+<div class="space-y-2 pt-2">
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Brands</span>
+<div class="space-y-1.5 font-body-md text-body-md">
+<label class="flex items-center gap-2 cursor-pointer text-on-surface">
+<input checked="" class="rounded accent-primary-container" type="checkbox"/>
+<span>Sony Maison</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer text-on-surface">
+<input checked="" class="rounded accent-primary-container" type="checkbox"/>
+<span>Bang &amp; Olufsen</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer text-on-surface">
+<input class="rounded accent-primary-container" type="checkbox"/>
+<span>Apple</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer text-on-surface">
+<input class="rounded accent-primary-container" type="checkbox"/>
+<span>Keychron</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer text-on-surface">
+<input class="rounded accent-primary-container" type="checkbox"/>
+<span>Sennheiser</span>
+</label>
+</div>
+</div>
+<!-- Facet: Battery Life & Connectivity -->
+<div class="space-y-2 pt-2">
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Battery Life</span>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2 py-1 bg-primary-fixed text-on-primary-fixed text-label-sm font-label-sm rounded cursor-pointer">30h+ Active</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface text-label-sm font-label-sm rounded cursor-pointer hover:bg-surface-container-high">40h+</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface text-label-sm font-label-sm rounded cursor-pointer hover:bg-surface-container-high">60h Ultra</span>
+</div>
+</div>
+<!-- Facet: Warranty & Dhaka Speed -->
+<div class="space-y-2 pt-2">
+<span class="font-label-md text-label-md text-on-surface font-semibold block">Concierge Fulfillment</span>
+<label class="flex items-center gap-2 cursor-pointer text-on-surface text-body-md font-body-md">
+<input checked="" class="rounded accent-primary-container" type="checkbox"/>
+<span>Gulshan 3-Hour Express</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer text-on-surface text-body-md font-body-md">
+<input class="rounded accent-primary-container" type="checkbox"/>
+<span>Official BD 2-Year Direct</span>
+</label>
+</div>
+</aside>
+<!-- Product Grid (9 cols -> 4 cards per row) -->
+<div class="lg:col-span-9">
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter">
+<!-- Product Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm flex flex-col group hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md">
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container mb-3">
+<span class="absolute top-2 left-2 z-10 px-2 py-0.5 rounded-full bg-inverse-surface text-inverse-on-surface font-label-sm text-label-sm uppercase tracking-wider">Atelier Winner</span>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Sony WH-1000XM5 wireless active noise-cancelling headphones in matte platinum silver finish floating on warm neutral studio background with soft studio shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATkEaoNkqf5GTiQfenFC_MwRYo9qPS86pE-rwsSZnIJaxR-3x_2aqUYIXnTo_FZS-Na-0cm96HgRQ2JDtppM5TNWtwwk8LucSmeWbI4IMuokVn-lTRvxpLr8wwhsP8qXnvijr4aecWvcr2-R14nyYU9gL-qHgcyMpSxv2o_vK5NqxyJo7IwlPNSWhiFM1otvY2EDPKBfvXsmJ5E92bLdysJGUrkBWvMfVuZcyMzJc"/>
+<button aria-label="Add to wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-error flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-1 text-label-sm font-label-sm text-secondary-container mb-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface font-semibold">4.8</span>
+<span class="text-on-surface-variant">(248)</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">Sony WH-1000XM5 Studio</h3>
+<p class="font-body-md text-body-md text-on-surface-variant truncate">Industry-leading noise cancellation</p>
+<div class="mt-auto pt-3 flex items-center justify-between">
+<div>
+<span class="font-price-display text-price-display text-on-surface">৳39,900</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant line-through ml-1.5">৳44,900</span>
+</div>
+<button aria-label="Add to bag" class="w-9 h-9 rounded-full bg-inverse-surface text-inverse-on-surface hover:bg-primary-container transition-colors flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm flex flex-col group hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md">
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container mb-3">
+<span class="absolute top-2 left-2 z-10 px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm uppercase tracking-wider">New Arrival</span>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Keychron Q1 Pro custom wireless mechanical keyboard with CNC machined frosted black aluminum body, double-shot PBT spherical keycaps, warm brass knob accent, resting on leather desk mat." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhAo7B9Yf9BE5AwD4_-ENhMKYVl-W_axmIoPBjDPG_g9Z4u6_EDEWEvjUGW5uO7PPN7ImTXr62thDF0CqHjXccN3g9KCJ3eyt2riYRVIyJbzsGcyJXCZxmmcRMmxHzbxlr5cT8Dt587YQYlTHIOLkBSMKUa_9a6mAdBb8B83HGBvNoSe_2xms1xep0g8kujHQW79gSR8CDoP70duPpxsPsi9AHePbxRS1iQw_A9DI"/>
+<button aria-label="Add to wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-error flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-1 text-label-sm font-label-sm text-secondary-container mb-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface font-semibold">4.9</span>
+<span class="text-on-surface-variant">(42)</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">Keychron Q1 Pro Wireless</h3>
+<p class="font-body-md text-body-md text-on-surface-variant truncate">CNC Aluminum QMK/VIA Custom</p>
+<div class="mt-auto pt-3 flex items-center justify-between">
+<div>
+<span class="font-price-display text-price-display text-on-surface">৳22,500</span>
+</div>
+<button aria-label="Add to bag" class="w-9 h-9 rounded-full bg-inverse-surface text-inverse-on-surface hover:bg-primary-container transition-colors flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm flex flex-col group hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md">
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container mb-3">
+<span class="absolute top-2 left-2 z-10 px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm uppercase tracking-wider">Danish Craft</span>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Bang and Olufsen Beosound A1 2nd Gen compact waterproof Bluetooth speaker in brushed natural aluminum with vegetable-tanned leather carrying strap on textured limestone." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_zk2jyDZ1SV9zQTWXRH37woxtzDrTtC3Wo9IynKszGpb9qKCWdodJOvmQCsnNwhR0W7XN80DV4sR7U9Zmr4QjmNOixXZFnNn3__Bek65tdXxtBjD9bY0qH988ToaRphH-SpKz_MQph7CkSQBjKnk8pw_f9cPzYDXZXg1iTu36CwqGnj957zgugbYFVjUU-3fmB2DgW1Fuh_Q7pt8hSendd_UVRqLJb-vDRyKf3CQ"/>
+<button aria-label="Add to wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-error flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-1 text-label-sm font-label-sm text-secondary-container mb-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface font-semibold">4.9</span>
+<span class="text-on-surface-variant">(86)</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">B&amp;O Beosound A1 Gen 2</h3>
+<p class="font-body-md text-body-md text-on-surface-variant truncate">True360 omnidirectional acoustic</p>
+<div class="mt-auto pt-3 flex items-center justify-between">
+<div>
+<span class="font-price-display text-price-display text-on-surface">৳34,500</span>
+</div>
+<button aria-label="Add to bag" class="w-9 h-9 rounded-full bg-inverse-surface text-inverse-on-surface hover:bg-primary-container transition-colors flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm flex flex-col group hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md">
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container mb-3">
+<span class="absolute top-2 left-2 z-10 px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm uppercase tracking-wider">Apple Silicon</span>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Apple MacBook Air M3 15-inch in Starlight anodized finish, ultra-thin profile shown open at a 45-degree angle resting gracefully on pale birch timber in clean architectural interior." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzj02auNtpZFV6haa6RJ3CEUeiop-yTsXxj4ACphAR43THrViRvNAdgE_UXN4egf2g2_2caw-b0xvNsYXo5hpDZtAfPvk3vNAebDu7VJ0kmEm4WHOFyAocuDXoc8XN6VsqMHZ1nLP6iAHGttm99DfD7sxoi7QuPVdWGhM1PpmbCDLVJW_CgdW70vilsbz55LXW4feEmB4wA5uGzR7jDCBWnabpmaNMq2JhXf3F_cA"/>
+<button aria-label="Add to wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-error flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-1 text-label-sm font-label-sm text-secondary-container mb-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface font-semibold">4.9</span>
+<span class="text-on-surface-variant">(114)</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">Apple MacBook Air 15" M3</h3>
+<p class="font-body-md text-body-md text-on-surface-variant truncate">16GB Unified / 512GB SSD</p>
+<div class="mt-auto pt-3 flex items-center justify-between">
+<div>
+<span class="font-price-display text-price-display text-on-surface">৳165,000</span>
+</div>
+<button aria-label="Add to bag" class="w-9 h-9 rounded-full bg-inverse-surface text-inverse-on-surface hover:bg-primary-container transition-colors flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. "TRENDING IN TECHNOLOGY" INTERRUPT CAROUSEL -->
+<section class="max-w-[1440px] w-full mx-auto px-margin pb-space-xl">
+<div class="bg-surface-container-low rounded-xl p-space-lg">
+<div class="flex items-end justify-between mb-space-md">
+<div>
+<div class="inline-flex items-center gap-1.5 text-secondary font-label-sm text-label-sm uppercase tracking-wider font-semibold mb-1">
+<span class="material-symbols-outlined text-[14px]">local_fire_department</span>
+<span>Real-Time Dhaka Demand</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Trending in Technology</h2>
+</div>
+<a class="font-label-lg text-label-lg text-primary font-semibold hover:underline" href="#">View All Trends →</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Trend Item 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-3 flex items-center gap-3 shadow-sm hover:shadow-md transition-shadow">
+<div class="w-20 h-20 rounded-lg overflow-hidden bg-surface-container shrink-0">
+<img class="w-full h-full object-cover" data-alt="DJI Osmo Pocket 3 handheld gimbal creator camera on mini tripod with modular handle and wireless lavalier microphone, crisp studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIg1VM1BCeKp0ZmhuyZKB1Az5pPh9DYt6EG4F6cbhapijibcg4mDDPz6tDyFjgpQkA0ktQF-f94f9kWyPg44A5e4s-Imo5AHoC7pRHpUMhvuo4Unj0JMn6O0Xl3DkGJNl7LKB-g7OgahsSSWvXgAMBgG3uEFKFuJpuDntrLLJC8TC0FXDyQGmoIgqPX-XZbvuOxx2u2RfmP6Zv9f2sCOlJzprmHPJNGrnVrHnjX2c"/>
+</div>
+<div class="flex-1 min-w-0">
+<span class="font-label-sm text-label-sm text-primary uppercase font-semibold">18 Sold Today</span>
+<h4 class="font-label-md text-label-md text-on-surface font-semibold truncate">DJI Osmo Pocket 3 Combo</h4>
+<span class="font-price-display text-price-display text-on-surface block mt-1">৳78,500</span>
+</div>
+<button aria-label="Quick bag" class="w-8 h-8 rounded-full bg-surface-container hover:bg-inverse-surface hover:text-white transition-colors flex items-center justify-center shrink-0" type="button">
+<span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+</button>
+</div>
+<!-- Trend Item 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-3 flex items-center gap-3 shadow-sm hover:shadow-md transition-shadow">
+<div class="w-20 h-20 rounded-lg overflow-hidden bg-surface-container shrink-0">
+<img class="w-full h-full object-cover" data-alt="Teenage Engineering TP-7 ultra-compact field audio recorder with motorized center tape reel and precision aluminum side rockers on pure white surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtiGd2XCNCVJ0NqEuzq_sdWl1ssYVywoHedsVCw2ehSEDYEwRAXTaVZVEJsM3IJkeFzHKE0ukj8qEsYqSXxua16w2KH9y9ohOjXpPbB47T_6sVccmLosgsLJcYpMiEaUoaosHkj0E5scH8ypvBk3OpkKx6OFse7OLZpzutc1h0iavPIu2LG6HtD9VQ6GMCtk4i5kOOVN--MDgEth0ZWc2oiO9tq0kRcp1no699xlI"/>
+</div>
+<div class="flex-1 min-w-0">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Rare Drop</span>
+<h4 class="font-label-md text-label-md text-on-surface font-semibold truncate">Teenage Eng. TP-7 Recorder</h4>
+<span class="font-price-display text-price-display text-on-surface block mt-1">৳142,000</span>
+</div>
+<button aria-label="Quick bag" class="w-8 h-8 rounded-full bg-surface-container hover:bg-inverse-surface hover:text-white transition-colors flex items-center justify-center shrink-0" type="button">
+<span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+</button>
+</div>
+<!-- Trend Item 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-3 flex items-center gap-3 shadow-sm hover:shadow-md transition-shadow">
+<div class="w-20 h-20 rounded-lg overflow-hidden bg-surface-container shrink-0">
+<img class="w-full h-full object-cover" data-alt="Nothing Phone 2 in dark gray transparent back glass showcasing Glyph interface lighting ribbons, elegant cinematic high-tech editorial shoot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHxiQR3MXuEEzGlgeoRGiv4H6qed5DIgWujqtkJuN296zWOibjsU8Mk-XdVTAyolhoDngpYMxUQ5cITJpKfGvydNOTEijDJvuwlwcqyPw6FpAezVpXIJIwd7JR7n_D13uXtQvsL1yq2TMIVdjLxG81n9I1cOnTe6iG376mAiMbz4ijkXVfO4R8soJ1qa7KNQBN1N8Qh7U126ooBWzT6gH-CcTAmOsOwwHeDhSjjdM"/>
+</div>
+<div class="flex-1 min-w-0">
+<span class="font-label-sm text-label-sm text-primary uppercase font-semibold">Fast Moving</span>
+<h4 class="font-label-md text-label-md text-on-surface font-semibold truncate">Nothing Phone (2) Dark Gray</h4>
+<span class="font-price-display text-price-display text-on-surface block mt-1">৳68,900</span>
+</div>
+<button aria-label="Quick bag" class="w-8 h-8 rounded-full bg-surface-container hover:bg-inverse-surface hover:text-white transition-colors flex items-center justify-center shrink-0" type="button">
+<span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+</button>
+</div>
+<!-- Trend Item 4 -->
+<div class="bg-surface-container-lowest rounded-xl p-3 flex items-center gap-3 shadow-sm hover:shadow-md transition-shadow">
+<div class="w-20 h-20 rounded-lg overflow-hidden bg-surface-container shrink-0">
+<img class="w-full h-full object-cover" data-alt="Sennheiser Momentum 4 wireless headphones in copper fabric accented headband and matte black earcups resting on raw concrete pedestal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhVA7FgGG92u1p7ac6k64vLoAQfpbwkAb6stvfMzh4MaHLWDNauhrzTx0VTBlb4Tt7N58W146Ca3DmxllxHxkZj9mnGAQ8tq-3wdwlgfz1nwPodV_oeJuDuULxDj4mDYu1W92M-VicIIJ6VG2PI_-r2yr6U25QOpN-QdMbBu1lAeCsVfp2mjnukdl6ow9nS_Kn4Kp5VkFrW92xICZwcWO6H1c24K9FQvUa_fYhLu0"/>
+</div>
+<div class="flex-1 min-w-0">
+<span class="font-label-sm text-label-sm text-primary uppercase font-semibold">60h Battery</span>
+<h4 class="font-label-md text-label-md text-on-surface font-semibold truncate">Sennheiser Momentum 4</h4>
+<span class="font-price-display text-price-display text-on-surface block mt-1">৳37,500</span>
+</div>
+<button aria-label="Quick bag" class="w-8 h-8 rounded-full bg-surface-container hover:bg-inverse-surface hover:text-white transition-colors flex items-center justify-center shrink-0" type="button">
+<span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. EDITORIAL CATEGORY CAMPAIGN BREAK -->
+<section class="max-w-[1440px] w-full mx-auto px-margin pb-space-xl">
+<div class="relative w-full rounded-2xl overflow-hidden min-h-[460px] flex items-center p-space-xl text-white shadow-xl">
+<!-- Background Image -->
+<div class="absolute inset-0 bg-cover bg-center" data-alt="An expansive modern open-concept Dhaka luxury loft living space with hand-plastered warm ivory walls, custom oak acoustic wall paneling, discreet high-end architectural wireless speakers, low-slung linen sofa, warm ambient glow of smart cove lights at dusk, museum-grade calm aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBQelSjClI2nq83AyhoikEQ7JhwruF6RBJJ4Iz0TZxkE8FRBDWDTCAk4Zs6lUSTjZMPrOpqkLwjjq59Bat8V3ytatYOyb1Otmn0_Su1vKdO8WRDQtni5GHXFu7gYpDfPGIcD4MXMHd0bhdLlh1-lAdfFLIMR7WF0ck634omNJP8ROlECJGvgYeLjpCCjiDoviT-ECjpflvk-n2Fj48KTc8GKEP-RjASvCrpaFpzRSE')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-inverse-surface/95 via-inverse-surface/60 to-transparent"></div>
+<!-- Content -->
+<div class="relative z-10 max-w-xl space-y-space-md">
+<span class="px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-white font-label-sm text-label-sm uppercase tracking-wider inline-block">The Connected Life</span>
+<h2 class="font-headline-2xl text-headline-2xl text-white leading-tight">Technology That Moves With You.</h2>
+<p class="font-body-lg text-body-lg text-tertiary-fixed">
+          In an era of relentless notifications, our curated tech essentials restore calm, tactile intimacy, and effortless connection within your home sanctuary.
+        </p>
+<div class="pt-2">
+<a class="inline-flex items-center gap-2 px-space-lg py-3 rounded-full bg-surface-container-lowest text-on-surface font-label-lg text-label-lg font-semibold hover:bg-surface-container transition-colors" href="#">
+            Shop the Acoustic Living Edit <span class="material-symbols-outlined text-[18px]">east</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. CONTINUED CATEGORY PRODUCTS (Row 2 - 4 Cards) -->
+<section class="max-w-[1440px] w-full mx-auto px-margin pb-space-xl">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Product Card 5 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm flex flex-col group hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md">
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container mb-3">
+<span class="absolute top-2 left-2 z-10 px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm uppercase tracking-wider">Hi-Res Audio</span>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Klipsch The Three Plus tabletop stereo speaker in handcrafted real walnut veneer with tactile spun metal switches and tactile woven tweed speaker grille cloth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsOH9SloDLEm9PE3zXCktgwYEMpN1zBTFBhx01m-uGsHncdVx9-AqlPZKTj-Whq7Bu3e60ejVS940n_Rj-6dOtdImUSyq2u2JgtAaN5UeoJY-fnq5sz-4WD4Ny0ypgrohAMuIj4BTbSbLzDSTxNzJZFnoSpnd-zrK3XpjHTx9wGSYCPvGJl1o_flcwh1ivqO12eu_0RYQS4va5CcYjjClYGgkqCGT-xcHcGQRxwMQ"/>
+<button aria-label="Add to wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-error flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-1 text-label-sm font-label-sm text-secondary-container mb-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface font-semibold">4.7</span>
+<span class="text-on-surface-variant">(31)</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">Klipsch The Three Plus Walnut</h3>
+<p class="font-body-md text-body-md text-on-surface-variant truncate">Handcrafted luxury heritage audio</p>
+<div class="mt-auto pt-3 flex items-center justify-between">
+<div>
+<span class="font-price-display text-price-display text-on-surface">৳42,000</span>
+</div>
+<button aria-label="Add to bag" class="w-9 h-9 rounded-full bg-inverse-surface text-inverse-on-surface hover:bg-primary-container transition-colors flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm flex flex-col group hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md">
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container mb-3">
+<span class="absolute top-2 left-2 z-10 px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm uppercase tracking-wider">Heritage Optics</span>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Leica D-Lux 7 Street Edition compact high-performance digital camera with knurled aperture ring, classic red dot logo, and woven wrist strap on dark volcanic rock." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_9BBpoQK7TS7p3LPsJRAdMaavFG0T3G6j-yCc_MndzSX1n5yd-TA1VuTECGxf9RM5kvorSKDKH395AepC83KUcW2QtaKvtbojo9mXf63VbsGppMBf4JkXxL9rbWwspH9ziPsttsCgwcui6X0lWS586p5KqXKvlEjHV6deo1CWKxKmpru30oLa550Mnqhgj_QZ_0EiqnDZARS4qoym-INNFndUS_XhjTO0Z1CxTZA"/>
+<button aria-label="Add to wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-error flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-1 text-label-sm font-label-sm text-secondary-container mb-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface font-semibold">4.9</span>
+<span class="text-on-surface-variant">(19)</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">Leica D-Lux 7 Street Edition</h3>
+<p class="font-body-md text-body-md text-on-surface-variant truncate">Fast Summilux f/1.7 DC Vario lens</p>
+<div class="mt-auto pt-3 flex items-center justify-between">
+<div>
+<span class="font-price-display text-price-display text-on-surface">৳138,000</span>
+</div>
+<button aria-label="Add to bag" class="w-9 h-9 rounded-full bg-inverse-surface text-inverse-on-surface hover:bg-primary-container transition-colors flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+<!-- Product Card 7 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm flex flex-col group hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md">
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container mb-3">
+<span class="absolute top-2 left-2 z-10 px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm uppercase tracking-wider">Pure Studio</span>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="AudioQuest DragonFly Cobalt USB DAC Headphone Amplifier in lustrous metallic cobalt blue finish plugged next to silver high-end headphones on wooden study desk." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnyz-G3gsPxxacCX06lCD7VX2ffMuf8jni2odgVJKFJM_DHL2km0ggJYCQBs1CLB6Egbq4v5Cmb-mSQCDdSMhv6n-UgdTrKvesL-Lg4Bpv1QfZWT-hdySqmp6jQj9KbkEh01c1fftWA3G7N43xesdkFccid_p1CGrCvDjjHdy7ak36izWPHlySXUUfj90g9XQnxWh0BIQ2vE-3baxx2hd2Lk06Y72R4zmS5Fwm63s"/>
+<button aria-label="Add to wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-error flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-1 text-label-sm font-label-sm text-secondary-container mb-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface font-semibold">4.8</span>
+<span class="text-on-surface-variant">(64)</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">AudioQuest DragonFly Cobalt</h3>
+<p class="font-body-md text-body-md text-on-surface-variant truncate">ES9038Q2M DAC &amp; audiophile amp</p>
+<div class="mt-auto pt-3 flex items-center justify-between">
+<div>
+<span class="font-price-display text-price-display text-on-surface">৳32,000</span>
+</div>
+<button aria-label="Add to bag" class="w-9 h-9 rounded-full bg-inverse-surface text-inverse-on-surface hover:bg-primary-container transition-colors flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+<!-- Product Card 8 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm flex flex-col group hover:-translate-y-1 transition-all duration-300 shadow-sm hover:shadow-md">
+<div class="relative w-full aspect-[4/5] rounded-lg overflow-hidden bg-surface-container mb-3">
+<span class="absolute top-2 left-2 z-10 px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm uppercase tracking-wider">Artisan Wood</span>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Studio Neat Minimalist sculpted walnut charging dock holding an iPhone and Apple Watch in standby bedside clock mode on textured plaster table." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZeLCKVu9TKcKEDNwBQzva0vud8ZSN-GkuzQO3Cg9n2Uo0Lh_npMoXrJfM38MR1ad4ugG6dEGeq5OVaml_oQ4QgKbLlUwrBFiKT-MvTA0Bv3KVikMHJUEAoruO9XpMFhqq3TQ39j1BOpvjv6t6vNV-X5k-ka-MyxoUWEpJnzEoeYj7ViuBL4e_IU_LV3b4CXldrS2V1CbVf7sXRbMaQic43lTQVcqI7sLkpjREwy0"/>
+<button aria-label="Add to wishlist" class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur text-on-surface hover:text-error flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-1 text-label-sm font-label-sm text-secondary-container mb-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface font-semibold">4.9</span>
+<span class="text-on-surface-variant">(92)</span>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">Studio Neat Dual Wood Dock</h3>
+<p class="font-body-md text-body-md text-on-surface-variant truncate">Solid American walnut &amp; brass weight</p>
+<div class="mt-auto pt-3 flex items-center justify-between">
+<div>
+<span class="font-price-display text-price-display text-on-surface">৳9,200</span>
+</div>
+<button aria-label="Add to bag" class="w-9 h-9 rounded-full bg-inverse-surface text-inverse-on-surface hover:bg-primary-container transition-colors flex items-center justify-center" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 11. PAGINATION & VELOCITY CONTROLS -->
+<section class="max-w-[1440px] w-full mx-auto px-margin pb-space-xl">
+<div class="flex flex-col items-center max-w-md mx-auto space-y-space-md text-center">
+<!-- Progress Bar -->
+<div class="w-full space-y-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Showing 12 of 64 curated pieces</span>
+<div class="w-full h-1 bg-surface-container rounded-full overflow-hidden">
+<div class="bg-primary-container h-full w-[19%] rounded-full"></div>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full sm:w-auto px-space-xl py-3 rounded-full bg-inverse-surface text-inverse-on-surface font-label-lg text-label-lg hover:opacity-90 transition-opacity" type="button">
+        Load Next 12 Devices
+      </button>
+<!-- Numbered Pagination -->
+<div class="flex items-center gap-1 font-label-md text-label-md">
+<button class="w-8 h-8 rounded-full bg-inverse-surface text-inverse-on-surface font-semibold flex items-center justify-center" type="button">1</button>
+<button class="w-8 h-8 rounded-full text-on-surface hover:bg-surface-container flex items-center justify-center" type="button">2</button>
+<button class="w-8 h-8 rounded-full text-on-surface hover:bg-surface-container flex items-center justify-center" type="button">3</button>
+<span class="px-1 text-on-surface-variant">...</span>
+<button class="w-8 h-8 rounded-full text-on-surface hover:bg-surface-container flex items-center justify-center" type="button">6</button>
+<button class="flex items-center gap-0.5 text-on-surface hover:text-primary ml-2 font-semibold" type="button">
+          Next <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 12. CATEGORY BUYING GUIDE ("Your Guide to Better Choices.") -->
+<section class="max-w-[1440px] w-full mx-auto px-margin pb-space-xl">
+<div class="border-t border-surface-container pt-space-xl mb-space-md">
+<div class="flex items-end justify-between">
+<div>
+<p class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-semibold mb-1">Editorial Intelligence</p>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Your Guide to Better Choices.</h2>
+</div>
+<a class="hidden sm:inline-flex items-center gap-1 font-label-lg text-label-lg text-primary font-semibold hover:underline" href="#">
+          View All Atelier Guides <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Guide Card 1 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+<div class="w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A traveller wearing refined silver noise-cancelling headphones while looking out from an airport lounge window into tropical sunset skies, cinematic documentary grain." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGNkR0E9iGunaAfXJtZclFDFHNt2__U5A9Y110UHnrWSKN0IQkH9zjRYy52kW-HR-9WHvFbDdDDL3jzwGwrQyubhCSwRivQTdycuYp0SeqymYCnrcCAzfzZyOtKZxlGF5bYS2MXAsoHP1ojvpvz2EweWfJsdJ_vxqXMfsdU-e8vvS46P695ig1hJAdqYzWW2Y5vYihDXpXUk6byfwTHtGRxcwS3wxlZXIRyrjTSdI"/>
+</div>
+<div class="p-space-md flex-1 flex flex-col space-y-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span class="text-primary font-semibold uppercase">Audio Engineering</span>
+<span>5 min read</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">How to Choose the Right Active Noise Cancelling Headphones</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Understanding Dhaka traffic attenuation, cabin pressure relief, and memory foam breathability in monsoon climates.</p>
+<div class="mt-auto pt-2">
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:underline inline-flex items-center gap-1">Read Guide →</span>
+</div>
+</div>
+</article>
+<!-- Guide Card 2 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+<div class="w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close up architectural angle of an ultra-slim laptop thermal heat sink and aluminum chassis exposed on a designer workshop counter, precision engineering lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqoCBsPCgTgk9EcYru-uIzvfl-9c_j-Ch3PMS33g-0SDV4jvCYJR62u6cd4G2gYKKAe2moOqLmu7fqMWXQkVt1u6FK7_Ltmz06Xm3-4dqAioLkvjmIakpCMP1ZOMr8dErebKLPxbFX8SLhpAgMDb3O4RYh2gews87LAko-oYgYMlZ8FJndI1CT35khrUQL7NkmjgkLK3XNFd2gL4hrwUOlV6gABs78PWADJAR-KWI"/>
+</div>
+<div class="p-space-md flex-1 flex flex-col space-y-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span class="text-primary font-semibold uppercase">Computing Power</span>
+<span>7 min read</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">The Executive Laptop Guide for Multi-Tasking &amp; Longevity</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Apple Silicon vs. Intel Core Ultra architectures: battery life under demanding Figma, CAD, and spreadsheet workloads.</p>
+<div class="mt-auto pt-2">
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:underline inline-flex items-center gap-1">Read Guide →</span>
+</div>
+</div>
+</article>
+<!-- Guide Card 3 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group flex flex-col">
+<div class="w-full aspect-[16/10] overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A vintage glowing vacuum tube headphone amplifier hooked up to an aluminum audiophile external DAC on a minimalist dark walnut listening shelf." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcqjahQMNodPdhbBWim4tNfHdjE8T26ulNwhOBrEaXDGHpZi-sXPlfPHHGHZ4LPsbQVEO_agzCOZaoHqUG391dR7QcGUa3N_kuxvgIr-jAAgD0lmCRVXKpMRUysvAkMdmQ0xknTFvhvSK2nxDmO1PTEqtRfeRsXwGoTYoYvixmDVrajAxq1c42Mp0pMoPtX137aFogWc_TWnop-5ophh7YNFYSLF2ggblejj2a_Aw"/>
+</div>
+<div class="p-space-md flex-1 flex flex-col space-y-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span class="text-primary font-semibold uppercase">Audiophile Systems</span>
+<span>4 min read</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Audiophile DACs &amp; Amps: Demystifying High-Res Sound</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Bitrates, high impedance headphones, and how a USB DAC unlocks spatial realism from standard streaming files.</p>
+<div class="mt-auto pt-2">
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:underline inline-flex items-center gap-1">Read Guide →</span>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- 13. AI RECOMMENDED FOR YOU ("Selected for Your Lifestyle") -->
+<section class="max-w-[1440px] w-full mx-auto px-margin pb-space-xl">
+<div class="bg-surface-container-low rounded-xl p-space-lg lg:p-space-xl">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm mb-space-md">
+<div class="space-y-1">
+<div class="inline-flex items-center gap-1 text-primary-container font-label-sm text-label-sm uppercase tracking-wider font-semibold">
+<span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+<span>Algorithmic Synergy</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Selected for Your Lifestyle</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Because you explored studio noise cancellation, our engine synthesized 3 complementary desk companions.</p>
+</div>
+<button class="self-start md:self-auto px-space-lg py-2.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md font-semibold hover:opacity-95 transition-opacity shadow-sm" type="button">
+          Add Complete Trio to Bag • Save ৳2,500
+        </button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Pick 1 -->
+<div class="bg-surface-container-lowest p-space-sm rounded-xl flex items-center gap-3 shadow-sm">
+<div class="w-24 h-24 rounded-lg overflow-hidden bg-surface-container shrink-0">
+<img class="w-full h-full object-cover" data-alt="Master and Dynamic solid walnut headphone stand with polished chrome steel weighted base in architectural studio setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBG7MV60MW7cQD-esWOPT7n_FFcUaNWf1A8iOcnhiLXWqnM_2-3AjedLvrvpqRbCgml77pmHAGUwBRzO_FFiBCf8NXz0pucBqYa7IGafj96-WISikeU4itUgtOkPSx4yQcTUO_SjhuUY4JCDGyBTMS9_KmKVl8xVZs0vKT3bSrbWFE621NuwxnXZ83YghRDXbg1V5EQVSAE3yJ5of2Dwym88QuB0c5Lon0gsR6hOz4"/>
+</div>
+<div class="flex-1 min-w-0">
+<span class="font-label-sm text-label-sm text-primary uppercase font-semibold">98% Match Rationale</span>
+<h4 class="font-label-md text-label-md text-on-surface font-semibold truncate">M&amp;D Walnut Headphone Stand</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Protects headband memory foam</p>
+<span class="font-price-display text-price-display text-on-surface block mt-1">৳9,500</span>
+</div>
+</div>
+<!-- Pick 2 -->
+<div class="bg-surface-container-lowest p-space-sm rounded-xl flex items-center gap-3 shadow-sm">
+<div class="w-24 h-24 rounded-lg overflow-hidden bg-surface-container shrink-0">
+<img class="w-full h-full object-cover" data-alt="Nomad rugged Horween leather protective case for iPhone with anodized aluminum buttons and natural patina texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5B62irF5L2pQuk46-1-_8dG6YOL0-9TtK_Od6tWjvrKj8Cyvrw9ovtsuZBesRP7EaEyLAU0q-FZOCvyR4912RKOhKcbdm8LwsCE9UYF1fl3gWEIMFYh6EkFqq57vEQ7AgyXyhrIRFdLyadi5RuJtGYJNizY2eT3W06YrMkLrjXemmI9PCRVrbIzK-y-QoQ59jYp5cyY9XPgL7UTL5U5kt44I44j1uX-NPOfai_Os"/>
+</div>
+<div class="flex-1 min-w-0">
+<span class="font-label-sm text-label-sm text-primary uppercase font-semibold">95% Match Rationale</span>
+<h4 class="font-label-md text-label-md text-on-surface font-semibold truncate">Nomad Rugged Leather Case</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Horween patina leather pairing</p>
+<span class="font-price-display text-price-display text-on-surface block mt-1">৳6,800</span>
+</div>
+</div>
+<!-- Pick 3 -->
+<div class="bg-surface-container-lowest p-space-sm rounded-xl flex items-center gap-3 shadow-sm">
+<div class="w-24 h-24 rounded-lg overflow-hidden bg-surface-container shrink-0">
+<img class="w-full h-full object-cover" data-alt="Anker Prime 67W ultra-compact gallium nitride GaN fast wall charger with foldable prongs and dual USB-C ports." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHPWjslB3I64dgo87J5IIw_EiIcJ66uxtXTVsewwgCUtw4wW9QjAwhK8sNZuyrJ_2DUnhEb03aFw2NhPI7mlF4NKDTuQdPn53mAFArXlW9ZuOWw6lhBW51n4gsFfAmm7F40ECKJ8dvAjHuxetn1UyU5_qz5z0CCbJ2NGVebd6zoV3Jwf8jzwE64uNSVLnrY7-jG3FDnh8dxOSP3c-HIrSNecYeOKTPyslOW67LohI"/>
+</div>
+<div class="flex-1 min-w-0">
+<span class="font-label-sm text-label-sm text-primary uppercase font-semibold">99% Match Rationale</span>
+<h4 class="font-label-md text-label-md text-on-surface font-semibold truncate">Anker Prime 67W GaN Wall Charger</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Powers laptop &amp; phones at once</p>
+<span class="font-price-display text-price-display text-on-surface block mt-1">৳5,400</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 14. TRUST & AUTHENTICITY ASSURANCE -->
+<section class="max-w-[1440px] w-full mx-auto px-margin pb-space-xl">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<!-- Pillar 1 -->
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary-container shrink-0">
+<span class="material-symbols-outlined text-[20px]">verified_user</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">100% Genuine Atelier Stock</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">Sourced direct from authorized manufacturers with verifiable serial provenance.</p>
+</div>
+</div>
+<!-- Pillar 2 -->
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary-container shrink-0">
+<span class="material-symbols-outlined text-[20px]">electric_bolt</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">3-Hour Dhaka Courier</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">Dispatched via secure temperature-regulated white-glove transport in Gulshan, Banani, &amp; Baridhara.</p>
+</div>
+</div>
+<!-- Pillar 3 -->
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary-container shrink-0">
+<span class="material-symbols-outlined text-[20px]">security</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">Official 2-Year BD Warranty</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">Immediate doorstep hardware swap and authentic parts servicing across Bangladesh.</p>
+</div>
+</div>
+<!-- Pillar 4 -->
+<div class="flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary-container shrink-0">
+<span class="material-symbols-outlined text-[20px]">support_agent</span>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">VIP Tech Concierge</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">Direct private unboxing, firmware calibration, and audiophile tuning (+880 9612 000 888).</p>
+</div>
+</div>
+</div>
+</section>
+</div></main><div class="fixed bottom-space-xl right-space-margin z-50"><button class="flex items-center gap-space-sm px-space-lg py-3 rounded-full bg-primary-container text-on-primary shadow-[0px_12px_32px_-4px_rgba(23,23,23,0.2)] hover:opacity-95 transition-all transform hover:-translate-y-0.5" type="button"><span class="material-symbols-outlined text-[20px]">arrow_back_ios_new</span><span class="font-label-lg text-label-lg">Ask ShopMind AI</span></button></div><footer class="w-full bg-inverse-surface text-inverse-on-surface"><div class="max-w-[1440px] mx-auto px-margin pt-space-xl pb-space-lg"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-space-xl pb-space-xl"><div class="lg:col-span-2 space-y-space-md"><div class="flex items-center gap-space-xs"><span class="font-headline-md text-headline-md tracking-tight text-white">ShopMind</span><span class="px-1.5 py-0.5 rounded-full bg-primary-container text-on-primary-container text-label-sm font-label-sm tracking-wider uppercase flex items-center gap-0.5"><span class="material-symbols-outlined text-[11px]">auto_awesome</span>AI</span></div><p class="font-body-md text-body-md text-tertiary-fixed-dim max-w-sm">Synthesizing global luxury curation and proactive intelligence for tastemakers across Bangladesh and beyond.</p></div><div><h4 class="font-label-lg text-label-lg text-white mb-space-md uppercase tracking-wider">Shop</h4><ul class="space-y-space-sm font-body-md text-body-md text-tertiary-fixed-dim"><li><a class="hover:text-white transition-colors" data-path="new-arrivals" href="#">New In</a></li><li><a class="hover:text-white transition-colors" data-path="curated-edits" href="#">Curated Edits</a></li><li><a class="hover:text-white transition-colors" data-path="best-sellers" href="#">Trending Now</a></li><li><a class="hover:text-white transition-colors" data-path="deals" href="#">Exclusive Drops</a></li></ul></div><div><h4 class="font-label-lg text-label-lg text-white mb-space-md uppercase tracking-wider">Categories</h4><ul class="space-y-space-sm font-body-md text-body-md text-tertiary-fixed-dim"><li><a class="hover:text-white transition-colors" data-path="categories" href="#">Electronics &amp; Audio</a></li><li><a class="hover:text-white transition-colors" data-path="artisanal-living" href="#">Artisanal Living</a></li><li><a class="hover:text-white transition-colors" data-path="fine-fragrance" href="#">Fine Fragrance</a></li><li><a class="hover:text-white transition-colors" data-path="ready-to-wear" href="#">Ready-to-Wear</a></li></ul></div><div><h4 class="font-label-lg text-label-lg text-white mb-space-md uppercase tracking-wider">Concierge &amp; Support</h4><ul class="space-y-space-sm font-body-md text-body-md text-tertiary-fixed-dim"><li><a class="hover:text-white transition-colors" data-path="ai-stylist" href="#">AI Personal Stylist</a></li><li><a class="hover:text-white transition-colors" data-path="express-delivery" href="#">Dhaka &amp; CTG Express</a></li><li><a class="hover:text-white transition-colors" data-path="order-tracking" href="#">Track Order</a></li><li><a class="hover:text-white transition-colors" data-path="customer-care" href="#">Private Concierge</a></li></ul></div><div><h4 class="font-label-lg text-label-lg text-white mb-space-md uppercase tracking-wider">Legal &amp; Payment</h4><ul class="space-y-space-sm font-body-md text-body-md text-tertiary-fixed-dim"><li><a class="hover:text-white transition-colors" data-path="terms-of-service" href="#">Terms of Service</a></li><li><a class="hover:text-white transition-colors" data-path="privacy-policy" href="#">Privacy Policy</a></li><li><a class="hover:text-white transition-colors" data-path="authenticity-guarantee" href="#">Authenticity Guarantee</a></li><li><a class="hover:text-white transition-colors" data-path="return-policy" href="#">Complimentary Returns</a></li></ul></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><span class="px-2 py-1 bg-white/10 rounded font-label-sm text-label-sm tracking-wider uppercase font-semibold text-white">bKash</span><span class="px-2 py-1 bg-white/10 rounded font-label-sm text-label-sm tracking-wider uppercase font-semibold text-white">Nagad</span><span class="px-2 py-1 bg-white/10 rounded font-label-sm text-label-sm tracking-wider uppercase font-semibold text-white">Visa</span><span class="px-2 py-1 bg-white/10 rounded font-label-sm text-label-sm tracking-wider uppercase font-semibold text-white">Mastercard</span><span class="px-2 py-1 bg-white/10 rounded font-label-sm text-label-sm tracking-wider uppercase font-semibold text-white">AMEX</span></div><p class="font-label-sm text-label-sm text-tertiary-fixed-dim">© 2025 ShopMind AI. All rights reserved.</p></div></div></footer></body></html>

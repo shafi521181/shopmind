@@ -1,0 +1,45 @@
+openapi: 3.0.3
+info:
+  title: ShopMind AI CMS, SEO, Promotions & Rewards API
+  version: 1.0.0
+  description: |
+    Phase 20. Server-side promotions. Ledger-backed rewards.
+    CMS cannot modify inventory or payment authority.
+servers:
+  - url: /api/v1
+paths:
+  /cms/homepage:
+    get:
+      summary: Published homepage sections
+      responses:
+        '200': { description: Homepage payload + SEO }
+  /cms/pages/{slug}:
+    get:
+      summary: Published CMS page
+      responses:
+        '200': { description: Page + SEO metadata }
+  /promotions/quote:
+    post:
+      summary: Server-side promotion quote
+      responses:
+        '200': { description: Discount breakdown + disclaimer }
+  /me/rewards:
+    get:
+      summary: Loyalty + store credit balances
+      responses:
+        '200': { description: Balances }
+  /staff/cms/pages:
+    post:
+      summary: Create CMS page (draft)
+      responses:
+        '201': { description: Page created }
+  /staff/promotions/campaigns:
+    post:
+      summary: Create campaign
+      responses:
+        '201': { description: Campaign created }
+  /staff/rewards/gift-cards:
+    post:
+      summary: Issue gift card (plaintext once)
+      responses:
+        '201': { description: Card + one-time code }

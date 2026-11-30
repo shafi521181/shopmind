@@ -1,0 +1,57 @@
+# Example supporting services for ShopMind AI staging/production-like hosts.
+# Does NOT deploy application code. Copy and adapt; do not run blindly on prod.
+# Requires explicit operator authorization before any production use.
+
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: shopmind_ai
+      MYSQL_USER: shopmind
+      MYSQL_PASSWORD: CHANGE_ME
+      MYSQL_ROOT_PASSWORD: CHANGE_ME_ROOT
+    volumes:
+      - shopmind_mysql:/var/lib/mysql
+    ports:
+      - "127.0.0.1:3306:3306"
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - shopmind_redis:/data
+    ports:
+      - "127.0.0.1:6379:6379"
+
+  meilisearch:
+    image: getmeili/meilisearch:v1.11
+    restart: unless-stopped
+    environment:
+      MEILI_ENV: production
+      MEILI_MASTER_KEY: CHANGE_ME_MEILI_MASTER
+    volumes:
+      - shopmind_meili:/meili_data
+    ports:
+      - "127.0.0.1:7700:7700"
+
+  minio:
+    image: minio/minio:latest
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: CHANGE_ME_ACCESS
+      MINIO_ROOT_PASSWORD: CHANGE_ME_SECRET
+    volumes:
+      - shopmind_minio:/data
+    ports:
+      - "127.0.0.1:9000:9000"
+      - "127.0.0.1:9001:9001"
+
+volumes:
+  shopmind_mysql:
+  shopmind_redis:
+  shopmind_meili:
+  shopmind_minio:

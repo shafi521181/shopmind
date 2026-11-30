@@ -1,0 +1,64 @@
+/**
+ * Design/04. Product Details.html imagery — merchandising preview only.
+ */
+const g = (id: string) => `https://lh3.googleusercontent.com/aida-public/${id}`;
+
+export const productDetailsMedia = {
+  galleryMain: g(
+    "AB6AXuAY5CX7D7f9kw-fz85dCzf3sma4S7xHO5JjoKp3ejgNFko7RYvbGm1eI9PevyslNSIqTJTtQzQZ64RNejubdMqWwhmNWCDJsZqSvjXzUfZT5HD3QgmSBeuTlrWmJlGdGoLrwzetb13dNQ-jBmcJkU95MmsmO0n1QnrDLiLv8p6SYZ3um_bp6SSKw4QndIIloVogCAegJRuscko5Kwsfc5_-EeNJueYuPgXg6plgdYU",
+  ),
+  gallery01: g(
+    "AB6AXuBkt-JnBKJbBkuMsqxq9eWVuTGad-raqx3ePpCInlj1g9DP6tLlinSFyvGfmYJy3_U6P5fiXHijGTMNWO7TlowTNRPqTVcjII1bM8u4tc7FNXtaLa6vE-JDwpo8tjT34x9bhzokcSewMZRDRjbY9JXknSZWk9e85IFRu9B6r3EEMKQ5o71RvuxueK_T5hXS2A_rIVrSiKO1nrxyLN7Duw3I8KclwWWhVgbhSbpv5XA",
+  ),
+  gallery02: g(
+    "AB6AXuAN-8HVuh-3HOqtdJ3e8e02Q6kazb3Rxk_xxfIb_K9QoEsAMnw6vvO5H0MHCVoByGjKOEw5kAckVs0cT7G-1nlvY7JsrWOX4KTOjIYf2EMlsH0rBdAPRQWLEqEKggJlzyNqWwy9FoZFNy5JY4PaPobvOoNqnmXr6Vo12fbFPRH1U4_qGVEcaBIwF5g9SgVdydMF8H19hsyPh488ua2BLxpqL1sxpvWnEgGJdRxH1GY",
+  ),
+  gallery03: g(
+    "AB6AXuC_n7GhVIS423tIm8oJe2xLNkcD6902yyjE73NkgCeyluFEy-orFU8aRs_ezixVhBGmLNSLEFG_kK296NhVILCfi_mSXZlx3AbZA90QKBlVye-UY0mopqSH_kDRWVXpYRAPNaBlgsjX0ygBNzRdI7KTYZz_VMyC2WQ-wh1CbIahFDSThRAS9DN7fEACLyae98OsTVQoT_MeKHQ0jXM7kGrF6JUFuHg3Y3FoRsmvU9M",
+  ),
+  gallery04: g(
+    "AB6AXuBYQlP0Otgi2Op3ZkScEYGNDJ48S3_CcOf5q_EE6isEO7aKlgSKLp45abhrRc6pp0ERsF_dSMxOvb2mc9haYN3vSrj3JkHU7zCIUPIV2TbcY7Ko2U7QwK0SCmqpa9HRoKLCeNPOfJLX2DV8S0nvZZJO2suyRYmetuPLb0Ni81jq1AkeB0AtvNisnRs4GTJrAfourPdVcNjZ8r-B_uc-huBMx3675x1lYOvs6uKd2S4",
+  ),
+  gallery05: g(
+    "AB6AXuDdKjKngERi_dZZ4fyZEFvm-aFwVhRm6Rb9UwMS9NyWDDB62hdLmCWKDwe2SbEpUy0GcpQfAup5F8Qth5YOuiEhH4TFnp3IDrXNsm2oUBUPg8CGa7NIg21KRVdsAkt2Pn-Nz0nOg4NybqUmt-OsoRh5HjVNCqbseH1XlASe-SHzYJpkcX78CKlv2-XV24-ecfrA6LWLpci3hi0b5UCN6vCNgy8vin8Kp3KffsKowDk",
+  ),
+  essenceEditorial: g(
+    "AB6AXuBkOaDnOCDqx0mUFCIhnNvfV1Sje2_x6p_qmJnSSo-rU6TzjV9Jp6uL6hqydPeE5zlt8J6odQ1vvRV5hs4qZl3oICuZvik2B0EcVL6jo57sulSr4U7THCJT6jR_4p4RiIhZI38G47b7IMHNMmHv1LKEuO8qslm4rUvSiUiqOaW9TeW45Jdy4NHAmev1RRl0zfhFamztIDTFq81TKEj_ap-jaSHDMSVECS8LymYFCMw",
+  ),
+  featureProcessor: g(
+    "AB6AXuAs0fYK5sSg2A47TefBRw10lY2DlGbR-Yh5g3no7fxSIJuQP_ZbHDD_TZRgBA2GK3SVwguCNGjeg39QQ5xpt7wWXKMDuAHwVl-UmxRJqP0Ph9KtWtrw5yxLgDdhgzAutO5lEnKuk8TJ-bYCbRC5ihhCMAczYM4Xqa2WG0X2goHIfw0oPuE_Mm96QGIqxEEKFhVoNPd9RZrBiNr0OowGC8BbdgFwQkC_Nzn4FLYLAYs",
+  ),
+  filmStill: g(
+    "AB6AXuAvsRP_tIioo1ktz9MPPxhE0Vd-dE0aCiP_d5wJphITNHya7-BuB-cv3uVs9ssyvLUYc7qRa3f-NghXUoofRsYVtfIcSDZtlrqCfSMa2LU8NNgTXKeDsBpvOOvgEz4S6tmC7vEyS6n3kWfyZZDFP0GKzih9Ozers6mZmoWwhybMvEOPhqxlHPZVJoTiXE3y3cVqtsgtidKWlhYibieseYfu274r_p7ExOfR7X3tAJk",
+  ),
+  compareSony: g(
+    "AB6AXuC7b_DmtfYbduqV2SvfxJoC8icFsIbvND7wuUTgEltZzt9SavLfI2migNkKYom-FyXTFf9Alv9KTd6oD8xHFEtamGDovUbV72L9uQR7ZR8SvHW9Duq1-iGBs9yx0qHt4j9G34u_xy94y9FT7U-liuG7Ba7YBY7R0La9J81qc21jZwA4ie2AiMSS9w81sow1XBgdIGmHYn9qBVFmv-xkJa7XUy_5x79GnEpEXTbSO9E",
+  ),
+  compareBose: g(
+    "AB6AXuAr3TC-lU1YbVtDhbY4JuZSBt28Z02NQ6dbS3avslDHQ8MYP7kLyjLdx362aoWudOdQEhikrlP2DPUBW7Hxc2y-4hIGGyQiCJpUHZX4IMYbYLoJOOpHgj3yIrD6u4IMrZo3K0afEsEKAVHS6WqLXNii_WO7eNqos2Wajx_qvbTMShq--PcQeviI3ozA3nGnPW9J0VQ4WHEc-tiLo4kgL5CTismmy-9JGvZAVkFMJTI",
+  ),
+  compareApple: g(
+    "AB6AXuAJMFIbxVxpBCG2bLS5nI8_UFww2YLhdtn0Dq-VlMsKxjqL1UZ3O1HJleaogpnt6gkmXczyIFgjx6VUIwq7q9c8h1JLxb23lhln0T9m3roFAvNw91w_QiHxmO8doB6wQ7dkXgVX4nExzmZnnMy-q9ONMIsWZlWxaT4B9idkymjmpg9LrP6A4vawHBXUeTXxLiq1VnQhUaCTrvtwSGxuAcgxk0HiTcCmBcI21tFm5MM",
+  ),
+  bundleSony: g(
+    "AB6AXuCvhSDGDiplOYrZhSmGnLeoBs-YvOVTgTxgeEg_VHRCZCBdWgX8wWqbJ9ZBBOKygE5jPTk8zHuetgRuCTPpg7kA7rMwIPN6LGK80KhDiQChPjlMGkWq5YOpFHU2R4Y4zByixAE7fhNHt32Kkd3CTsQ2RzU1fE5KS6KXooz5O4e2133ikqfg2BQQciNbvGq7emXORYZpPukFgGqTfj-GeEUmQuvG1K1sst5wp6giwTc",
+  ),
+  bundleStand: g(
+    "AB6AXuC4wVsGL9WbSMZSR0MK8XBMntKEsNBDN02x_SsrH1pUDRHyNiFT3L0y5TcLOE9ge_37h6cnyeqyMdlNUarYxa1V-cSubVjSXCC1gx_IXgu_m5BpvUeFqlBk-BV7TrpL7SCYkpDLj1yifZEpnrS9lHA1SMpKRRwW58kVfw_L_mKUrz408NVs2iw_h4WCtq9pbNqbTckJY8iT37raeJF6gIz8cxwYK0E--PrNxjmKzi4",
+  ),
+  bundleDac: g(
+    "AB6AXuA8d6TSrd4mfLE9SIe0F27kYMJxR-JG1egyN-p7cvkqrMl0SSFFYdjDeT8YeEkY769wWFiaEiM_8KE-mfA7WDGXEnsxPc7KGNstYAElYqQj0GDPY1uHgDNdZUj6KPeobTyLjr_GRPDyLeV7Pf4MV34UbZ6bYcz3O9n1JK7-bpY6y3K_vUfoI9jY5hyyp3LxvbgthvtPdMRTM8pn-xNBEqbUsoQ3hvo6f9qG0Z9fRyo",
+  ),
+  relatedBeo: g(
+    "AB6AXuDLL8QPnlTWghg6CZKZ1rECl4tkErUvpgelxUHSlC3sS1_tslbVPR03gAmD2Vl4Gcs6_9kbPfNsEgRXfU1FlNkz7zoN91KcTSC559P57wBJE5Maj2FJAVaqxhBVWjeI-kdR2deC5hlywowvbjL9LNQmgZgraJ84LKvtcO6EBRAsVIRUYGyGP9OC_mpQ6RzTkmCQz2zlhdNd_eebGUM9xBgQ---lb8RF7HYh1sfCYL0",
+  ),
+  relatedSennheiser: g(
+    "AB6AXuBB1Sowm2hSvc1l3f1Qzu0dzmMC0UkFvJ8fF9BqMRavIJAxxvnaoydTro5I3_CvHCFkRrsAFWbsT23trjNKzIRPDpcKO7hEgNs_0S2NwGTnG-hcB0JGmi2JTmdyZbvm_dOodgUfjVYzwR3Z9Z4lAgBlpJ5IHrtXMmIWpAVQPgTGv4RNRF3DFDUsilaZmkfvdF1zX-baxDduACjtzAu6FxWaDNuhIS6BYsgdUusstXQ",
+  ),
+  relatedMarshall: g(
+    "AB6AXuDcsNJCx9IGwDg5IdAAymV5mYQX2Y_kiAsNi8MbttfNYu409FZv9ABTPm2J39GNbkk5Wepr0BR0Da4GtODZTJ2R_2D5h7HGZAdV2sZ8IYaabdzAmwX80pQaKbBkOPU-9ouqfHzFZSlfVing9UcbHyGcJFM0UuD6Kebg9-X88qODbqEMXXo6R6P_P4LM1w1xs4-rU57KzHLV9IZDE0fBBZx7VaecG0DoVdHbTXmy9kg",
+  ),
+  relatedWfXm5: g(
+    "AB6AXuA5qzV8yNvJz8jumP42vxwvJUAv9lnMvdiVDfXFQ_oubb19OgWyVjUaVgmneJ72UNsJ8cMyfdDd_fkTSPN7D7-ZOfliZ4rXytZWjExlGl8-HBEiqgeX0o8rdk-dkBvHrJ2FdAHOV519EKBO5Rn53OtvaZLJLwheO_qlpyWflu1krQzD7fsLgLeUklO-elRC1KMrnZwSsiZ7319cQ0jqCyK1U0Et0FdVronnbZUjTyY",
+  ),
+} as const;

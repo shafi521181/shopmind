@@ -1,0 +1,1192 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="web_standard" name="shell-type" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <style>
+    @layer base {
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        overscroll-behavior: none;
+      }
+
+      main>:first-child {
+        margin-top: 0 !important;
+      }
+
+      main>:last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script
+    id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary-fixed": "#e5deff", "surface-container-lowest": "#ffffff", "surface-container-high": "#e9e8e5", "on-primary": "#ffffff", "on-primary-container": "#cfc6ff", "surface-tint": "#5e3ee1", "tertiary-fixed": "#e5e2e1", "on-secondary-fixed": "#341100", "on-secondary-container": "#5c2400", "on-error": "#ffffff", "primary-container": "#5634d9", "on-tertiary-fixed": "#1c1b1b", "surface-container": "#efeeeb", "primary-fixed-dim": "#c9bfff", "secondary-fixed": "#ffdbca", "on-surface-variant": "#484555", "on-surface": "#1a1c1a", "primary": "#3e05c3", "surface-container-highest": "#e3e2e0", "error": "#ba1a1a", "secondary": "#9d4300", "surface-variant": "#e3e2e0", "surface-container-low": "#f4f3f1", "on-tertiary-fixed-variant": "#474746", "secondary-container": "#fd761a", "surface": "#faf9f6", "on-secondary-fixed-variant": "#783200", "on-background": "#1a1c1a", "tertiary": "#3f3f3f", "secondary-fixed-dim": "#ffb690", "on-primary-fixed-variant": "#451ac9", "tertiary-fixed-dim": "#c8c6c5", "error-container": "#ffdad6", "surface-bright": "#faf9f6", "inverse-primary": "#c9bfff", "outline": "#797587", "inverse-on-surface": "#f2f1ee", "on-tertiary": "#ffffff", "inverse-surface": "#2f312f", "outline-variant": "#c9c4d8", "on-error-container": "#93000a", "on-primary-fixed": "#1b0063", "on-secondary": "#ffffff", "on-tertiary-container": "#cecbcb", "background": "#faf9f6", "tertiary-container": "#575656", "surface-dim": "#dbdad7" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "space-lg": "1.5rem", "gutter": "1.5rem", "margin": "3rem", "margin-sm": "1.25rem", "space-xl": "2.5rem", "space-md": "1rem", "space-sm": "0.5rem", "gutter-sm": "1rem" }, "fontFamily": { "headline-md": ["Playfair Display"], "label-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "price-display": ["Plus Jakarta Sans"], "headline-2xl": ["Playfair Display"], "headline-xl": ["Playfair Display"], "headline-2xl-mobile": ["Playfair Display"], "headline-lg-mobile": ["Playfair Display"], "headline-xl-mobile": ["Playfair Display"], "body-md": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-sm": ["Playfair Display"], "headline-lg": ["Playfair Display"], "label-lg": ["Plus Jakarta Sans"], "body-xl": ["Plus Jakarta Sans"] }, "fontSize": { "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }], "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "price-display": ["20px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-2xl": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "headline-2xl-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "500" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-xl": ["18px", { "lineHeight": "28px", "letterSpacing": "-0.005em", "fontWeight": "400" }] } } } };</script>
+</head>
+
+<body
+  class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+  <header class="fixed top-0 left-0 right-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)]">
+    <div class="h-20 w-full px-margin-sm lg:px-margin flex items-center justify-between gap-gutter">
+      <div class="flex items-center gap-space-xl"><a class="flex items-center gap-space-xs group" data-path="storefront"
+          href="#"><span
+            class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-on-primary"><span
+              class="material-symbols-outlined text-[20px]">auto_awesome</span></span>
+          <div class="flex flex-col"><span
+              class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none group-hover:text-primary transition-colors">ShopMind</span><span
+              class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">AI
+              Atelier</span></div>
+        </a>
+        <nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="text-primary font-semibold"><a
+            class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs"
+            data-path="storefront" href="#">Storefront</a><a
+            class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs"
+            data-path="collections" href="#">Collections</a><a
+            class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs"
+            data-path="catalog" href="#">Catalog</a><a
+            class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs"
+            data-path="ai-shopping-studio" href="#">AI Shopping Studio</a><a
+            class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs"
+            data-path="deals" href="#">Deals</a><a
+            class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors py-space-xs"
+            data-path="brands" href="#">Brands</a></nav>
+      </div>
+      <div class="flex items-center gap-space-md lg:gap-space-lg">
+        <div
+          class="hidden md:flex items-center bg-surface-container-low rounded-full p-space-xs text-on-surface-variant">
+          <button
+            class="px-space-sm py-0.5 rounded-full font-label-sm text-label-sm bg-surface-container-lowest text-on-surface font-semibold shadow-[0_1px_4px_rgba(0,0,0,0.04)]"
+            type="button">EN</button><button
+            class="px-space-sm py-0.5 rounded-full font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors"
+            type="button">বাংলা</button></div><a
+          class="relative p-space-sm rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors"
+          data-path="wishlist" href="#"><span class="material-symbols-outlined text-[22px]">favorite</span></a><a
+          class="relative p-space-sm rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors"
+          data-path="shopping-bag" href="#"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span
+            class="absolute top-1 right-1 w-4 h-4 bg-secondary-container text-on-primary font-label-sm text-[10px] font-bold rounded-full flex items-center justify-center leading-none">3</span></a>
+        <div class="hidden sm:flex items-center gap-space-sm pl-space-sm">
+          <div class="flex flex-col text-right"><span
+              class="font-label-sm text-label-sm text-on-surface-variant">Patron</span><span
+              class="font-label-lg text-label-lg text-on-surface font-medium">Ayesha Rahman</span></div>
+          <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span
+              class="material-symbols-outlined text-on-primary text-[18px]">person</span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="w-full pt-20 bg-surface min-h-[calc(100vh-20rem)]">
+    <div class="flex flex-col w-full">
+      <!-- 1. BREADCRUMB & SECONDARY MASTHEAD -->
+      <section class="w-full bg-surface-container-low px-margin-sm lg:px-margin py-space-sm">
+        <div
+          class="max-w-[1440px] mx-auto flex flex-col md:flex-row md:items-center justify-between gap-space-sm text-on-surface-variant font-label-md text-label-md">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-space-xs tracking-wider">
+            <a class="hover:text-on-surface transition-colors" data-path="storefront" href="#">Home</a>
+            <span class="text-outline-variant">/</span>
+            <span class="hover:text-on-surface transition-colors">About Us</span>
+            <span class="text-outline-variant">/</span>
+            <span class="text-on-surface font-semibold text-primary">Our Philosophy</span>
+          </nav>
+          <div
+            class="hidden lg:flex items-center gap-space-md font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">
+            <a class="hover:text-primary transition-colors py-1" href="#our-story">Our Story</a>
+            <span class="text-outline-variant font-light">•</span>
+            <a class="hover:text-primary transition-colors py-1" href="#purpose">Purpose &amp; Values</a>
+            <span class="text-outline-variant font-light">•</span>
+            <a class="hover:text-primary transition-colors py-1" href="#difference">The Difference</a>
+            <span class="text-outline-variant font-light">•</span>
+            <a class="hover:text-primary transition-colors py-1" href="#responsible-ai">Responsible AI</a>
+            <span class="text-outline-variant font-light">•</span>
+            <a class="hover:text-primary transition-colors py-1" href="#trust">Curation &amp; Trust</a>
+            <span class="text-outline-variant font-light">•</span>
+            <a class="hover:text-primary transition-colors py-1" href="#team">Team &amp; Milestones</a>
+          </div>
+        </div>
+      </section>
+      <!-- 2. CINEMATIC HERO — "A MORE THOUGHTFUL WAY TO SHOP" -->
+      <section class="w-full px-margin-sm lg:px-margin pt-space-xl pb-space-xl relative overflow-hidden">
+        <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+          <div class="lg:col-span-7 flex flex-col justify-center space-y-space-lg pr-0 lg:pr-space-xl">
+            <div
+              class="inline-flex items-center gap-space-xs text-primary-container font-label-sm text-label-sm uppercase tracking-widest font-semibold">
+              <span class="material-symbols-outlined text-[16px]">all_inclusive</span>
+              <span>The Story of ShopMind AI</span>
+            </div>
+            <h1 class="font-headline-2xl text-headline-2xl text-on-surface tracking-tight leading-[1.05]">
+              A More Thoughtful <br />
+              <span class="italic font-normal">Way to Shop.</span>
+            </h1>
+            <p class="font-body-xl text-body-xl text-on-surface-variant max-w-xl leading-relaxed">
+              Technology should make shopping feel simpler, clearer, and more personal. That's the calibrated experience
+              we are building at ShopMind AI — uniting editorial rigor with responsive machine intelligence.
+            </p>
+            <div class="flex flex-wrap items-center gap-space-md pt-space-sm">
+              <a class="px-8 py-3.5 rounded-full bg-on-surface text-surface font-label-lg text-label-lg font-semibold hover:bg-tertiary transition-all shadow-sm flex items-center gap-space-xs"
+                data-path="catalog" href="#">
+                <span>Explore the Shop</span>
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+              </a>
+              <a class="px-8 py-3.5 rounded-full bg-surface-container-lowest text-on-surface font-label-lg text-label-lg font-semibold hover:bg-surface-container shadow-sm flex items-center gap-space-xs transition-colors"
+                href="#our-story">
+                <span>Discover Our Approach</span>
+                <span class="material-symbols-outlined text-[18px]">south</span>
+              </a>
+            </div>
+            <div class="pt-space-md grid grid-cols-3 gap-space-md max-w-lg">
+              <div class="flex flex-col">
+                <span class="font-price-display text-price-display text-on-surface">100%</span>
+                <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Provenance
+                  Tested</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-price-display text-price-display text-on-surface">Zero</span>
+                <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Sponsored
+                  Rank Bias</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-price-display text-price-display text-primary-container">6-Point</span>
+                <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Responsible
+                  AI Charter</span>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-5 relative mt-space-lg lg:mt-0">
+            <div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-surface-container shadow-xl">
+              <img class="w-full h-full object-cover"
+                data-alt="Editorial photograph of an impeccably styled warm minimalist interior with raw stoneware ceramics, turned teak wood table, brushed brass directional lamp casting soft 2700K light, and high-fidelity open-back mahogany headphones resting on linen cloth in Dhaka daylight studio"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBH_xlnRLzUWz34rukEFnW2BQV51yI0LarrKtf9-PV0z1tAnseeTFBI7R_zvWwFqUbbgdyAxasVFgPw27F25n7Cm5I-acd_Hb8Gq1SlSvxxFz0s-n1rC1u6XWCEkEyofhaBz74jWngkfCjKAWZPbT-I_BWygSZGs0G2kARxOpfkmeVnqn7aH2BzzMAeSTuybNVi5HQlBLmyNEaw4najf4f1ElgXUMMSFW1EB6SERpo" />
+              <div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 via-transparent to-transparent"></div>
+              <div
+                class="absolute bottom-6 left-6 right-6 p-space-md bg-surface-container-lowest/95 backdrop-blur-md rounded-lg shadow-sm">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <span
+                      class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container block font-semibold">Atelier
+                      Study #04</span>
+                    <span class="font-headline-sm text-headline-sm text-on-surface">Tactile Acoustic Living</span>
+                  </div>
+                  <span
+                    class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface">
+                    <span class="material-symbols-outlined text-[18px]">graphic_eq</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 3. EDITORIAL BRAND STATEMENT -->
+      <section class="w-full bg-surface-container-lowest py-space-xl px-margin-sm lg:px-margin">
+        <div class="max-w-4xl mx-auto text-center space-y-space-md">
+          <span class="font-label-sm text-label-sm tracking-[0.2em] uppercase text-primary-container font-bold block">
+            Core Credo
+          </span>
+          <h2 class="font-headline-xl text-headline-xl text-on-surface font-normal italic leading-snug">
+            “We believe finding the right product should feel less complicated — and more considered.”
+          </h2>
+          <div
+            class="flex items-center justify-center gap-space-sm pt-space-xs font-label-md text-label-md text-on-surface-variant">
+            <span>ShopMind AI Manifesto</span>
+            <span class="text-outline-variant">•</span>
+            <span>Dhaka &amp; Global Atelier</span>
+            <span class="text-outline-variant">•</span>
+            <span>Established with Intention</span>
+          </div>
+        </div>
+      </section>
+      <!-- 4. OUR STORY (EDITORIAL SPLIT) -->
+      <section class="w-full px-margin-sm lg:px-margin py-space-xl" id="our-story">
+        <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+          <div class="lg:col-span-6 relative order-2 lg:order-1">
+            <div class="relative aspect-[4/3] rounded-xl overflow-hidden bg-surface-container shadow-md">
+              <img class="w-full h-full object-cover"
+                data-alt="Close-up architectural macro shot of artisan hands carefully inspecting the edge burnishing and grain texture of vegetable-tanned bridle leather next to a micro-mesh acoustic diaphragm filter, soft diffused window light, warm neutral tones"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDW3VY3r6MpVs7zbDA6PMI2k9a3VgEMoOZYFu_g4ojjmC79KaWIFuotQA5VQLUK1vCBvGFYSCSI3z_OkAYqbQ7huzeA7S8ZuAbAbiFw6ZOuYd2lhdy8UThIIeRa6GZdSxKKMfG8SWGf8AfhtIYFyw6yhYyO7M8ivu7JI18c43gugFCJfGv6HtMHRVxKBp8ecqnG6PnzEQQsrp1-pH6g0dwAhxFBGTjO2-U2oVJxLUQ" />
+            </div>
+            <div
+              class="absolute -bottom-6 -right-4 hidden sm:block w-48 p-4 bg-surface-container-lowest rounded-lg shadow-xl">
+              <span
+                class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant block mb-1">Curation
+                Standard</span>
+              <span class="font-headline-sm text-headline-sm text-on-surface font-semibold">1:12 Selectivity</span>
+              <span class="font-label-sm text-label-sm text-on-surface-variant block mt-1">11 items vetted and declined
+                for every piece featured</span>
+            </div>
+          </div>
+          <div class="lg:col-span-6 flex flex-col space-y-space-md order-1 lg:order-2 pl-0 lg:pl-space-lg">
+            <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">Our
+              Origin</span>
+            <h2 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">
+              Built Around a Better Shopping Experience.
+            </h2>
+            <div class="space-y-space-sm font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+              <p>
+                Online commerce today presents consumers with thousands of pages, ambiguous reviews, and endless
+                algorithmic bidding games. Choice has multiplied exponentially, yet authentic clarity has collapsed.
+              </p>
+              <p>
+                ShopMind AI began with a focused premise: shopping should never be a frantic exercise in deciphering
+                manipulated rankings. We pair carefully audited material objects with intelligent contextual assistance
+                that answers actual human questions — like “will this desk lamp cast glare on an ultra-wide monitor?” or
+                “is this Jamdani weave suitable for humid monsoon evenings?”
+              </p>
+              <p class="font-medium text-on-surface">
+                We are designing an environment where technology serves comprehension, not consumption alone.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 5. OUR PURPOSE — MISSION & VISION -->
+      <section class="w-full px-margin-sm lg:px-margin py-space-xl bg-surface-container-low" id="purpose">
+        <div class="max-w-[1440px] mx-auto space-y-space-lg">
+          <div class="max-w-2xl">
+            <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Purpose &amp;
+              Direction</span>
+            <h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Grounding Every Recommendation in Real
+              Need.</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+            <div
+              class="bg-surface-container-lowest p-space-xl rounded-xl shadow-sm flex flex-col justify-between space-y-space-md">
+              <div class="space-y-space-sm">
+                <div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+                  <span class="material-symbols-outlined text-[22px]">explore</span>
+                </div>
+                <span
+                  class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant font-semibold">The
+                  Mission</span>
+                <h3 class="font-headline-md text-headline-md text-on-surface">Intuitive Discovery, Informed
+                  Decisiveness.</h3>
+                <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                  To make product discovery more intuitive and shopping decisions more informed through thoughtful
+                  design, relevant information, and intelligent assistance that operates without commercial bias.
+                </p>
+              </div>
+              <div
+                class="pt-space-sm font-label-sm text-label-sm text-primary-container font-semibold flex items-center gap-1">
+                <span>Guiding daily product architecture</span>
+                <span class="material-symbols-outlined text-[16px]">arrow_right_alt</span>
+              </div>
+            </div>
+            <div
+              class="bg-surface-container-lowest p-space-xl rounded-xl shadow-sm flex flex-col justify-between space-y-space-md">
+              <div class="space-y-space-sm">
+                <div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+                  <span class="material-symbols-outlined text-[22px]">visibility</span>
+                </div>
+                <span
+                  class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant font-semibold">The
+                  Vision</span>
+                <h3 class="font-headline-md text-headline-md text-on-surface">The Premier Benchmark for Trusted
+                  Commerce.</h3>
+                <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                  To create an unshakeable standard where technology actively helps discerning buyers find what
+                  genuinely fits their living context, backed by open inspection and authentic human service.
+                </p>
+              </div>
+              <div class="pt-space-sm font-label-sm text-label-sm text-secondary font-semibold flex items-center gap-1">
+                <span>Our ten-year trajectory for South Asia &amp; beyond</span>
+                <span class="material-symbols-outlined text-[16px]">arrow_right_alt</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 6. OUR CORE VALUES — "WHAT GUIDES US" -->
+      <section class="w-full px-margin-sm lg:px-margin py-space-xl">
+        <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+          <div class="lg:col-span-4 space-y-space-md">
+            <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">What
+              Guides Us</span>
+            <h2 class="font-headline-xl text-headline-xl text-on-surface">The Five Commitments.</h2>
+            <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+              Every algorithmic model, catalog relationship, and interface decision is audited against these five
+              enduring tenets.
+            </p>
+            <div class="p-space-md bg-surface-container rounded-lg space-y-space-xs">
+              <span class="font-label-sm text-label-sm uppercase text-on-surface font-semibold block">Editorial
+                Guarantee</span>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                If a feature creates artificial urgency or tricks a customer into unneeded spend, it is rejected at the
+                architecture phase.
+              </p>
+            </div>
+          </div>
+          <div class="lg:col-span-8 flex flex-col space-y-space-sm">
+            <div
+              class="p-space-lg bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow grid grid-cols-1 md:grid-cols-12 gap-space-md items-baseline">
+              <span class="md:col-span-2 font-headline-md text-headline-md text-primary-container font-light">01</span>
+              <div class="md:col-span-3">
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Clarity</h3>
+                <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Unvarnished
+                  Truth</span>
+              </div>
+              <p class="md:col-span-7 font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                We deliver unambiguous product specs, verified real-world limits, and exact materials without breathless
+                commercial hyperbole or confusing technical jargon.
+              </p>
+            </div>
+            <div
+              class="p-space-lg bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow grid grid-cols-1 md:grid-cols-12 gap-space-md items-baseline">
+              <span class="md:col-span-2 font-headline-md text-headline-md text-primary-container font-light">02</span>
+              <div class="md:col-span-3">
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Trust</h3>
+                <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Zero
+                  Compromise</span>
+              </div>
+              <p class="md:col-span-7 font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Accurate product stock statuses, transparent all-inclusive BDT pricing with Mushak-6.3 compliance, and
+                profound respect for our patrons' time and intellect.
+              </p>
+            </div>
+            <div
+              class="p-space-lg bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow grid grid-cols-1 md:grid-cols-12 gap-space-md items-baseline">
+              <span class="md:col-span-2 font-headline-md text-headline-md text-primary-container font-light">03</span>
+              <div class="md:col-span-3">
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Relevance</h3>
+                <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Context
+                  First</span>
+              </div>
+              <p class="md:col-span-7 font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Understanding who you are buying for, room acoustics, humidity tolerances in Bangladesh, and authentic
+                utility rather than pushing dead stock inventory.
+              </p>
+            </div>
+            <div
+              class="p-space-lg bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow grid grid-cols-1 md:grid-cols-12 gap-space-md items-baseline">
+              <span class="md:col-span-2 font-headline-md text-headline-md text-primary-container font-light">04</span>
+              <div class="md:col-span-3">
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Simplicity</h3>
+                <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Quiet
+                  Elegance</span>
+              </div>
+              <p class="md:col-span-7 font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                We dismantle the impenetrable maze of 40-checkbox filter walls. A conversational query or a visual
+                aesthetic intent should suffice to present the exact three best options.
+              </p>
+            </div>
+            <div
+              class="p-space-lg bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-md transition-shadow grid grid-cols-1 md:grid-cols-12 gap-space-md items-baseline">
+              <span class="md:col-span-2 font-headline-md text-headline-md text-primary-container font-light">05</span>
+              <div class="md:col-span-3">
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Responsibility</h3>
+                <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Privacy &amp;
+                  Safety</span>
+              </div>
+              <p class="md:col-span-7 font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Personalization occurs on your terms with explicit toggle controls. No unsolicited telemetry tracking,
+                no dark pattern timers, and strict cryptographic transaction safety.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 7. THE SHOPMIND DIFFERENCE — 5 PRODUCT EXPERIENCE PILLARS -->
+      <section class="w-full bg-surface-container-low px-margin-sm lg:px-margin py-space-xl" id="difference">
+        <div class="max-w-[1440px] mx-auto space-y-space-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+            <div class="max-w-2xl space-y-space-xs">
+              <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">Why
+                ShopMind AI</span>
+              <h2 class="font-headline-xl text-headline-xl text-on-surface">Designed to Make Every Choice Easier.</h2>
+            </div>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-sm">
+              A coherent architecture integrating AI reasoning, tactile physical showrooms in Gulshan, and white-glove
+              logistics.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-gutter">
+            <!-- Pillar 1 -->
+            <div
+              class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between space-y-space-md hover:-translate-y-1 transition-transform">
+              <div class="space-y-space-sm">
+                <div
+                  class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+                  <span class="material-symbols-outlined text-[24px]">chat_bubble_outline</span>
+                </div>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Intelligent Discovery</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                  Converse with natural language queries. Say “I need minimalist teak desk organizers” instead of
+                  wrestling faceted filters.
+                </p>
+              </div>
+              <div class="p-2.5 bg-surface-container-low rounded font-label-sm text-label-sm text-on-surface-variant">
+                Prompt-Driven Search
+              </div>
+            </div>
+            <!-- Pillar 2 -->
+            <div
+              class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between space-y-space-md hover:-translate-y-1 transition-transform">
+              <div class="space-y-space-sm">
+                <div
+                  class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+                  <span class="material-symbols-outlined text-[24px]">psychology</span>
+                </div>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Grounded Rationales</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                  Every recommendation displays an explicit “Why this fits” badge detailing specific acoustic,
+                  dimension, or thermal criteria.
+                </p>
+              </div>
+              <div class="p-2.5 bg-surface-container-low rounded font-label-sm text-label-sm text-on-surface-variant">
+                Zero Sponsored Bias
+              </div>
+            </div>
+            <!-- Pillar 3 -->
+            <div
+              class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between space-y-space-md hover:-translate-y-1 transition-transform">
+              <div class="space-y-space-sm">
+                <div
+                  class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+                  <span class="material-symbols-outlined text-[24px]">compare_arrows</span>
+                </div>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Clear Comparisons</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                  Parametric trade-offs side-by-side. Understand soundstage width vs. battery longevity in clear layman
+                  prose without marketing spin.
+                </p>
+              </div>
+              <div class="p-2.5 bg-surface-container-low rounded font-label-sm text-label-sm text-on-surface-variant">
+                Direct Trade-Off Notes
+              </div>
+            </div>
+            <!-- Pillar 4 -->
+            <div
+              class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between space-y-space-md hover:-translate-y-1 transition-transform">
+              <div class="space-y-space-sm">
+                <div
+                  class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+                  <span class="material-symbols-outlined text-[24px]">local_shipping</span>
+                </div>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Seamless Service</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                  White-glove climate-controlled delivery in Dhaka &amp; Chittagong, open-box inspection on delivery,
+                  and instant bKash or card escrow.
+                </p>
+              </div>
+              <div class="p-2.5 bg-surface-container-low rounded font-label-sm text-label-sm text-on-surface-variant">
+                VIP Handover Delivery
+              </div>
+            </div>
+            <!-- Pillar 5 -->
+            <div
+              class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between space-y-space-md hover:-translate-y-1 transition-transform">
+              <div class="space-y-space-sm">
+                <div
+                  class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary-container">
+                  <span class="material-symbols-outlined text-[24px]">support_agent</span>
+                </div>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Human Concierge</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                  One-tap escalation to live atelier specialists based at Road 11, Gulshan. Real conversation, real
+                  advice, no automated looping.
+                </p>
+              </div>
+              <div class="p-2.5 bg-surface-container-low rounded font-label-sm text-label-sm text-on-surface-variant">
+                24/7 Atelier Desk
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 8. INTELLIGENCE WITH PURPOSE & RESPONSIBLE AI PRINCIPLES -->
+      <section class="w-full px-margin-sm lg:px-margin py-space-xl" id="responsible-ai">
+        <div class="max-w-[1440px] mx-auto space-y-space-xl">
+          <div class="max-w-3xl space-y-space-xs">
+            <span
+              class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">Intelligence,
+              With Intention</span>
+            <h2 class="font-headline-2xl text-headline-2xl text-on-surface">Technology That Helps You Decide.</h2>
+            <p class="font-body-lg text-body-lg text-on-surface-variant">
+              We use machine intelligence strictly as an assistive tool to clarify options, synthesize technical
+              specifications, and honor personal preferences — never to engineer impulse behavior.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+            <!-- Interactive Mockup: AI Studio UI -->
+            <div class="lg:col-span-6 bg-surface-container-lowest rounded-xl shadow-md p-space-lg space-y-space-md">
+              <div class="flex items-center justify-between pb-space-sm">
+                <div class="flex items-center gap-space-xs">
+                  <span class="w-3 h-3 rounded-full bg-error/70 inline-block"></span>
+                  <span class="w-3 h-3 rounded-full bg-secondary-container/70 inline-block"></span>
+                  <span class="w-3 h-3 rounded-full bg-primary/70 inline-block"></span>
+                  <span class="font-label-sm text-label-sm text-on-surface-variant ml-2 font-medium">ShopMind AI Studio
+                    · Studio Mode</span>
+                </div>
+                <span
+                  class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold">Live
+                  Prototype</span>
+              </div>
+              <!-- Prompt Box -->
+              <div class="bg-surface-container-low p-space-md rounded-lg space-y-space-xs">
+                <div
+                  class="flex items-center gap-space-xs text-primary-container font-label-sm text-label-sm font-semibold">
+                  <span class="material-symbols-outlined text-[16px]">psychology</span>
+                  <span>Patron Natural Prompt Query</span>
+                </div>
+                <p class="font-body-md text-body-md text-on-surface font-medium italic">
+                  “Find wireless over-ear headphones under ৳25,000 for long Zoom calls in a shared Dhaka flat, with warm
+                  acoustic reproduction for classical rabindra sangeet.”
+                </p>
+              </div>
+              <!-- Synthesized Recommendation Card -->
+              <div class="p-space-md bg-surface-container rounded-lg space-y-space-sm">
+                <div class="flex items-start justify-between">
+                  <div>
+                    <span
+                      class="px-2 py-0.5 rounded bg-surface-container-lowest font-label-sm text-label-sm text-primary font-bold">Top
+                      Verified Match · 94% Intent Fit</span>
+                    <h4 class="font-headline-sm text-headline-sm text-on-surface mt-1">AuraSound Reference One (ANC
+                      Edition)</h4>
+                    <span class="font-price-display text-price-display text-on-surface">৳22,500</span>
+                  </div>
+                  <span class="material-symbols-outlined text-primary-container text-[28px]">verified</span>
+                </div>
+                <div class="p-space-sm bg-surface-container-lowest rounded space-y-1">
+                  <span
+                    class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">Why
+                    this was selected:</span>
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    Features quad beamforming microphones with local background fan cancellation (tested at 45dB ambient
+                    Gulshan background noise) and dual graphene diaphragms providing natural vocal presence.
+                  </p>
+                </div>
+                <div class="p-space-sm bg-secondary-fixed/40 rounded flex items-center gap-space-sm">
+                  <span class="material-symbols-outlined text-secondary text-[20px] shrink-0">info</span>
+                  <p class="font-label-sm text-label-sm text-on-secondary-fixed-variant">
+                    <strong>Trade-Off Notice:</strong> 280g chassis is 40g heavier than competitor models due to solid
+                    aircraft aluminum yokes.
+                  </p>
+                </div>
+                <div class="flex items-center justify-between pt-2">
+                  <span class="font-label-sm text-label-sm text-on-surface-variant">Source: Dhaka Acoustic Lab Telemetry
+                    &amp; Specs</span>
+                  <button
+                    class="px-4 py-1.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-semibold hover:bg-primary-container transition-colors">
+                    Inspect Specification Matrix
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- Right: 6 Principles of Responsible AI -->
+            <div class="lg:col-span-6 space-y-space-md pl-0 lg:pl-space-md">
+              <div class="space-y-space-xs">
+                <h3 class="font-headline-md text-headline-md text-on-surface">Our 6 Responsible AI Principles</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                  How our algorithms are programmed, trained, and strictly circumscribed.
+                </p>
+              </div>
+              <div class="space-y-space-sm">
+                <div
+                  class="flex items-start gap-space-md p-space-sm rounded-lg hover:bg-surface-container transition-colors">
+                  <span
+                    class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary shrink-0 mt-0.5">
+                    <span class="material-symbols-outlined text-[18px]">visibility</span>
+                  </span>
+                  <div>
+                    <h4 class="font-label-lg text-label-lg text-on-surface font-semibold">Understandable Recommendations
+                    </h4>
+                    <p class="font-body-md text-body-md text-on-surface-variant">No black-box results. The algorithm
+                      must explicitly explain which trade-offs and attributes led to every suggested item.</p>
+                  </div>
+                </div>
+                <div
+                  class="flex items-start gap-space-md p-space-sm rounded-lg hover:bg-surface-container transition-colors">
+                  <span
+                    class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary shrink-0 mt-0.5">
+                    <span class="material-symbols-outlined text-[18px]">fact_check</span>
+                  </span>
+                  <div>
+                    <h4 class="font-label-lg text-label-lg text-on-surface font-semibold">Grounded Claims</h4>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Every technical spec is
+                      cross-referenced with manufacturer datasheets and physical lab measurements in Bangladesh.</p>
+                  </div>
+                </div>
+                <div
+                  class="flex items-start gap-space-md p-space-sm rounded-lg hover:bg-surface-container transition-colors">
+                  <span
+                    class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary shrink-0 mt-0.5">
+                    <span class="material-symbols-outlined text-[18px]">pan_tool</span>
+                  </span>
+                  <div>
+                    <h4 class="font-label-lg text-label-lg text-on-surface font-semibold">Customer Autonomy</h4>
+                    <p class="font-body-md text-body-md text-on-surface-variant">No automated cross-sells added to your
+                      cart, no artificial countdown scarcity timers, and no coerced upselling.</p>
+                  </div>
+                </div>
+                <div
+                  class="flex items-start gap-space-md p-space-sm rounded-lg hover:bg-surface-container transition-colors">
+                  <span
+                    class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary shrink-0 mt-0.5">
+                    <span class="material-symbols-outlined text-[18px]">lock</span>
+                  </span>
+                  <div>
+                    <h4 class="font-label-lg text-label-lg text-on-surface font-semibold">Privacy-First Personalization
+                    </h4>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Taste profile vectors are tied to your
+                      personal vault with a one-click “Purge My AI History” option in client settings.</p>
+                  </div>
+                </div>
+                <div
+                  class="flex items-start gap-space-md p-space-sm rounded-lg hover:bg-surface-container transition-colors">
+                  <span
+                    class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary shrink-0 mt-0.5">
+                    <span class="material-symbols-outlined text-[18px]">warning</span>
+                  </span>
+                  <div>
+                    <h4 class="font-label-lg text-label-lg text-on-surface font-semibold">Honest Model Limits</h4>
+                    <p class="font-body-md text-body-md text-on-surface-variant">When the AI lacks verified testing data
+                      or confidence for an item, it explicitly confesses: “We have not physically tested this
+                      parameter.”</p>
+                  </div>
+                </div>
+                <div
+                  class="flex items-start gap-space-md p-space-sm rounded-lg hover:bg-surface-container transition-colors">
+                  <span
+                    class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary shrink-0 mt-0.5">
+                    <span class="material-symbols-outlined text-[18px]">stream</span>
+                  </span>
+                  <div>
+                    <h4 class="font-label-lg text-label-lg text-on-surface font-semibold">Immediate Human Handover</h4>
+                    <p class="font-body-md text-body-md text-on-surface-variant">With one tap, escalate from AI
+                      reasoning directly to our Gulshan atelier concierge team via WhatsApp or secure voice desk.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 9. CURATED COMMERCE & CATALOG EXCELLENCE -->
+      <section class="w-full bg-surface-container-low px-margin-sm lg:px-margin py-space-xl">
+        <div class="max-w-[1440px] mx-auto space-y-space-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+            <div>
+              <span
+                class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">Discover
+                What Matters</span>
+              <h2 class="font-headline-xl text-headline-xl text-on-surface mt-1">One Destination. Many Possibilities.
+              </h2>
+            </div>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+              A disciplined, multi-category edit curated by specialists in design, material durability, and acoustic
+              precision.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+            <!-- Category 1 -->
+            <div
+              class="group relative rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm hover:shadow-md transition-all">
+              <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Modern desktop setup with planar magnetic audiophile open headphones resting on walnut stand next to analog valve tube amplifier, natural sunlight, warm tactile aesthetic"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiOUYbE6-qk9N10YBIs5_FC1zl23_bNQ7huH4MSQuWMlqtxa5X4AS7qD-czNtQI2c_KnprEd3YxNU2-BnFkma2q673ylNjreGCdQ6DT0xm81apofJgdWRDmuKYN1_eQK0_ELyWEvjAReQXS6p7huc24GRQxvHb7Y53LaVUlae7ZPd1tHh3lviNM2cmbOEFlouz8-PUp3ZBWDgOdnKY9bKpMwXct_lKL5ZJHs0QUv8" />
+              </div>
+              <div class="p-space-md space-y-space-xs">
+                <span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold">Acoustic
+                  Engineering</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Reference Audio &amp; Soundstage</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">Master-grade planar diaphragms, DAC
+                  amplifiers, and calibrated near-field studio monitors.</p>
+              </div>
+            </div>
+            <!-- Category 2 -->
+            <div
+              class="group relative rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm hover:shadow-md transition-all">
+              <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Handcrafted ceramic dinnerware collection with rough matte stoneware finish, turned brass serving spoons on raw linen tablecloth, architectural interior"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvQ7L7_4YnafI-4PFAtjb5S0DwAlRrqyy9NGiTkTxVkbRttBRLbGDe-j3sCP-U22lDIFPeTsILO3vh-3POfFRLfPQnuuW0Uhmum8Ldtmg_NteVgpEW6S2GtuHkbxHHGIRkHsNLFaXoSz0WJJlc1UmsPsEZvkLDXOMPy-PC4pA2gphjS0d_NVgJLe1qLTug52UU8RR6Oiiv48DpzJ_GQ6CG8M3z-eqr-uD26owpSGc" />
+              </div>
+              <div class="p-space-md space-y-space-xs">
+                <span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold">Artisanal
+                  Living</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Tactile Homeware &amp; Vessels</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">Hand-thrown stoneware, lead-free
+                  borosilicate decanters, and slow-pour tea apparatus.</p>
+              </div>
+            </div>
+            <!-- Category 3 -->
+            <div
+              class="group relative rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm hover:shadow-md transition-all">
+              <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Editorial still life of handcrafted bridle leather messenger bag and brass pen on minimal solid oak desk with soft daylight casting long gentle shadows"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9qhnTUhO9UqBJYCJSyUObZikWNuHjA0yjbu2MIDFwFY572FY3qLyJXdNbxhdwC8g3Dqu-Rz-f2paf17FR3LSHeMXUQ5iBt-6x7aUV9khEE-Gk8RHM1FYED0bfZxuWRDopqHSufZMRh_1ub27PBpXrQagCVwFThg98c_TrCKgzMwZYg7sIEGXzD700sHGnMqC2c8AX4suNJDHJbqoNKiQcfUF6ZsVbj8rXinxNDF0" />
+              </div>
+              <div class="p-space-md space-y-space-xs">
+                <span
+                  class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold">Handcrafted
+                  Objects</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Vegetable-Tanned Goods</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">Full-grain leather carry goods, desk mats,
+                  and solid brass accessories built to age with patina.</p>
+              </div>
+            </div>
+            <!-- Category 4 -->
+            <div
+              class="group relative rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm hover:shadow-md transition-all">
+              <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Close up of traditional handloom Jamdani fine muslin weaving with intricate geometric gold zari thread motifs, architectural lighting, Dhaka textile craftsmanship"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWkJJpKB4I-E9zdc05slqautJa7l142IrNOvydQv2C1ZyXa_mIYNDXc1S0M_H4EpaiTSC6eigKLTuR4OCrZJhNVl1I0pRIk7nVqOqzBrLZtumkH-113tWBmCSxdtWe1lbSZA-w2aczVq6kHNomlubERB-D1wPNUjYRy8CEi7TWElmZFI9-nNKU8UFcTt9s47u2vGtuLrdv_HMBf8QWkTcVPGqwJN642hHwR1EPid8" />
+              </div>
+              <div class="p-space-md space-y-space-xs">
+                <span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold">Heritage
+                  Craft</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Heritage Silk &amp; Muslin Weaves</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">Authenticated Jamdani, pure mulberry silk
+                  scarves, and slow-loomed Bengal textiles.</p>
+              </div>
+            </div>
+            <!-- Category 5 -->
+            <div
+              class="group relative rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm hover:shadow-md transition-all">
+              <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Ergonomic minimalist creative workspace with solid teak standing desk, ultra-wide color-accurate display, warm incandescent desk lamp, and wool felt pad"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPlyfEHW_UM0R1WIHqhf_dunQhbj0SeIdND5IE8-F-gaeQT-bCYyWqsBw4UGrXTTMHK0CqumClQTrAc7XAyFMUedSuzGLXdoHufmWfMg29BkfpgoxJHSpc_DS_fRD6CFIEHw9eBUu3VlBkd6oQ1n2QKKkKRFAGq6jKHFWMqXHjQj7vtPRXD_xyRjj_8GEA5lCQFtAX6s6wyCxqDdKpfIL7TmQJGbVKvmEBldUmkDg" />
+              </div>
+              <div class="p-space-md space-y-space-xs">
+                <span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold">Workspace
+                  Focus</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Architectural Desks &amp; Light</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">Solid timber task tables, balanced desk
+                  lamps with 98 CRI ratings, and cable management.</p>
+              </div>
+            </div>
+            <!-- Category 6 -->
+            <div
+              class="group relative rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm hover:shadow-md transition-all">
+              <div class="aspect-[16/10] overflow-hidden bg-surface-container">
+                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  data-alt="Heavy amber glass bottle of artisan fragrance and hand-poured botanical wax candle resting on smooth slate stone with eucalyptus sprig"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1PHvuQ6WQOehVut_ZQqvYrAYIb1_allFVq8iczaz1K_O4QZeOZai9oVqZHm8GXrBzK9ifEXtLwVKE9a27wbwNe5xiVcqasNj5wyQ9dWTfXUih1-2Rdqg7japNbiy-OUhvxiFFQIYIrYtD3opUIpf4hzBpu-15yEeSEiSLNtQnRL2lMuaITMVThMWglgWx6kRaedGDdd58Kpy6kODObwykjMy_1JrFW0RwAfzcaZk" />
+              </div>
+              <div class="p-space-md space-y-space-xs">
+                <span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-semibold">Olfactory
+                  &amp; Sanctuary</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Botanical Living &amp; Fragrance</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">Cold-pressed plant essences, natural
+                  beeswax candles, and resinous agarwood room scents.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 10. CUSTOMER TRUST & TRANSPARENCY COMMITMENTS -->
+      <section class="w-full px-margin-sm lg:px-margin py-space-xl" id="trust">
+        <div class="max-w-[1440px] mx-auto space-y-space-xl">
+          <div class="text-center max-w-2xl mx-auto space-y-space-xs">
+            <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">Built
+              On Certainty</span>
+            <h2 class="font-headline-xl text-headline-xl text-on-surface">Confidence Should Come Standard.</h2>
+            <p class="font-body-lg text-body-lg text-on-surface-variant">
+              We eliminated the traditional anxieties of online shopping in Bangladesh through transparent physical and
+              fiscal safeguards.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+            <div
+              class="p-space-lg bg-surface-container-lowest rounded-xl shadow-sm space-y-space-sm flex flex-col justify-between">
+              <div class="space-y-space-xs">
+                <span
+                  class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary-container">
+                  <span class="material-symbols-outlined text-[20px]">science</span>
+                </span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Measured Telemetry</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  Real-world battery tests conducted at 32°C Dhaka climate, physical weight scales, and genuine
+                  dimension clearances.
+                </p>
+              </div>
+              <div class="font-label-sm text-label-sm text-primary font-semibold uppercase tracking-wider pt-space-xs">
+                Lab-Verified Specs
+              </div>
+            </div>
+            <div
+              class="p-space-lg bg-surface-container-lowest rounded-xl shadow-sm space-y-space-sm flex flex-col justify-between">
+              <div class="space-y-space-xs">
+                <span
+                  class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary-container">
+                  <span class="material-symbols-outlined text-[20px]">receipt_long</span>
+                </span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">All-Inclusive BDT</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  Zero checkout surprises. 100% compliant with government Mushak-6.3 VAT tax invoices and zero added
+                  card processing surcharges.
+                </p>
+              </div>
+              <div class="font-label-sm text-label-sm text-primary font-semibold uppercase tracking-wider pt-space-xs">
+                Guaranteed Clear Price
+              </div>
+            </div>
+            <div
+              class="p-space-lg bg-surface-container-lowest rounded-xl shadow-sm space-y-space-sm flex flex-col justify-between">
+              <div class="space-y-space-xs">
+                <span
+                  class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary-container">
+                  <span class="material-symbols-outlined text-[20px]">pin</span>
+                </span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Verified PIN Courier</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  Packages are released only upon cryptographic SMS PIN validation at your doorstep by our uniformed
+                  white-glove handlers.
+                </p>
+              </div>
+              <div class="font-label-sm text-label-sm text-primary font-semibold uppercase tracking-wider pt-space-xs">
+                Protected Handover
+              </div>
+            </div>
+            <div
+              class="p-space-lg bg-surface-container-lowest rounded-xl shadow-sm space-y-space-sm flex flex-col justify-between">
+              <div class="space-y-space-xs">
+                <span
+                  class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary-container">
+                  <span class="material-symbols-outlined text-[20px]">package_2</span>
+                </span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Open-Box Inspection</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  Unbox and inspect the serial seals before making cash or mobile card POS settlement. Total peace of
+                  mind before acceptance.
+                </p>
+              </div>
+              <div class="font-label-sm text-label-sm text-primary font-semibold uppercase tracking-wider pt-space-xs">
+                Doorstep Verification
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 11. THE CUSTOMER JOURNEY — "FROM DISCOVERY TO DELIVERY" -->
+      <section class="w-full bg-surface-container-low px-margin-sm lg:px-margin py-space-xl">
+        <div class="max-w-[1440px] mx-auto space-y-space-lg">
+          <div class="max-w-2xl">
+            <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">The
+              Thoughtful Flow</span>
+            <h2 class="font-headline-xl text-headline-xl text-on-surface mt-1">From Discovery to Doorstep.</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-5 gap-space-md relative">
+            <!-- Step 1 -->
+            <div
+              class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm space-y-space-xs flex flex-col justify-between">
+              <div class="space-y-2">
+                <span class="font-headline-md text-headline-md text-primary font-light">01</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Explore</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">Browse by aesthetic room mood or product
+                  collection.</p>
+              </div>
+              <span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Phase 1</span>
+            </div>
+            <!-- Step 2 -->
+            <div
+              class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm space-y-space-xs flex flex-col justify-between">
+              <div class="space-y-2">
+                <span class="font-headline-md text-headline-md text-primary font-light">02</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Converse</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">Refine choices using natural conversational
+                  Studio prompts.</p>
+              </div>
+              <span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Phase 2</span>
+            </div>
+            <!-- Step 3 -->
+            <div
+              class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm space-y-space-xs flex flex-col justify-between">
+              <div class="space-y-2">
+                <span class="font-headline-md text-headline-md text-primary font-light">03</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Validate</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">Review unbiased trade-offs, lab test notes,
+                  and warranty terms.</p>
+              </div>
+              <span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Phase 3</span>
+            </div>
+            <!-- Step 4 -->
+            <div
+              class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm space-y-space-xs flex flex-col justify-between">
+              <div class="space-y-2">
+                <span class="font-headline-md text-headline-md text-primary font-light">04</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Secure Escrow</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">Instant bKash, card, or Doorstep COD with
+                  full VAT invoice.</p>
+              </div>
+              <span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Phase 4</span>
+            </div>
+            <!-- Step 5 -->
+            <div
+              class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm space-y-space-xs flex flex-col justify-between">
+              <div class="space-y-2">
+                <span class="font-headline-md text-headline-md text-primary font-light">05</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Handover</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">Open-box inspection and direct concierge
+                  follow-up.</p>
+              </div>
+              <span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Phase 5</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 12. THE PEOPLE BEHIND THE EXPERIENCE & COMPANY JOURNEY -->
+      <section class="w-full px-margin-sm lg:px-margin py-space-xl" id="team">
+        <div class="max-w-[1440px] mx-auto space-y-space-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+            <div class="max-w-2xl space-y-space-xs">
+              <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">The
+                Team &amp; Architecture</span>
+              <h2 class="font-headline-xl text-headline-xl text-on-surface">Built by People Who Care About Details.</h2>
+            </div>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-sm">
+              A cross-disciplinary team of industrial designers, machine learning researchers, and South Asian art
+              historians.
+            </p>
+          </div>
+          <!-- Leadership Placeholders -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+            <div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm space-y-space-md">
+              <div class="aspect-square rounded-lg bg-surface-container overflow-hidden relative">
+                <img class="w-full h-full object-cover"
+                  data-alt="Editorial black and white portrait of senior design leader in minimalist charcoal turtleneck in modern architectural studio with soft diffused natural side lighting"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqKou0IiSfjPOVrVcheF3TQCJFvLwwznAVkM4PEFBRCZ-f9Nl8By4ejz7fsuWzCWtogpn6Wq3szhfP5tEgR3opysRm1wscSp6pyENgFeh45Q8I7wNu9scRKa2wIcc-jcwGWAHFxp8dfGNXdkBwXPP5mYB1jnOQ1oxUwTJPlZ1zlxyFqRDYTECULhaSP_W_BBygyWg-hWCtdU09GxZvz7P1i5bhvbodHbxVp-D6m7A" />
+                <div
+                  class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 font-label-sm text-label-sm text-on-surface font-semibold">
+                  Design &amp; Architecture
+                </div>
+              </div>
+              <div>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">[Team Member Name · Role]</h3>
+                <span
+                  class="font-label-sm text-label-sm text-primary font-semibold uppercase tracking-wider block mt-1">Head
+                  of Design Systems</span>
+                <p class="font-body-md text-body-md text-on-surface-variant mt-2">
+                  Overseeing typographic rhythm, physical showroom ergonomics, and customer experience coherence across
+                  every touchpoint.
+                </p>
+              </div>
+            </div>
+            <div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm space-y-space-md">
+              <div class="aspect-square rounded-lg bg-surface-container overflow-hidden relative">
+                <img class="w-full h-full object-cover"
+                  data-alt="Editorial portrait of machine learning engineering director in natural daylight studio with whiteboard showing neural token routing diagrams"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFA4bQlidW4RoxYhGJhBVk96RBmJs7DzIPvVo34Fe9janWoR1S2uxfx4b56XuK4e2gSub9KD_eKlpzTsPDulmjuHONODgTyPaCXmu0b23C6mRiztQD-g9bt6GyvseYhv7EgHzJ5d8yDGS-OrzNpIlZ1zdU6QrBdbAu2dNrg6TZn8ly5cZki2XCEQ0QhVTCGrDNFVJr0utf07TwszHIYPqztIDyNINbtQShvRwPDp4" />
+                <div
+                  class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 font-label-sm text-label-sm text-on-surface font-semibold">
+                  Machine Intelligence
+                </div>
+              </div>
+              <div>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">[Team Member Name · Role]</h3>
+                <span
+                  class="font-label-sm text-label-sm text-primary font-semibold uppercase tracking-wider block mt-1">Lead
+                  AI Systems Engineer</span>
+                <p class="font-body-md text-body-md text-on-surface-variant mt-2">
+                  Architecting natural-language intent parsing, factual constraint verification, and our privacy-first
+                  personal preference models.
+                </p>
+              </div>
+            </div>
+            <div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm space-y-space-md">
+              <div class="aspect-square rounded-lg bg-surface-container overflow-hidden relative">
+                <img class="w-full h-full object-cover"
+                  data-alt="Editorial portrait of artisan provenance curator examining handcrafted heritage fabric swatch in daylight atelier setting"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrla7KiaqUBpPzgZUeDMFgv9DLeJCjjwQflwp-kbZi6pxdBB28IOijao5Ztkhan7ERlXUERk0MNF1oOskZyhEo9xD1Ul-Pr8Y30AzSJDSJDj-RU-mnuGccwSMx2Mxx5y_FRJSCKqP6COmWz_hszKgAhvDVnL1O6sr2JsK7SZNho9wvFLrEdL4EkY3A6gdJ0AsrDweAz26DZfOVWapxSWgdbWJUwOCUcneSYrM8Q9w" />
+                <div
+                  class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest/90 font-label-sm text-label-sm text-on-surface font-semibold">
+                  Provenance &amp; Craft
+                </div>
+              </div>
+              <div>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">[Team Member Name · Role]</h3>
+                <span
+                  class="font-label-sm text-label-sm text-primary font-semibold uppercase tracking-wider block mt-1">Director
+                  of Atelier Curation</span>
+                <p class="font-body-md text-body-md text-on-surface-variant mt-2">
+                  Guiding direct weaver relations in Tangail and Narayanganj, acoustic hardware verification, and
+                  physical material safety testing.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Verified Milestone Timeline -->
+          <div class="bg-surface-container-lowest p-space-xl rounded-xl shadow-sm space-y-space-md">
+            <div class="flex items-center justify-between pb-space-sm">
+              <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container font-bold">The
+                Journey So Far</span>
+              <span class="font-label-sm text-label-sm text-on-surface-variant">Founded [Verified Founding Date]</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg pt-space-xs">
+              <div class="space-y-space-xs">
+                <span class="font-price-display text-price-display text-primary block">2025</span>
+                <h4 class="font-headline-sm text-headline-sm text-on-surface">Architectural Foundation</h4>
+                <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  Formulation of the Lumière Bengal design system, establishment of the Gulshan testing lab, and
+                  formalization of the 6 Responsible AI Principles.
+                </p>
+              </div>
+              <div class="space-y-space-xs">
+                <span class="font-price-display text-price-display text-primary block">2026</span>
+                <h4 class="font-headline-sm text-headline-sm text-on-surface">[Approved Milestone]</h4>
+                <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  Launch of the conversational AI Shopping Studio in Dhaka, alongside the open-box doorstep courier
+                  protocol and multi-category artisan curation.
+                </p>
+              </div>
+              <div class="space-y-space-xs">
+                <span class="font-price-display text-price-display text-on-surface-variant block">Trajectory</span>
+                <h4 class="font-headline-sm text-headline-sm text-on-surface">Regional Expansion</h4>
+                <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  Extending white-glove climate courier routes to Chittagong, Sylhet, and opening the physical Atelier
+                  Experience Center in Dhaka.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 13. FINAL BRAND CALL TO ACTION -->
+      <section class="w-full px-margin-sm lg:px-margin pb-space-xl">
+        <div
+          class="max-w-[1440px] mx-auto bg-surface-container-lowest rounded-xl shadow-xl p-space-xl lg:p-20 text-center space-y-space-md relative overflow-hidden">
+          <div class="max-w-3xl mx-auto space-y-space-md relative z-10">
+            <span
+              class="font-label-sm text-label-sm uppercase tracking-[0.25em] text-primary-container font-bold block">
+              Discover ShopMind AI
+            </span>
+            <h2 class="font-headline-2xl text-headline-2xl text-on-surface tracking-tight leading-tight">
+              Find What Fits Your World.
+            </h2>
+            <p class="font-body-xl text-body-xl text-on-surface-variant max-w-xl mx-auto leading-relaxed">
+              Explore a more thoughtful approach to online commerce, powered by intelligent discovery and timeless
+              material craft.
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-space-md pt-space-sm">
+              <a class="px-8 py-3.5 rounded-full bg-on-surface text-surface font-label-lg text-label-lg font-semibold hover:bg-tertiary transition-all shadow-md"
+                data-path="catalog" href="#">
+                Explore the Shop
+              </a>
+              <a class="px-8 py-3.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg font-semibold hover:bg-primary transition-all shadow-md flex items-center gap-space-xs"
+                data-path="ai-shopping-studio" href="#">
+                <span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+                <span>Launch AI Concierge</span>
+              </a>
+            </div>
+            <p class="font-label-sm text-label-sm text-on-surface-variant pt-space-xs">
+              Road 11, Block D, Gulshan-2, Dhaka · Authorized Haute Atelier
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="w-full bg-inverse-surface text-inverse-on-surface">
+    <div class="w-full px-margin-sm lg:px-margin py-margin">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-xl pb-space-xl">
+        <div class="space-y-space-md">
+          <div class="flex items-center gap-space-xs"><span
+              class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-on-primary"><span
+                class="material-symbols-outlined text-[18px]">auto_awesome</span></span><span
+              class="font-headline-sm text-headline-sm text-inverse-on-surface tracking-tight">ShopMind AI</span></div>
+          <p class="font-body-md text-body-md text-tertiary-fixed-dim leading-relaxed">Pioneering high-refinement
+            editorial commerce and algorithmic wardrobing for connoisseurs in Dhaka, Chittagong, and worldwide.</p>
+          <div class="flex items-center gap-space-sm pt-space-xs"><span
+              class="material-symbols-outlined text-primary-fixed text-[20px]">verified</span><span
+              class="font-label-sm text-label-sm tracking-wider uppercase text-tertiary-fixed-dim">Authorized Haute
+              Atelier</span></div>
+        </div>
+        <div class="space-y-space-md">
+          <h4 class="font-label-lg text-label-lg uppercase tracking-wider text-inverse-on-surface font-semibold">
+            Concierge &amp; Atelier</h4>
+          <ul class="space-y-space-sm font-body-md text-body-md text-tertiary-fixed-dim">
+            <li class="flex items-start gap-space-sm"><span
+                class="material-symbols-outlined text-[18px] text-tertiary-fixed shrink-0 mt-0.5">call</span><span>Direct
+                Desk: +880 9612 000 888</span></li>
+            <li class="flex items-start gap-space-sm"><span
+                class="material-symbols-outlined text-[18px] text-tertiary-fixed shrink-0 mt-0.5">location_on</span><span>Road
+                11, Block D, Gulshan-2, Dhaka 1212, Bangladesh</span></li>
+            <li class="flex items-start gap-space-sm"><span
+                class="material-symbols-outlined text-[18px] text-tertiary-fixed shrink-0 mt-0.5">schedule</span><span>Saturday
+                – Thursday, 10:00 – 21:00 BST</span></li>
+          </ul>
+        </div>
+        <div class="space-y-space-md">
+          <h4 class="font-label-lg text-label-lg uppercase tracking-wider text-inverse-on-surface font-semibold">Client
+            Care &amp; Help</h4>
+          <ul class="space-y-space-sm font-body-md text-body-md text-tertiary-fixed-dim">
+            <li><a class="hover:text-inverse-on-surface transition-colors" data-path="help-center" href="#">Customer
+                Support &amp; Help Center</a></li>
+            <li><a class="hover:text-inverse-on-surface transition-colors" data-path="shipping-and-white-glove-delivery"
+                href="#">White-Glove Courier &amp; Delivery</a></li>
+            <li><a class="hover:text-inverse-on-surface transition-colors" data-path="returns-and-restoration"
+                href="#">Returns &amp; Archival Restoration</a></li>
+            <li><a class="hover:text-inverse-on-surface transition-colors" data-path="authenticity-guarantee"
+                href="#">Certificate of Authenticity</a></li>
+            <li><a class="hover:text-inverse-on-surface transition-colors" data-path="order-tracking" href="#">Real-Time
+                Order Tracking</a></li>
+          </ul>
+        </div>
+        <div class="space-y-space-md">
+          <h4 class="font-label-lg text-label-lg uppercase tracking-wider text-inverse-on-surface font-semibold">
+            Verified Settlements</h4>
+          <p class="font-body-md text-body-md text-tertiary-fixed-dim">Protected through enterprise 256-bit
+            cryptographic gateways and instant local clearance protocols.</p>
+          <div class="flex flex-wrap gap-space-xs pt-space-xs"><span
+              class="px-space-sm py-1 rounded bg-tertiary-container text-on-tertiary font-label-sm text-label-sm font-medium">bKash
+              Merchant</span><span
+              class="px-space-sm py-1 rounded bg-tertiary-container text-on-tertiary font-label-sm text-label-sm font-medium">Nagad
+              Direct</span><span
+              class="px-space-sm py-1 rounded bg-tertiary-container text-on-tertiary font-label-sm text-label-sm font-medium">Visa
+              Platinum</span><span
+              class="px-space-sm py-1 rounded bg-tertiary-container text-on-tertiary font-label-sm text-label-sm font-medium">Mastercard
+              World</span><span
+              class="px-space-sm py-1 rounded bg-tertiary-container text-on-tertiary font-label-sm text-label-sm font-medium">AMEX
+              Concierge</span></div>
+        </div>
+      </div>
+      <div
+        class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-body-md text-body-md text-tertiary-fixed-dim">
+        <p class="font-label-md text-label-md">© 2025 ShopMind AI Bangladesh Ltd. All rights reserved.</p>
+        <div class="flex flex-wrap items-center gap-space-md font-label-sm text-label-sm"><a
+            class="hover:text-inverse-on-surface transition-colors" data-path="privacy-charter" href="#">Privacy
+            Charter</a><a class="hover:text-inverse-on-surface transition-colors" data-path="terms-of-patronage"
+            href="#">Terms of Patronage</a><a class="hover:text-inverse-on-surface transition-colors"
+            data-path="ai-ethics-charter" href="#">AI &amp; Algorithmic Ethics</a><a
+            class="hover:text-inverse-on-surface transition-colors" data-path="intellectual-property"
+            href="#">Intellectual Property</a></div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

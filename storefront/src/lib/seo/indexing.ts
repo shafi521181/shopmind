@@ -1,0 +1,41 @@
+/** Paths that must never be crawled (private, transactional, auth, utility). */
+export const ROBOTS_DISALLOW = [
+  "/preview/",
+  "/account/",
+  "/checkout",
+  "/checkout/",
+  "/cart",
+  "/cart/",
+  "/wishlist",
+  "/wishlist/",
+  "/search",
+  "/search/",
+  "/compare",
+  "/compare/",
+  "/login",
+  "/register",
+  "/forgot-password",
+  "/reset-password",
+  "/orders/",
+  "/ai/floating",
+  "/api/",
+  "/dev/",
+] as const;
+
+/** Public sitemap static routes — transactional surfaces intentionally omitted. */
+export const SITEMAP_STATIC_PATHS = [
+  "/",
+  "/shop",
+  "/categories",
+  "/brands",
+  "/deals",
+  "/journal",
+  "/help",
+  "/about",
+  "/contact",
+  "/corporate",
+  "/ai",
+  "/policies/shipping",
+  "/policies/privacy",
+  "/policies/terms",
+] as const;

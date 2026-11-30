@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+# Low-downtime release sketch for API + storefront + admin static.
+# DOES NOT run against production unless RELEASE_ENV=production AND CONFIRM=YES.
+# Never enables live payment providers.
+
+set -euo pipefail
+
+ROOT=${SHOPMIND_ROOT:-/var/www/shopmind}
+RELEASE_ENV=${RELEASE_ENV:-staging}
+CONFIRM=${CONFIRM:-NO}
+
+if [[ "$RELEASE_ENV" == "production" && "$CONFIRM" != "YES" ]]; then
+  echo "Refusing production deploy without CONFIRM=YES" >&2
+  exit 1
+fi
+
+echo "==> Release env: $RELEASE_ENV"
+
+cd "$ROOT/backend"
+php artisan down --render="errors::503" --retry=60 || true
+php artisan migrate --force
+php artisan config:cache
+php artisan route:cache
+php artisan view:cache
+php artisan queue:restart
+php artisan up
+
+cd "$ROOT/storefront"
+npm ci
+npm run build
+# Restart process manager (pm2/systemd) — operator-specific:
+# pm2 reload shopmind-storefront || systemctl restart shopmind-storefront
+
+cd "$ROOT/admin"
+npm ci
+npm run build
+# Static files already pointed by nginx root
+
+echo "==> Deploy finished ($RELEASE_ENV). Run release checklist smoke tests."
+echo "==> Payment provider remains whatever is in .env — do not flip to live here."

@@ -1,0 +1,338 @@
+/**
+ * Design/18.Contact .html — merchandising fixture for Design parity.
+ */
+import { contactDesignMedia as m } from "./contact-design-media";
+
+export const contactDesignFixture = {
+  breadcrumb: [
+    { label: "Home", href: "/" },
+    { label: "Contact Us", href: "/contact" },
+    { label: "Business Inquiries & Communication", href: null },
+  ],
+  anchors: [
+    { n: "01", label: "Pathways", href: "#pathways" },
+    { n: "02", label: "Smart Inquiry Form", href: "#smart-form" },
+    { n: "03", label: "B2B Procurement", href: "#corporate-b2b" },
+    { n: "04", label: "Supplier Alliance", href: "#supplier-alliance" },
+    { n: "05", label: "Gulshan Atelier", href: "#atelier-location" },
+    { n: "06", label: "Direct FAQ", href: "#contact-faq" },
+  ],
+  hero: {
+    eyebrow: "Get In Touch · ShopMind AI Atelier",
+    titleLead: "Let's Start a",
+    titleItalic: "Conversation.",
+    body: "Whether you have a product question, an executive corporate procurement requirement, or an artisanal partnership proposition, our dedicated liaisons ensure every inquiry reaches the precise desk in Gulshan.",
+    primaryCta: "Submit an Inquiry",
+    secondaryCta: "Explore Contact Directives",
+    status: "Liaison Desks Active · Dhaka Enclave BST 10:00–21:00",
+    response: "Average Protocol Response: ~4 Business Hours",
+    imageUrl: m.heroAtelier,
+    imageAlt:
+      "Sunlit architectural atelier workspace in Gulshan-2 Dhaka with teak desk and headphones",
+    overlayEyebrow: "Verified Location",
+    overlayTitle: "Lumière Atelier Executive Liaison Desk",
+    overlayAddress: "Road 79, Block D, Diplomatic Enclave, Gulshan-2, Dhaka",
+  },
+  pathways: {
+    eyebrow: "01 · Structured Routing",
+    title: "How Can We Direct You?",
+    blurb:
+      "To honor your time and guarantee authoritative answers, our concierge routes each brief directly to specialized division leads.",
+    cards: [
+      {
+        icon: "local_shipping",
+        iconTone: "primary" as const,
+        title: "Customer Assistance & Orders",
+        body: "Tracking an active dispatch, delivery queries within Dhaka & Chittagong, returns, exchange requests, or warranty claims.",
+        cta: "Visit Help Center & Orders",
+        href: "/help",
+        ctaTone: "primary" as const,
+      },
+      {
+        icon: "domain_verification",
+        iconTone: "secondary" as const,
+        title: "Corporate & Bulk Procurement",
+        body: "B2B institutional purchases, luxury executive gifting suites, annual gala allocations, and formal NBR Mushak-6.3 VAT quotations.",
+        cta: "B2B Quotation Desk",
+        href: "#corporate-b2b",
+        ctaTone: "secondary" as const,
+      },
+      {
+        icon: "handshake",
+        iconTone: "neutral" as const,
+        title: "Supplier & Brand Alliance",
+        body: "Single-vendor artisanal partnership, authorized distributor integration, bespoke craft residency, or provenance auditing.",
+        cta: "Partnership Proposal",
+        href: "#supplier-alliance",
+        ctaTone: "neutral" as const,
+      },
+      {
+        icon: "newspaper",
+        iconTone: "tertiary" as const,
+        title: "Press, Media & Cultural Dispatch",
+        body: "Editorial inquiries, high-res lookbook assets, brand monograph interviews, architectural salon permits, or symposium invitations.",
+        cta: "Media Inquiries",
+        href: "#smart-form",
+        ctaTone: "tertiary" as const,
+      },
+    ],
+  },
+  channels: {
+    eyebrow: "Immediate Touchpoints",
+    title: "Reach Us Directly",
+    items: [
+      {
+        eyebrow: "General Desk",
+        eyebrowTone: "outline" as const,
+        icon: "mail",
+        value: "[Verified General Email: contact@shopmind.ai]",
+        copyValue: "contact@shopmind.ai",
+        body: "General correspondence, feedback, and atelier salon visit inquiries.",
+        action: "Copy Email",
+        actionKind: "copy" as const,
+      },
+      {
+        eyebrow: "VIP Client Care",
+        eyebrowTone: "outline" as const,
+        icon: "call",
+        value: "[Verified Phone: +880 9612 000 888]",
+        body: "Available 10:00 – 21:00 BST · Saturday – Thursday for expedited concierge guidance.",
+        action: "Direct Call",
+        actionKind: "tel" as const,
+        href: "tel:+8809612000888",
+      },
+      {
+        eyebrow: "Official WhatsApp Desk",
+        eyebrowTone: "primary" as const,
+        icon: "chat",
+        value: "[Verified WhatsApp: +880 1712 345678]",
+        body: "Live dispatch tracking, instant invoice transmission, and high-res specimen photos.",
+        action: "Start WhatsApp",
+        actionKind: "link" as const,
+        href: "https://wa.me/8801712345678",
+        actionTone: "primary" as const,
+      },
+      {
+        eyebrow: "Corporate Procurement",
+        eyebrowTone: "secondary" as const,
+        icon: "business_center",
+        value: "[Verified B2B Email: corporate@shopmind.ai]",
+        body: "Formal tender submissions, institutional RFPs, and corporate account management.",
+        action: "Send Procurement Brief",
+        actionKind: "mailto" as const,
+        href: "mailto:corporate@shopmind.ai",
+        actionTone: "secondary" as const,
+      },
+    ],
+  },
+  form: {
+    eyebrow: "02 · Smart Dispatch Matrix",
+    title: "Direct Route,",
+    titleLine2: "Zero Redundancy.",
+    body: "Every message entered here enters our intelligent concierge triage. Instead of sitting in a generic inbox, your requirements are assigned to a verified liaison in Dhaka.",
+    assurances: [
+      {
+        icon: "lock",
+        iconTone: "primary" as const,
+        title: "256-Bit Bank-Grade SSL",
+        body: "All transmissions and attached confidential specs are strictly encrypted end-to-end.",
+      },
+      {
+        icon: "verified_user",
+        iconTone: "secondary" as const,
+        title: "Zero Spam & Privacy Mandate",
+        body: "Your email and phone are used strictly for this case resolution. We never sell or broker client dossiers.",
+      },
+      {
+        icon: "quick_reference_all",
+        iconTone: "neutral" as const,
+        title: "Already Have an Order Reference?",
+        body: "If your inquiry involves an order currently dispatched or arriving today, please utilize our dedicated channels for sub-minute live updates:",
+        links: [
+          { label: "Track Live Order", href: "/orders/track", tone: "primary" as const },
+          { label: "Customer Care Desk", href: "/help", tone: "secondary" as const },
+        ],
+      },
+    ],
+    cardEyebrow: "Communication Dispatch",
+    cardTitle: "Tell Us What's on Your Mind",
+    categories: [
+      { id: "general", label: "● General Inquiry" },
+      { id: "b2b", label: "Corporate / B2B" },
+      { id: "supplier", label: "Supplier Proposal" },
+      { id: "media", label: "Press & Media" },
+      { id: "care", label: "Customer Care" },
+    ],
+    attachmentChip: "Corporate_Gift_Specs_2026.pdf (1.4 MB)",
+    consent:
+      "I agree to ShopMind AI storing this correspondence for inquiry resolution. Lumière Bengal Atelier guarantees zero marketing transmission without explicit consent.",
+    successTitle: "Inquiry Successfully Transmitted to Gulshan Atelier",
+    successBody:
+      "Ticket #SM-2026-9812 has been created. A dedicated liaison will review within 4 business hours.",
+  },
+  b2b: {
+    eyebrow: "03 · Institutional Procurement",
+    title: "Thoughtful Solutions for Business",
+    body: "Elevate executive gifting, boardroom fixtures, and institutional recognition with genuine provenance, formal National Board of Revenue VAT invoicing, and direct single-batch delivery.",
+    catalogCta: "Download 2026 Corporate Living Catalog (PDF)",
+    pillars: [
+      {
+        icon: "receipt_long",
+        iconTone: "secondary" as const,
+        title: "Formal NBR Mushak-6.3 VAT Invoicing",
+        body: "Full compliance with Bangladesh tax authorities. Every procurement order includes verified Mushak-6.3 challan papers for audited corporate tax reconciliations.",
+      },
+      {
+        icon: "format_image_left",
+        iconTone: "primary" as const,
+        title: "White-Glove Enclave Courier Fleet",
+        body: "Temperature-regulated, bonded logistics fleet ensures sensitive high-craft audio, fine fragrances, and leatherware arrive in impeccable presentation grade.",
+      },
+      {
+        icon: "support_agent",
+        iconTone: "neutral" as const,
+        title: "Dedicated Corporate Account Liaison",
+        body: "A single executive point of contact manages sample dispatch, bespoke laser-engraving prototyping, scheduled staged deliveries, and net payment terms.",
+      },
+    ],
+    tableEyebrow: "Active Institutional Quotation Mock",
+    tableTitle: "Executive Gala 2026 Procurement Sample",
+    tierBadge: "Institutional Volume Tier 3",
+    rows: [
+      {
+        item: "Sony WH-1000XM5 Wireless Headphones",
+        category: "Flagship Audio",
+        qty: "25 Units",
+        custom: "Laser Monogram: Acme Corp Leadership",
+        unit: "৳37,200",
+        total: "৳930,000",
+      },
+      {
+        item: "Tannery 1952 Minimalist Daypack",
+        category: "Leather Goods",
+        qty: "25 Units",
+        custom: "Debossed Monogram & Gift Box",
+        unit: "৳7,200",
+        total: "৳180,000",
+      },
+    ],
+    note: "Reflects 15% institutional tier saving over standalone retail pricing. Excludes NBR 5% applicable rebate.",
+    batchLabel: "Estimated B2B Batch Allocation:",
+    batchTotal: "৳1,110,000 BDT",
+    quoteCta: "Request Customized Quote",
+  },
+  supplier: {
+    eyebrow: "04 · Brand Alliance Criteria",
+    title: "Partner With ShopMind AI",
+    body: "ShopMind AI operates as an uncompromising single-vendor curated atelier. We do not host multi-vendor open marketplaces. We acquire, inspect, authenticate, and warehouse inventory directly to preserve patron trust.",
+    criteria: [
+      {
+        n: "CRITERIA 01",
+        icon: "eco",
+        title: "Material Longevity",
+        body: "Priority given to sustainable, generational mediums: Chittagong Hill Tracts seasoned teak, Mirpur fine stoneware, non-toxic vegetable-tanned leathers, and heritage handloom silk.",
+      },
+      {
+        n: "CRITERIA 02",
+        icon: "verified",
+        title: "Provenance Authenticity",
+        body: "Full audit trails required. Every prospective brand or artisan studio must demonstrate verifiable raw material sourcing and ethical artisan compensation frameworks.",
+      },
+      {
+        n: "CRITERIA 03",
+        icon: "contract",
+        title: "Official BD Warranty Backing",
+        body: "For electronic, horological, and optical instruments, distributors must provide recognized Bangladesh service centers with direct component replacement availability.",
+      },
+      {
+        n: "CRITERIA 04",
+        icon: "rainy",
+        title: "Subtropical Climate Resilience",
+        body: "Items must undergo atelier moisture testing to withstand Bengal monsoon humidity (85%+ RH) without structural degradation, leather fogging, or adhesive decay.",
+      },
+    ],
+    bannerTitle: "Propose an Artisanal or Authorized Distribution Partnership",
+    bannerBody:
+      "Submit lookbook dossiers, batch scale capabilities, and compliance certifications directly to our Curation Board.",
+    bannerCta: "Submit Partnership Portfolio",
+  },
+  location: {
+    eyebrow: "05 · Sanctum of Commerce",
+    title: "Where to Find Us",
+    suiteEyebrow: "Diplomatic Enclave Atelier",
+    suiteTitle: "Lumière Atelier & Executive Suite",
+    address:
+      "[Verified Office / Atelier Address: Road 79, Block D, Gulshan-2 Diplomatic Enclave, Dhaka 1212, Bangladesh]",
+    copyAddress: "Road 79, Block D, Gulshan-2, Dhaka 1212, Bangladesh",
+    hoursTitle: "Visiting Hours",
+    hours: "Sunday – Thursday: 10:00 – 19:00 BST",
+    hoursNote: "Visits by Prior Executive Appointment Only",
+    securityTitle: "Diplomatic Security Clearance Protocol",
+    securityBody:
+      "Gulshan Diplomatic Gate access pass is generated digitally upon confirmation of your liaison tasting or sample session.",
+    mapImageUrl: m.mapBackdrop,
+    mapBadge: "Gulshan-2 Diplomatic Zone",
+    coords: "23.7925° N, 90.4078° E",
+    mapTitle: "ShopMind AI · Gulshan Atelier",
+    mapSubtitle: "Road 79 · Private Tasting Salon & B2B Liaison Hub",
+    mapLeft: "Gulshan Lake Waterfront East",
+    mapRight: "Reserved Patron Valet Available",
+  },
+  faq: {
+    eyebrow: "06 · Clear Protocols",
+    title: "A Few Helpful Answers",
+    blurb:
+      "Transparent expectations regarding response times, tax certifications, sample inspections, and order escalations.",
+    items: [
+      {
+        q: "How quickly will I receive a reply to my business inquiry?",
+        a: "During regular working hours (Saturday to Thursday, 10:00 – 19:00 BST), business inquiries and corporate requests are reviewed within 4 hours. General correspondence is reliably answered within 1 business day. We maintain dedicated liaisons rather than automated script bots.",
+      },
+      {
+        q: "How do I request a formal NBR Mushak-6.3 tax invoice for corporate accounting?",
+        a: "You can indicate this requirement during checkout, or mention your organization's registered 13-digit BIN (Business Identification Number) in the B2B Inquiry Form above. Our finance compliance wing generates verifiable Mushak-6.3 documents printed on authorized challan stationery delivered with your batch.",
+      },
+      {
+        q: "Can our company inspect physical samples before placing a bulk procurement order?",
+        a: "Yes. We host private sample review sessions at our Gulshan Atelier for orders exceeding 15 units. Alternatively, our white-glove courier can dispatch a curated leather, stoneware, or audio test specimen box directly to your corporate office for executive committee evaluation.",
+      },
+      {
+        q: "Can international brands or suppliers outside Bangladesh partner with ShopMind AI?",
+        a: "Yes. We facilitate bonded customs clearance through EPB-registered channels for verified overseas ateliers and luxury equipment producers. Overseas proposals should include CE/RoHS certifications, export provenance papers, and distribution exclusivity scopes for the South Asian corridor.",
+      },
+      {
+        q: "Where should I go for immediate assistance with an existing order placed today?",
+        a: "For existing orders requiring rider dispatch modifications, immediate address changes, or live GPS telemetry, please visit our Order Tracking Suite or contact the WhatsApp Hotline (+880 1712 345678) directly for immediate sub-minute attention.",
+        trackHref: "/orders/track",
+      },
+    ],
+  },
+  trust: [
+    {
+      icon: "alt_route",
+      iconTone: "primary" as const,
+      title: "Direct Atelier Routing",
+      subtitle: "Zero Call-Center Runarounds",
+    },
+    {
+      icon: "account_balance",
+      iconTone: "secondary" as const,
+      title: "NBR Compliant Billing",
+      subtitle: "Mushak-6.3 Verified Invoices",
+    },
+    {
+      icon: "lock",
+      iconTone: "primary-container" as const,
+      title: "Encrypted Telemetry",
+      subtitle: "Strict Privacy & Data Security",
+    },
+    {
+      icon: "person_check",
+      iconTone: "neutral" as const,
+      title: "Dhaka Concierge Liaisons",
+      subtitle: "Authentic Human Discretion",
+    },
+  ],
+};
+
+export type ContactDesignFixture = typeof contactDesignFixture;

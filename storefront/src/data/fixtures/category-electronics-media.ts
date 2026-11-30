@@ -1,0 +1,100 @@
+/**
+ * Design/Category Details Page.html imagery — merchandising preview only.
+ */
+const g = (id: string) => `https://lh3.googleusercontent.com/aida-public/${id}`;
+
+export const categoryElectronicsMedia = {
+  heroWorkspace: g(
+    "AB6AXuAMdHYgxAX_CpBEeZzAA8D_24PQVmeUqJn-JsAlx3WjUrAi2fR7MWNe-qFeIQXCGOC5UQGpy_DxZ_anPNg2Rn4Bujy8E_zULbyijnTbtuF80o5ZppX41BKC2dUfRwVhmbnD3vlVqF9VRagxXENJvHNuxpG6lshMM-Da_HEyktRAg9YRhLTWb1HSqUjauLKEsFlfVnCOGDldpbZNApGF1sbr2feXF5jLYo10TmkHdEQ",
+  ),
+  subSmartphone: g(
+    "AB6AXuAfgErYiQEevT5uoDj-MPq2TmrQygiHg1jC9X_CF1n3_G5Cs9s1I0tnOOvKkJ_LweBXKXDu6rLRyFM9B56o0X0bnSqViGU0koGbK8POx9v9napFq9GRuZ-Zw363dTXtl-PnGnPrzTep64hLGEro09ZHkqmMG6eOmgtUobF_dVhFwSCD-XmUuSREh6iS3Gus-clxOrYZETlitcg6gug1EiErPKdEsalRSkhU1BXJPW0",
+  ),
+  subLaptop: g(
+    "AB6AXuC3PGmd8Y_qttTEhexob1fM-WOiMhO_XOpSzIC0GhwOolGzMgWvIydh_azCyRav3eRMCjcvVImT4e7jzVc9pvqG6uuoTnS4NYqJECxbQZ_T1NO_fN6XBbpWtoiskYrONVj_03T0G7sIN7BNrTu9Or5enkTb53Pq1KiIbtqBJw1V3zGq0buYtYN7Abg5Y1cLS-OnGKu8ULWfKHLmH4D5d-VPOHnOkGfW2hmF0D-KIoA",
+  ),
+  subHeadphones: g(
+    "AB6AXuC2ZkmFqWyn1xXbVqVPH11_t9s8P9K38eZdXyjYqt7kcN6LEDuC4KtpYHktDCT_DE0iVN010JjnEl31zwX0hYs7-nDAS5YgRci3gtOJC1NXOy3m7vt8jUqBT43VuVJBYBIIVMlNMmNTQ7vfw_l1Qo4vtXSCHVs_qLEXSdfO_xBvKclmXdm57nGF-MG9Ho1Omk7fOSGRa2HqaHqnmj9sMo63_ol5cupCRuAAKdFRi8Q",
+  ),
+  subWearables: g(
+    "AB6AXuBNcs9SOrqZrRewpHgXlY0n8oTivrSVIIYM-Ejc7vT0KChYRZ9L5Yjp5ee8zumHIRiPJ2lssOdlUAe3gthrsfp3sTdxqBcJyyrlhIF8rvWUYRD4VqSaVngnskUp1aCr-Bp8QyQOkTMBvf6trnvQgeOyLXMrQGCMh7myrogzgIOmJMr-DRWSkJNxsw8RrDXqmREiTA_ye9WkyQfnwWX8oPstvnwnFwjsSP13fEfe9dg",
+  ),
+  subCameras: g(
+    "AB6AXuADoo5gA2FffXZ2Fx8cosu8MHMTQjaRWAKYf7ef84N1KGH6NLKcLkeXCGiFYsF8PMHrZEyT8LUCwquNKn5SOqk3p9peL2N5lOIPP46r-eFUKgF4ZvPH60DY6cn_W45MifMldNmy-KNE0NQRnbD0QUAwbeSRtRt0FHQkmWKZ5UsK8GxGb69OXxxvp1OpNGRmbF3nKoePxj275BzMx2rSggVuWUlyQdDtcKPHC_XYy-U",
+  ),
+  subGaming: g(
+    "AB6AXuDsHZasAZyqOZ6ZWAnJ5ncwThJymaMUQ652xDGW6_gqsGbf8dD2IvrpGbIuwZjXADdAJTQ6408o4O_YftltIyhYWpunjMn8DzDx8yoqxS-RyF1rQgXFYsdgxH_su_hx6EELzXPWVrWUq04WaKx0aUk31V0sDM1uGJWVvm2aqsDH2ln1M5XxhA6e9MdF7oiO-7k4k7NcFld3VLBE99mbq0ubx5YbOyEeJcTA4yu76KI",
+  ),
+  subSmartHome: g(
+    "AB6AXuDDWoj9P0gG4ptTVQXO3P-VoIM2A_8CB4GhAki6M7lcU8VXNpAqvp48MK_T0Kq1ZPkNeALYXOYgfDkXuz3mNsBT2ynmRSxZxqxfh-7oNd6D_Q4ylKgJ5XA8aJg-k0EIB0hvlH5IXS0aAdRFy3T-al92_xTM7A04jcbBXX0adv0pYg0Cb5hZVrakl42-CU9A6fyw4o-2bzlMrW5TKUXxRvCEHc8hgscqMdkTEQqcjKw",
+  ),
+  subPower: g(
+    "AB6AXuCsBplobwmyQSjEVrxwsGl1eITCGjkU3ywQ0pzJMpbVvf5fK3g_NzWvwISvExCIukkx4Cj7YLrVM2v78sxVHOyCuCraCLVGzrqdzCMcBysod8utCmqOc-CD3ZNR5valbFRvu-U4GEzGXcmxE8GYy8paSK2Q1b1NA5a831eTvKpS3Bl0Winvu868WX21iDeHZl-vfied2oD0-e-B4_xzhSckaxB7zVerZrNR-z3lkNU",
+  ),
+  collectionWork: g(
+    "AB6AXuC3zkg1PIHs7scf5N8C7LIiiGas2sLJrDVAxbodJ6iw32YE2RgKFFoG-trDIwS4gsPjjEce5iQITTY_TVq9Hc9Y8-SVcq4evwFeP22fO9naiLehhHI3LjWj_QmdlT4DUMChfnoZUylTPytTVIlY2RFXWHxn4vkxP1VDMo8jxiwtqLIwpTWfCTSOQywZ9etQH9ofeMhkGmYyL8RgJsQGAKMWeyjSr4ngqh-V3PdvPDY",
+  ),
+  collectionAudio: g(
+    "AB6AXuAR78QwCQzMHXNRQ-A9d_s0-tmGLieZ7keNjfoxiVQheAIABtNytHglVoU6HaSwr60hZYhBY9vzpwwfBW8GN8SBdUaWTjiCtQZJf93_Wj68UdYMIFueGAduYb74dSD84KRFeYJzTxZtFr_XuRFpvbJx_VCL_oUPvcD0iZe8BbdfFhDTXwOm9GY8FWh_bj-bRPs7z4iI7fu3UU8pkm7QpXEc-QPEcA1M_3_mgKOcFZ0",
+  ),
+  collectionSmartLiving: g(
+    "AB6AXuAJQkE5TaM4A9hh_Xuviyb7hoGrmjqRQRsuGxxtMflBMpm1JCoqCK579pmJ2nu9p2_5vxJa2AxJ5olWdfXdhYcrzNNSEkfSvWNdbuaVkHde_ilvcx765Qp35d8USEO3smsnOMabweVw2BYgObphzOpR-6xFE5iJrZarIOPWimaEu3Vr7C1bcC9eQioJipgmXEEKsBZR9dOetASgkwtr0U1cjIVu43JO3omxtrSnGx0",
+  ),
+  productSonyXm5: g(
+    "AB6AXuATkEaoNkqf5GTiQfenFC_MwRYo9qPS86pE-rwsSZnIJaxR-3x_2aqUYIXnTo_FZS-Na-0cm96HgRQ2JDtppM5TNWtwwk8LucSmeWbI4IMuokVn-lTRvxpLr8wwhsP8qXnvijr4aecWvcr2-R14nyYU9gL-qHgcyMpSxv2o_vK5NqxyJo7IwlPNSWhiFM1otvY2EDPKBfvXsmJ5E92bLdysJGUrkBWvMfVuZcyMzJc",
+  ),
+  productKeychron: g(
+    "AB6AXuDhAo7B9Yf9BE5AwD4_-ENhMKYVl-W_axmIoPBjDPG_g9Z4u6_EDEWEvjUGW5uO7PPN7ImTXr62thDF0CqHjXccN3g9KCJ3eyt2riYRVIyJbzsGcyJXCZxmmcRMmxHzbxlr5cT8Dt587YQYlTHIOLkBSMKUa_9a6mAdBb8B83HGBvNoSe_2xms1xep0g8kujHQW79gSR8CDoP70duPpxsPsi9AHePbxRS1iQw_A9DI",
+  ),
+  productBeosound: g(
+    "AB6AXuA_zk2jyDZ1SV9zQTWXRH37woxtzDrTtC3Wo9IynKszGpb9qKCWdodJOvmQCsnNwhR0W7XN80DV4sR7U9Zmr4QjmNOixXZFnNn3__Bek65tdXxtBjD9bY0qH988ToaRphH-SpKz_MQph7CkSQBjKnk8pw_f9cPzYDXZXg1iTu36CwqGnj957zgugbYFVjUU-3fmB2DgW1Fuh_Q7pt8hSendd_UVRqLJb-vDRyKf3CQ",
+  ),
+  productMacbook: g(
+    "AB6AXuDzj02auNtpZFV6haa6RJ3CEUeiop-yTsXxj4ACphAR43THrViRvNAdgE_UXN4egf2g2_2caw-b0xvNsYXo5hpDZtAfPvk3vNAebDu7VJ0kmEm4WHOFyAocuDXoc8XN6VsqMHZ1nLP6iAHGttm99DfD7sxoi7QuPVdWGhM1PpmbCDLVJW_CgdW70vilsbz55LXW4feEmB4wA5uGzR7jDCBWnabpmaNMq2JhXf3F_cA",
+  ),
+  trendDji: g(
+    "AB6AXuDIg1VM1BCeKp0ZmhuyZKB1Az5pPh9DYt6EG4F6cbhapijibcg4mDDPz6tDyFjgpQkA0ktQF-f94f9kWyPg44A5e4s-Imo5AHoC7pRHpUMhvuo4Unj0JMn6O0Xl3DkGJNl7LKB-g7OgahsSSWvXgAMBgG3uEFKFuJpuDntrLLJC8TC0FXDyQGmoIgqPX-XZbvuOxx2u2RfmP6Zv9f2sCOlJzprmHPJNGrnVrHnjX2c",
+  ),
+  trendTp7: g(
+    "AB6AXuDtiGd2XCNCVJ0NqEuzq_sdWl1ssYVywoHedsVCw2ehSEDYEwRAXTaVZVEJsM3IJkeFzHKE0ukj8qEsYqSXxua16w2KH9y9ohOjXpPbB47T_6sVccmLosgsLJcYpMiEaUoaosHkj0E5scH8ypvBk3OpkKx6OFse7OLZpzutc1h0iavPIu2LG6HtD9VQ6GMCtk4i5kOOVN--MDgEth0ZWc2oiO9tq0kRcp1no699xlI",
+  ),
+  trendNothing: g(
+    "AB6AXuAHxiQR3MXuEEzGlgeoRGiv4H6qed5DIgWujqtkJuN296zWOibjsU8Mk-XdVTAyolhoDngpYMxUQ5cITJpKfGvydNOTEijDJvuwlwcqyPw6FpAezVpXIJIwd7JR7n_D13uXtQvsL1yq2TMIVdjLxG81n9I1cOnTe6iG376mAiMbz4ijkXVfO4R8soJ1qa7KNQBN1N8Qh7U126ooBWzT6gH-CcTAmOsOwwHeDhSjjdM",
+  ),
+  trendMomentum: g(
+    "AB6AXuAhVA7FgGG92u1p7ac6k64vLoAQfpbwkAb6stvfMzh4MaHLWDNauhrzTx0VTBlb4Tt7N58W146Ca3DmxllxHxkZj9mnGAQ8tq-3wdwlgfz1nwPodV_oeJuDuULxDj4mDYu1W92M-VicIIJ6VG2PI_-r2yr6U25QOpN-QdMbBu1lAeCsVfp2mjnukdl6ow9nS_Kn4Kp5VkFrW92xICZwcWO6H1c24K9FQvUa_fYhLu0",
+  ),
+  editorialConnectedLife: g(
+    "AB6AXuBQelSjClI2nq83AyhoikEQ7JhwruF6RBJJ4Iz0TZxkE8FRBDWDTCAk4Zs6lUSTjZMPrOpqkLwjjq59Bat8V3ytatYOyb1Otmn0_Su1vKdO8WRDQtni5GHXFu7gYpDfPGIcD4MXMHd0bhdLlh1-lAdfFLIMR7WF0ck634omNJP8ROlECJGvgYeLjpCCjiDoviT-ECjpflvk-n2Fj48KTc8GKEP-RjASvCrpaFpzRSE",
+  ),
+  productKlipsch: g(
+    "AB6AXuAsOH9SloDLEm9PE3zXCktgwYEMpN1zBTFBhx01m-uGsHncdVx9-AqlPZKTj-Whq7Bu3e60ejVS940n_Rj-6dOtdImUSyq2u2JgtAaN5UeoJY-fnq5sz-4WD4Ny0ypgrohAMuIj4BTbSbLzDSTxNzJZFnoSpnd-zrK3XpjHTx9wGSYCPvGJl1o_flcwh1ivqO12eu_0RYQS4va5CcYjjClYGgkqCGT-xcHcGQRxwMQ",
+  ),
+  productLeica: g(
+    "AB6AXuB_9BBpoQK7TS7p3LPsJRAdMaavFG0T3G6j-yCc_MndzSX1n5yd-TA1VuTECGxf9RM5kvorSKDKH395AepC83KUcW2QtaKvtbojo9mXf63VbsGppMBf4JkXxL9rbWwspH9ziPsttsCgwcui6X0lWS586p5KqXKvlEjHV6deo1CWKxKmpru30oLa550Mnqhgj_QZ_0EiqnDZARS4qoym-INNFndUS_XhjTO0Z1CxTZA",
+  ),
+  productDragonfly: g(
+    "AB6AXuDnyz-G3gsPxxacCX06lCD7VX2ffMuf8jni2odgVJKFJM_DHL2km0ggJYCQBs1CLB6Egbq4v5Cmb-mSQCDdSMhv6n-UgdTrKvesL-Lg4Bpv1QfZWT-hdySqmp6jQj9KbkEh01c1fftWA3G7N43xesdkFccid_p1CGrCvDjjHdy7ak36izWPHlySXUUfj90g9XQnxWh0BIQ2vE-3baxx2hd2Lk06Y72R4zmS5Fwm63s",
+  ),
+  productWoodDock: g(
+    "AB6AXuAZeLCKVu9TKcKEDNwBQzva0vud8ZSN-GkuzQO3Cg9n2Uo0Lh_npMoXrJfM38MR1ad4ugG6dEGeq5OVaml_oQ4QgKbLlUwrBFiKT-MvTA0Bv3KVikMHJUEAoruO9XpMFhqq3TQ39j1BOpvjv6t6vNV-X5k-ka-MyxoUWEpJnzEoeYj7ViuBL4e_IU_LV3b4CXldrS2V1CbVf7sXRbMaQic43lTQVcqI7sLkpjREwy0",
+  ),
+  guideAnc: g(
+    "AB6AXuBGNkR0E9iGunaAfXJtZclFDFHNt2__U5A9Y110UHnrWSKN0IQkH9zjRYy52kW-HR-9WHvFbDdDDL3jzwGwrQyubhCSwRivQTdycuYp0SeqymYCnrcCAzfzZyOtKZxlGF5bYS2MXAsoHP1ojvpvz2EweWfJsdJ_vxqXMfsdU-e8vvS46P695ig1hJAdqYzWW2Y5vYihDXpXUk6byfwTHtGRxcwS3wxlZXIRyrjTSdI",
+  ),
+  guideLaptop: g(
+    "AB6AXuBqoCBsPCgTgk9EcYru-uIzvfl-9c_j-Ch3PMS33g-0SDV4jvCYJR62u6cd4G2gYKKAe2moOqLmu7fqMWXQkVt1u6FK7_Ltmz06Xm3-4dqAioLkvjmIakpCMP1ZOMr8dErebKLPxbFX8SLhpAgMDb3O4RYh2gews87LAko-oYgYMlZ8FJndI1CT35khrUQL7NkmjgkLK3XNFd2gL4hrwUOlV6gABs78PWADJAR-KWI",
+  ),
+  guideDac: g(
+    "AB6AXuBcqjahQMNodPdhbBWim4tNfHdjE8T26ulNwhOBrEaXDGHpZi-sXPlfPHHGHZ4LPsbQVEO_agzCOZaoHqUG391dR7QcGUa3N_kuxvgIr-jAAgD0lmCRVXKpMRUysvAkMdmQ0xknTFvhvSK2nxDmO1PTEqtRfeRsXwGoTYoYvixmDVrajAxq1c42Mp0pMoPtX137aFogWc_TWnop-5ophh7YNFYSLF2ggblejj2a_Aw",
+  ),
+  pickStand: g(
+    "AB6AXuBG7MV60MW7cQD-esWOPT7n_FFcUaNWf1A8iOcnhiLXWqnM_2-3AjedLvrvpqRbCgml77pmHAGUwBRzO_FFiBCf8NXz0pucBqYa7IGafj96-WISikeU4itUgtOkPSx4yQcTUO_SjhuUY4JCDGyBTMS9_KmKVl8xVZs0vKT3bSrbWFE621NuwxnXZ83YghRDXbg1V5EQVSAE3yJ5of2Dwym88QuB0c5Lon0gsR6hOz4",
+  ),
+  pickNomadCase: g(
+    "AB6AXuB5B62irF5L2pQuk46-1-_8dG6YOL0-9TtK_Od6tWjvrKj8Cyvrw9ovtsuZBesRP7EaEyLAU0q-FZOCvyR4912RKOhKcbdm8LwsCE9UYF1fl3gWEIMFYh6EkFqq57vEQ7AgyXyhrIRFdLyadi5RuJtGYJNizY2eT3W06YrMkLrjXemmI9PCRVrbIzK-y-QoQ59jYp5cyY9XPgL7UTL5U5kt44I44j1uX-NPOfai_Os",
+  ),
+  pickAnker: g(
+    "AB6AXuCHPWjslB3I64dgo87J5IIw_EiIcJ66uxtXTVsewwgCUtw4wW9QjAwhK8sNZuyrJ_2DUnhEb03aFw2NhPI7mlF4NKDTuQdPn53mAFArXlW9ZuOWw6lhBW51n4gsFfAmm7F40ECKJ8dvAjHuxetn1UyU5_qz5z0CCbJ2NGVebd6zoV3Jwf8jzwE64uNSVLnrY7-jG3FDnh8dxOSP3c-HIrSNecYeOKTPyslOW67LohI",
+  ),
+} as const;

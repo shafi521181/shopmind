@@ -1,0 +1,42 @@
+{
+  "folders": [
+    {
+      "name": "ShopMind AI",
+      "path": "."
+    },
+    {
+      "name": "Storefront",
+      "path": "storefront"
+    },
+    {
+      "name": "Admin",
+      "path": "admin"
+    },
+    {
+      "name": "Backend",
+      "path": "backend"
+    },
+    {
+      "name": "Design (immutable)",
+      "path": "Design"
+    },
+    {
+      "name": "Docs",
+      "path": "docs"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/node_modules": true,
+      "backend/vendor": true,
+      "storefront/.next": true,
+      "admin/dist": true
+    },
+    "search.exclude": {
+      "**/node_modules": true,
+      "backend/vendor": true,
+      "Design/**": false,
+      "**/.next": true
+    }
+  }
+}

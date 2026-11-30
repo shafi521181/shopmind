@@ -1,0 +1,59 @@
+# ShopMind AI — isolated STAGING supporting services only.
+# Does NOT deploy application code. Copy and adapt.
+# Never point this stack at shared/production MySQL volumes.
+# Requires explicit operator authorization before use on any host.
+
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: shopmind_staging
+      MYSQL_USER: shopmind_staging
+      MYSQL_PASSWORD: CHANGE_ME_STAGING
+      MYSQL_ROOT_PASSWORD: CHANGE_ME_STAGING_ROOT
+    volumes:
+      - shopmind_staging_mysql:/var/lib/mysql
+    ports:
+      - "127.0.0.1:3307:3306"
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    # Dedicated staging instance (prefer separate host/password in real staging).
+    command: ["redis-server", "--appendonly", "yes", "--requirepass", "CHANGE_ME_STAGING_REDIS"]
+    volumes:
+      - shopmind_staging_redis:/data
+    ports:
+      - "127.0.0.1:6380:6379"
+
+  meilisearch:
+    image: getmeili/meilisearch:v1.11
+    restart: unless-stopped
+    environment:
+      MEILI_ENV: development
+      MEILI_MASTER_KEY: CHANGE_ME_STAGING_MEILI
+    volumes:
+      - shopmind_staging_meili:/meili_data
+    ports:
+      - "127.0.0.1:7701:7700"
+
+  minio:
+    image: minio/minio:latest
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: CHANGE_ME_STAGING_ACCESS
+      MINIO_ROOT_PASSWORD: CHANGE_ME_STAGING_SECRET
+    volumes:
+      - shopmind_staging_minio:/data
+    ports:
+      - "127.0.0.1:9010:9000"
+      - "127.0.0.1:9011:9001"
+
+volumes:
+  shopmind_staging_mysql:
+  shopmind_staging_redis:
+  shopmind_staging_meili:
+  shopmind_staging_minio:

@@ -1,0 +1,303 @@
+openapi: 3.0.3
+info:
+  title: ShopMind AI Catalog API
+  version: 1.0.0
+  description: |
+    Phase 14 catalog APIs. Public endpoints expose only published products.
+    Staff endpoints require Sanctum auth + `catalog.manage`.
+    Money uses integer minor units (`amount_minor`) + ISO `currency_code`.
+    Stock is owned by Inventory and is not returned from catalog responses.
+servers:
+  - url: /api/v1
+tags:
+  - name: Public Catalog
+  - name: Staff Catalog
+components:
+  securitySchemes:
+    sanctum:
+      type: apiKey
+      in: cookie
+      name: shopmind_session
+  schemas:
+    Price:
+      type: object
+      required: [amount_minor, currency_code, formatted]
+      properties:
+        amount_minor: { type: integer, example: 1500000 }
+        currency_code: { type: string, example: BDT }
+        formatted: { type: string, example: "15000.00" }
+        compare_at_amount_minor: { type: integer, nullable: true }
+        compare_at_formatted: { type: string, nullable: true }
+    ProductCard:
+      type: object
+      properties:
+        id: { type: integer }
+        name: { type: string }
+        slug: { type: string }
+        summary: { type: string, nullable: true }
+        price: { $ref: '#/components/schemas/Price' }
+        brand: { type: object, nullable: true }
+        category: { type: object, nullable: true }
+        primary_image: { type: object, nullable: true }
+    Facets:
+      type: object
+      properties:
+        categories: { type: array, items: { type: object } }
+        brands: { type: array, items: { type: object } }
+        price:
+          type: object
+          properties:
+            min_minor: { type: integer, nullable: true }
+            max_minor: { type: integer, nullable: true }
+            currency_code: { type: string }
+        attributes: { type: array, items: { type: object } }
+    Error:
+      type: object
+      properties:
+        message: { type: string }
+        code: { type: string }
+        errors: { type: object }
+paths:
+  /catalog/products:
+    get:
+      tags: [Public Catalog]
+      summary: List published products
+      parameters:
+        - in: query
+          name: q
+          schema: { type: string }
+        - in: query
+          name: category
+          schema: { type: string }
+          description: Category slug or id (includes subtree)
+        - in: query
+          name: brand
+          schema: { type: string }
+        - in: query
+          name: min_price
+          schema: { type: integer }
+        - in: query
+          name: max_price
+          schema: { type: integer }
+        - in: query
+          name: sort
+          schema: { type: string, enum: [newest, price_asc, price_desc, name, featured] }
+        - in: query
+          name: per_page
+          schema: { type: integer }
+      responses:
+        '200':
+          description: Paginated product cards
+  /catalog/products/{slug}:
+    get:
+      tags: [Public Catalog]
+      summary: Published product detail
+      parameters:
+        - in: path
+          name: slug
+          required: true
+          schema: { type: string }
+      responses:
+        '200': { description: Product detail with SEO, variants, media, specs }
+        '404':
+          description: Not found or not published
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+  /catalog/facets:
+    get:
+      tags: [Public Catalog]
+      summary: Filter facet contract
+      responses:
+        '200':
+          description: Facets for storefront filters
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { $ref: '#/components/schemas/Facets' }
+  /catalog/categories:
+    get:
+      tags: [Public Catalog]
+      summary: Active category tree
+      responses:
+        '200': { description: Root categories with children }
+  /catalog/categories/{slug}:
+    get:
+      tags: [Public Catalog]
+      summary: Active category detail
+      parameters:
+        - in: path
+          name: slug
+          required: true
+          schema: { type: string }
+      responses:
+        '200': { description: Category with templates/attributes }
+        '404': { description: Not found }
+  /catalog/brands:
+    get:
+      tags: [Public Catalog]
+      summary: Active brands
+      responses:
+        '200': { description: Paginated brands }
+  /catalog/brands/{slug}:
+    get:
+      tags: [Public Catalog]
+      summary: Active brand detail
+      parameters:
+        - in: path
+          name: slug
+          required: true
+          schema: { type: string }
+      responses:
+        '200': { description: Brand }
+        '404': { description: Not found }
+  /staff/catalog/products:
+    get:
+      tags: [Staff Catalog]
+      security: [{ sanctum: [] }]
+      summary: Staff product list (includes drafts)
+      responses:
+        '200': { description: Admin product list }
+        '403': { description: Missing catalog.manage }
+    post:
+      tags: [Staff Catalog]
+      security: [{ sanctum: [] }]
+      summary: Create product (starts as draft)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name]
+              properties:
+                name: { type: string }
+                slug: { type: string }
+                brand_id: { type: integer }
+                category_id: { type: integer }
+                summary: { type: string }
+                description: { type: string }
+                seo_title: { type: string }
+                seo_description: { type: string }
+                seo_keywords: { type: string }
+                variants:
+                  type: array
+                  items:
+                    type: object
+                    required: [sku, name, price_amount_minor]
+                    properties:
+                      sku: { type: string }
+                      name: { type: string }
+                      price_amount_minor: { type: integer }
+      responses:
+        '201': { description: Created draft product }
+  /staff/catalog/products/{id}/status:
+    post:
+      tags: [Staff Catalog]
+      security: [{ sanctum: [] }]
+      summary: Transition product status (draft|published|archived)
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: { type: integer }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [status]
+              properties:
+                status: { type: string, enum: [draft, published, archived] }
+      responses:
+        '200': { description: Updated product }
+        '422': { description: Invalid transition or not publishable }
+  /staff/catalog/products/bulk:
+    post:
+      tags: [Staff Catalog]
+      security: [{ sanctum: [] }]
+      summary: Bulk update products (idempotent job)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [idempotency_key, updates]
+              properties:
+                idempotency_key: { type: string }
+                updates:
+                  type: array
+                  maxItems: 500
+                  items:
+                    type: object
+                    required: [id, fields]
+      responses:
+        '202': { description: Bulk job accepted/processed }
+  /staff/catalog/products/{id}/media:
+    post:
+      tags: [Staff Catalog]
+      security: [{ sanctum: [] }]
+      summary: Upload product image (jpeg/png/webp, max 5MB)
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: { type: integer }
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required: [file]
+              properties:
+                file: { type: string, format: binary }
+                alt_text: { type: string }
+                is_primary: { type: boolean }
+                product_variant_id: { type: integer }
+      responses:
+        '201': { description: Media created }
+        '422': { description: Invalid file }
+  /staff/catalog/categories:
+    get:
+      tags: [Staff Catalog]
+      security: [{ sanctum: [] }]
+      summary: Manage category tree
+      responses:
+        '200': { description: Categories }
+    post:
+      tags: [Staff Catalog]
+      security: [{ sanctum: [] }]
+      summary: Create category
+      responses:
+        '201': { description: Created }
+  /staff/catalog/brands:
+    get:
+      tags: [Staff Catalog]
+      security: [{ sanctum: [] }]
+      summary: Manage brands
+      responses:
+        '200': { description: Brands }
+    post:
+      tags: [Staff Catalog]
+      security: [{ sanctum: [] }]
+      summary: Create brand
+      responses:
+        '201': { description: Created }
+  /staff/catalog/attributes:
+    get:
+      tags: [Staff Catalog]
+      security: [{ sanctum: [] }]
+      summary: Dynamic attribute definitions
+      responses:
+        '200': { description: Attributes with options }
+    post:
+      tags: [Staff Catalog]
+      security: [{ sanctum: [] }]
+      summary: Create attribute
+      responses:
+        '201': { description: Created }

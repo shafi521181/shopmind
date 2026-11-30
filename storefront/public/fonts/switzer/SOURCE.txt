@@ -1,0 +1,14 @@
+Switzer — official Fontshare package
+====================================
+Source: https://www.fontshare.com/fonts/switzer
+API download: https://api.fontshare.com/v2/fonts/download/switzer
+Designer: Indian Type Foundry (Jérémie Hornus)
+License: ITF Free Font License (FFL) v2.0 — see FFL.txt
+Obtained: 2026-11-26 via official Fontshare download API
+
+Self-hosted files used by ShopMind AI storefront:
+- Switzer-Variable.woff2 (wght 100–900, roman)
+- Switzer-VariableItalic.woff2 (wght 100–900, italic)
+
+Static OTF/TTF/EOT/WOFF siblings from the complete package were not retained
+to minimize payload; variable WOFF2 covers the required weight range.

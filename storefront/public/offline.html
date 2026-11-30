@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#5634D9" />
+    <title>You’re offline · ShopMind AI</title>
+    <style>
+      @font-face {
+        font-family: "Switzer";
+        src: url("/fonts/switzer/Switzer-Variable.woff2") format("woff2");
+        font-weight: 100 900;
+        font-style: normal;
+        font-display: swap;
+      }
+      :root {
+        color-scheme: light;
+        --brand: #5634d9;
+        --ink: #1a1523;
+        --muted: #5c5668;
+        --surface: #f7f5fb;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 2rem;
+        font-family: "Switzer", ui-sans-serif, system-ui, sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(ellipse 80% 50% at 50% -10%, rgba(86, 52, 217, 0.18), transparent),
+          var(--surface);
+      }
+      main {
+        max-width: 28rem;
+        text-align: center;
+      }
+      .mark {
+        width: 4rem;
+        height: 4rem;
+        margin: 0 auto 1.25rem;
+        border-radius: 1rem;
+        background: var(--brand);
+        display: grid;
+        place-items: center;
+        color: #fff;
+        font-weight: 700;
+        font-size: 1.35rem;
+        letter-spacing: -0.02em;
+      }
+      h1 {
+        margin: 0 0 0.5rem;
+        font-size: 1.65rem;
+        line-height: 1.25;
+      }
+      p {
+        margin: 0 0 1.25rem;
+        color: var(--muted);
+        line-height: 1.55;
+      }
+      a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 2.75rem;
+        padding: 0 1.25rem;
+        border-radius: 999px;
+        background: var(--brand);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      a:focus-visible {
+        outline: 2px solid var(--brand);
+        outline-offset: 3px;
+      }
+      .note {
+        margin-top: 1.5rem;
+        font-size: 0.85rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="mark" aria-hidden="true">SM</div>
+      <h1>You’re offline</h1>
+      <p>
+        ShopMind AI needs a connection for browsing, cart, checkout, and account. We’ll reconnect
+        when your network is back — no cached prices or order status while offline.
+      </p>
+      <a href="/">Try home again</a>
+      <p class="note">Cart, wishlist, login, and payments stay online-only by design.</p>
+    </main>
+  </body>
+</html>

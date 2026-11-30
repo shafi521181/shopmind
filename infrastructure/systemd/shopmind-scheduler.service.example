@@ -1,0 +1,10 @@
+[Unit]
+Description=ShopMind AI Laravel scheduler (every minute via timer preferred)
+After=network.target
+
+[Service]
+Type=oneshot
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/shopmind/backend
+ExecStart=/usr/bin/php artisan schedule:run

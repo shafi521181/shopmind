@@ -1,0 +1,90 @@
+﻿node.exe : npm warn Unknown env config "devdir". This will stop working in the next major version of npm. See `npm 
+help npmrc` for supported config options.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm warn Unknow...config options.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   ▲ Next.js 15.5.29
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 27.1s
+   Linting and checking validity of types ...
+
+./src/app/layout.tsx
+48:9  Warning: Custom fonts not added in `pages/_document.js` will only load for a single page. This is discouraged. See: https://nextjs.org/docs/messages/no-page-custom-font  @next/next/no-page-custom-font
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/app/api-reference/config/eslint#disabling-rules
+   Collecting page data ...
+   Generating static pages (0/45) ...
+   Generating static pages (11/45) 
+   Generating static pages (22/45) 
+   Generating static pages (33/45) 
+ ✓ Generating static pages (45/45)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                    9.57 kB         150 kB
+├ ○ /_not-found                             1 kB         104 kB
+├ ○ /about                               1.84 kB         131 kB
+├ ○ /account                               241 B         135 kB
+├ ○ /account/addresses                     241 B         135 kB
+├ ○ /account/notifications                 241 B         135 kB
+├ ○ /account/orders                        241 B         135 kB
+├ ƒ /account/orders/[ref]                  241 B         135 kB
+├ ○ /account/profile                       241 B         135 kB
+├ ○ /account/returns                       232 B         135 kB
+├ ○ /account/security                      241 B         135 kB
+├ ○ /ai                                  12.6 kB         120 kB
+├ ○ /ai/floating                          7.3 kB         119 kB
+├ ƒ /api/revalidate/cms                    142 B         103 kB
+├ ○ /brands                              11.8 kB         134 kB
+├ ƒ /brands/[slug]                       6.07 kB         129 kB
+├ ○ /cart                                9.36 kB         121 kB
+├ ○ /categories                            725 B         127 kB
+├ ƒ /categories/[slug]                   11.9 kB         182 kB
+├ ○ /checkout                            8.51 kB         120 kB
+├ ○ /compare                               573 B         121 kB
+├ ○ /contact                               12 kB         123 kB
+├ ○ /corporate                           4.47 kB         119 kB
+├ ○ /deals                               14.3 kB         126 kB
+├ ƒ /deals/[slug]                         2.6 kB         122 kB
+├ ○ /dev/components                      10.6 kB         155 kB
+├ ○ /forgot-password                       145 B         140 kB
+├ ○ /help                                9.49 kB         138 kB
+├ ƒ /help/faq                              837 B         115 kB
+├ ○ /journal                               12 kB         141 kB
+├ ƒ /journal/[slug]                        16 kB         127 kB
+├ ○ /login                                 168 B         111 kB
+├ ○ /orders/confirmation                 6.99 kB         118 kB
+├ ○ /orders/track                        9.39 kB         121 kB
+├ ● /policies/[slug]                       183 B         123 kB
+├   ├ /policies/shipping
+├   ├ /policies/returns
+├   ├ /policies/refunds
+├   └ [+2 more paths]
+├ ƒ /preview/cms                         1.84 kB         131 kB
+├ ƒ /products/[slug]                     21.1 kB         168 kB
+├ ○ /register                              168 B         111 kB
+├ ○ /reset-password                        144 B         140 kB
+├ ○ /returns                               172 B         123 kB
+├ ○ /robots.txt                            142 B         103 kB
+├ ○ /search                                13 kB         124 kB
+├ ○ /shop                                5.61 kB         149 kB
+├ ○ /sitemap.xml                           142 B         103 kB
+└ ○ /wishlist                            12.5 kB         124 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/1255-d8a1861c775d9bcc.js      46.3 kB
+  ├ chunks/4bd1b696-100b9d70ed4e49c1.js  54.2 kB
+  └ other shared chunks (total)          2.09 kB
+
+
+ƒ Middleware                               34 kB
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+
